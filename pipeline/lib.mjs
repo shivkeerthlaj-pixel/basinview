@@ -40,7 +40,8 @@ const OG = /\b(oil|crude|brent|wti|gas|lng|lpg|opec|refiner\w*|refinery|upstream
 const RENEW = /\b(renewables?|wind ?farms?|offshore wind|onshore wind|wind (power|energy|turbines?|projects?)|turbines?|solar|photovoltaic|pv|hydrogen|electrolys[ie]r?s?|ammonia|carbon capture|ccus?|geothermal|battery storage|bess|energy storage|interconnectors?|green power|clean energy|energy transition|biofuels?|saf|biomethane|floating wind|dredg\w*|jack-?up|subsea|ppa)\b/i;
 export function isRenewable(item) { return RENEW.test(item.title + ' ' + item.description); }
 export function isOilGas(item) { return OG.test(item.title + ' ' + item.description); }
-export function isEnergy(item) { return isOilGas(item) || isRenewable(item); }
+const JUNK = /\bjobs? (in|with|at)\b|\bjob openings?\b|\bvacanc(y|ies)\b|\bhiring\b.*\bjobs\b|\bsponsored\b|\bwebinar\b/i;
+export function isEnergy(item) { return !JUNK.test(item.title) && (isOilGas(item) || isRenewable(item)); }
 export function sectorGuess(text) { const o = OG.test(text), r = RENEW.test(text); return o && r ? 'both' : r ? 'renewables' : 'oil_gas'; }
 
 /* ---------- regions ---------- */

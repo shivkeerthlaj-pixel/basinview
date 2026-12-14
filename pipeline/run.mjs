@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { parseFeed, isEnergy, cluster, classifyRegion, tagsFor, slugify, sectorGuess } from './lib.mjs';
-import { completeJSON, SUMMARY_SYSTEM, summaryPrompt, providerLabel, aiAvailable } from './ai.mjs';
+import { usage, completeJSON, SUMMARY_SYSTEM, summaryPrompt, providerLabel, aiAvailable } from './ai.mjs';
 import { buildSite } from './build-site.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -95,6 +95,7 @@ async function main() {
   const norm = (it) => it.outlet + '|' + it.title.toLowerCase().replace(/[^a-z0-9]+/g, '');
   const fresh = items.filter((it) => isEnergy(it) && OUT[it.outlet]);
   items = [...archive, ...fresh].filter((it) => {
+    if (!isEnergy(it)) return false;
     if (it.date < cutoff || it.date > new Date(Date.now() + 864e5).toISOString()) return false;
     const k1 = it.url, k2 = norm(it); if (seen.has(k1) || seen.has(k2)) return false; seen.add(k1); seen.add(k2); return true;
   });
@@ -158,7 +159,7 @@ async function main() {
   const live = new Set(groups.map(({ g }) => keyOf(g)));
   writeFileSync(cachePath, JSON.stringify(Object.fromEntries(Object.entries(cache).filter(([k]) => live.has(k)))));
   const built = buildSite(join(here, 'stories.json'));
-  console.log(`built ${built.stories} stories, ${built.articles} articles, ${calls - failed} new AI summaries${failed ? ` (${failed} failed)` : ''}, ${((Date.now() - started) / 1000).toFixed(1)}s`);
+  console.log(`built ${built.stories} stories, ${built.articles} articles, ${calls - failed} new AI summaries${failed ? ` (${failed} failed)` : ''}, tokens in/out ${usage.input}/${usage.output}, ${((Date.now() - started) / 1000).toFixed(1)}s`);
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

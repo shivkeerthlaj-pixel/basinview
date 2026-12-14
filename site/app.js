@@ -730,6 +730,7 @@
     document.getElementById('q').value = searchQuery;
     if (location.hash === '#search') route(); else location.hash = '#search';
   }
+  var keepScroll = false;
   function route() {
     var name = (location.hash || '').replace(/^#/, '') || 'home';
     var view, title = 'BasinView', id;
@@ -751,7 +752,7 @@
     document.title = title;
     markCurrent();
     closeMenu();
-    if (name !== 'search') { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
+    if (name !== 'search' && !keepScroll) { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
   }
 
   /* ---------- chrome ---------- */
@@ -779,4 +780,16 @@
   renderNav();
   window.addEventListener('hashchange', function () { route(); });
   route();
+
+  /* older stories (15 to 90 days) load after the first paint */
+  if (D.archive && D.archive.file) {
+    window.BV_onArchive = function () {
+      var older = window.BV_ARCHIVE || [];
+      older.forEach(function (s) { if (!STORY[s.id]) { STORY[s.id] = s; D.stories.push(s); } });
+      var y = window.scrollY;
+      renderNav(); keepScroll = true; route(); keepScroll = false; window.scrollTo(0, y);
+    };
+    var sc = document.createElement('script'); sc.src = D.archive.file; sc.async = true;
+    document.body.appendChild(sc);
+  }
 })();

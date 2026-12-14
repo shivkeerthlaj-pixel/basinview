@@ -15,6 +15,7 @@ export function aiAvailable() {
   return PROVIDER === 'openrouter' ? !!process.env.OPENROUTER_API_KEY : !!process.env.ANTHROPIC_API_KEY;
 }
 
+export const usage = { input: 0, output: 0 };
 export async function complete(prompt, { maxTokens = 2500, system } = {}) {
   if (PROVIDER === 'mock') return mock(prompt);
   if (PROVIDER === 'openrouter') {
@@ -47,6 +48,7 @@ export async function complete(prompt, { maxTokens = 2500, system } = {}) {
   }
   if (!r.ok) throw new Error(`Anthropic ${r.status}: ${await r.text()}`);
   const j = await r.json();
+  usage.input += j.usage?.input_tokens || 0; usage.output += j.usage?.output_tokens || 0;
   return (j.content || []).filter((c) => c.type === 'text').map((c) => c.text).join('');
 }
 
