@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T10:19:00.306Z",
+ "generatedAt": "2026-12-14T10:20:58.389Z",
  "summariser": "Claude (claude-haiku-5-5)",
  "regions": [
   {
@@ -1000,99 +1000,6 @@
    ]
   },
   {
-   "id": "sinopec-china-peak-demand",
-   "region": "apac",
-   "title": "Sinopec says China's oil demand peaked in 2025 and will fall a record 8% this year",
-   "dek": "The war-driven price spike sped up the switch to EVs; gasoline is seen down 9.5% and diesel down 12%.",
-   "tags": [
-    "Demand",
-    "Refining",
-    "Energy transition"
-   ],
-   "assets": [
-    "China refined products"
-   ],
-   "keyFigures": [
-    {
-     "label": "2026 oil demand",
-     "value": "716 mt (−8%)"
-    },
-    {
-     "label": "2027",
-     "value": "~720 mt"
-    },
-    {
-     "label": "Refined products",
-     "value": "356 mt (−9.5%)"
-    },
-    {
-     "label": "Diesel",
-     "value": "−12%"
-    }
-   ],
-   "summary": [
-    "Sinopec's Economics & Development Research Institute forecasts Chinese oil consumption will fall about 8% in 2026 to 716 million tonnes, the biggest annual drop on record, with a modest rebound to about 720 mt in 2027.",
-    "The institute now believes China's demand already peaked in 2025, earlier than its previous 2026–27 estimate.",
-    "Refined product consumption is seen falling 9.5% to 356 mt, its lowest since the pandemic, with gasoline down 9.5% and diesel down 12%, driven by supply disruptions and faster electrification."
-   ],
-   "lens": {
-    "industry": "Trade press reports the figures in detail and the implications for refiners.",
-    "general": "General and regional coverage, including Gulf-based outlets, asks what a Chinese peak means for exporters from the Gulf to Latin America that have relied on Chinese demand.",
-    "policy": null
-   },
-   "comparison": "Widely covered and consistent on numbers. Several outlets in the feed are automated aggregators restating the same Bloomberg/Reuters report, so the effective number of independent sources is lower than the count suggests.",
-   "articles": [
-    {
-     "outlet": "bloomberg",
-     "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war",
-     "date": "2026-12-10T04:18:00Z"
-    },
-    {
-     "outlet": "ogj",
-     "title": "Sinopec: China's oil demand to post record decline in 2026",
-     "url": "https://www.ogj.com/general-interest/economics-markets/news/55424387/sinopec-chinas-oil-demand-to-post-record-decline-in-2026",
-     "date": "2026-12-10T15:00:00Z"
-    },
-    {
-     "outlet": "rigzone",
-     "title": "China Oil Demand at Record Low following Iran War, Sinopec Says",
-     "url": "https://www.rigzone.com/news/wire/china_oil_demand_at_record_low_following_iran_war_sinopec_says-10-dec-2026-185278-article/",
-     "date": "2026-12-10T07:59:00Z"
-    },
-    {
-     "outlet": "yahoofin",
-     "title": "China Faces Its Biggest Oil Demand Slump on Record",
-     "url": "https://finance.yahoo.com/energy/articles/china-faces-biggest-oil-demand-083000186.html",
-     "date": "2026-12-10T08:30:00Z"
-    },
-    {
-     "outlet": "oilprice",
-     "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
-     "date": "2026-12-11T17:30:00Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
-     "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others",
-     "date": "2026-12-13T10:00:00Z"
-    },
-    {
-     "outlet": "finscans",
-     "title": "Sinopec Declares China Oil Demand Peaked in 2025, Forecasting 8% Drop in 2026",
-     "url": "https://finscans.com/news/2026/12/11/sinopec-declares-china-oil-demand-peaked-in-2025",
-     "date": "2026-12-11T08:00:00Z"
-    },
-    {
-     "outlet": "archyde",
-     "title": "Sinopec: China Oil Demand Peaked in 2025, Set for Record 8% Drop This Year",
-     "url": "https://www.archyde.com/sinopec-china-oil-demand-peaked-in-2025-set-for-record-8-drop-this-year/",
-     "date": "2026-12-13T08:00:00Z"
-    }
-   ]
-  },
-  {
    "id": "india-china-tankers",
    "region": "apac",
    "title": "India lets state refiners charter China-linked tankers for Gulf cargoes",
@@ -1318,26 +1225,40 @@
    ]
   },
   {
-   "id": "iran-s-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz-7e9ef",
+   "id": "iran-s-guards-say-mines-hit-tankers-in-strait-of-hormuz-7e9ef",
    "region": "mena",
-   "title": "Iran’s Guards Say US-Escorted Tankers Struck Sea Mines in Hormuz",
-   "dek": "Iran's Revolutionary Guards have said three oil tankers struck sea mines and caught fire in the Strait of Hormuz despite being escorted by US military aircraft.",
+   "title": "Iran's Guards say mines hit tankers in Strait of Hormuz",
+   "dek": "Iranian forces say several oil tankers struck mines and caught fire in the strategic waterway, claims that remain unverified in the coverage.",
    "tags": [
     "Prices",
     "Shipping",
     "Policy"
    ],
-   "assets": [],
-   "keyFigures": [],
+   "assets": [
+    "Strait of Hormuz"
+   ],
+   "keyFigures": [
+    {
+     "label": "Tankers reported hit (Defense Post, bne IntelliNews)",
+     "value": "3"
+    },
+    {
+     "label": "Tankers reported hit (Energy News Beat)",
+     "value": "5"
+    }
+   ],
    "summary": [
-    "Iran's Revolutionary Guards have said three oil tankers struck sea mines and caught fire in the Strait of Hormuz despite being escorted by US military aircraft."
+    "Iran's Revolutionary Guards say tankers struck sea mines and caught fire in the Strait of Hormuz, with some reportedly escorted by US military aircraft.",
+    "The Defense Post reports three tankers; Energy News Beat reports five tankers struck naval mines since early Sunday.",
+    "bne IntelliNews reports Iran's regular navy saying three more oil tankers caught fire east of the strait.",
+    "Energy News Beat states the Guards' claims are unverified and places the report alongside a blockade squeezing Iran and Brent settling at its lowest since August."
    ],
    "lens": {
-    "industry": null,
-    "general": null,
-    "policy": null
+    "industry": "Energy News Beat reports the Guards said five tankers struck naval mines and caught fire in the strait since early Sunday, some while escorted by US forces. It flags the claims as unverified and notes Brent settled Friday at its lowest since August.",
+    "general": "bne IntelliNews reports that Iran's regular navy said three more oil tankers had caught fire east of the Strait of Hormuz, adding to tensions over shipping through the waterway.",
+    "policy": "The Defense Post reports that Iran's Revolutionary Guards said three oil tankers struck sea mines and caught fire in the strait despite being escorted by US military aircraft."
    },
-   "comparison": "Not yet summarised.",
+   "comparison": "All three outlets report Iranian claims that tankers were hit by mines and caught fire in or near the Strait of Hormuz. The counts differ (three versus five) and the attribution differs (Guards versus the regular navy), and the policy lens stresses the US escort while the industry lens links the story to oil prices and the blockade. The coverage relies heavily on unverified Iranian statements, and no independent confirmation of the incidents appears in the material.",
    "articles": [
     {
      "outlet": "defensepost",
@@ -1658,6 +1579,43 @@
    ]
   },
   {
+   "id": "iran-warns-gas-cuts-possible-in-three-northern-provinces-if-demand-mat-61267",
+   "region": "mena",
+   "title": "Iran warns gas cuts possible in three northern provinces if demand matches record",
+   "dek": "A state gas company says some provinces could lose supply if winter consumption repeats last winter's record level.",
+   "tags": [],
+   "assets": [],
+   "keyFigures": [
+    {
+     "label": "Subscribers at risk",
+     "value": "around 3.5mn"
+    },
+    {
+     "label": "Provinces affected",
+     "value": "three northern provinces"
+    }
+   ],
+   "summary": [
+    "Iran's state gas company warned that some provinces could face gas cuts.",
+    "The cuts could occur if consumption matches last winter's record.",
+    "Around 3.5mn subscribers in three northern provinces are at risk."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "bne IntelliNews reports the company's warning and the approximately 3.5mn subscribers at risk in three northern provinces. The excerpt is the only material available for this story.",
+    "policy": null
+   },
+   "comparison": "Only one general-interest outlet covers this story, so there is no cross-lens agreement or framing difference to compare. The coverage relies on a single report of a company warning, and the excerpt does not show independent verification or official documents. Industry and policy perspectives, including supply volumes, timing and government response, are missing.",
+   "articles": [
+    {
+     "outlet": "intellinews",
+     "title": "Iran warns of possible gas cuts, 3.5mn subscribers in three provinces at risk",
+     "url": "https://www.intellinews.com/iran-warns-of-possible-gas-cuts-3-5mn-subscribers-in-three-provinces-at-risk/",
+     "date": "2026-12-14T10:16:44.000Z"
+    }
+   ]
+  },
+  {
    "id": "japan-plans-to-more-than-double-oil-storage-with-gulf-producers-bfe85",
    "region": "mena",
    "title": "Japan plans to more than double oil storage with Gulf producers",
@@ -1785,6 +1743,52 @@
      "title": "Putin Says Russia Has Put Sarmat Nuclear Missile on Combat Duty",
      "url": "https://thedefensepost.com/2026/12/14/russia-sarmat-nuclear-missile/",
      "date": "2026-12-14T09:59:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "botswana-marks-listing-of-dangote-refinery-receipts-on-15-december-1d946",
+   "region": "africa",
+   "title": "Botswana marks listing of Dangote refinery receipts on 15 December",
+   "dek": "A single general-interest outlet reports Botswana's listing of receipts linked to Nigeria's Dangote refinery, based on a short excerpt.",
+   "tags": [
+    "Downstream"
+   ],
+   "assets": [
+    "Dangote refinery"
+   ],
+   "keyFigures": [
+    {
+     "label": "Applications",
+     "value": "3,288"
+    },
+    {
+     "label": "Value of applications",
+     "value": "about US$10.9 million"
+    },
+    {
+     "label": "Listing date",
+     "value": "15 December"
+    }
+   ],
+   "summary": [
+    "Botswana marks the listing of Dangote refinery receipts on 15 December.",
+    "The listing follows 3,288 applications.",
+    "The applications are worth about US$10.9 million, according to the excerpt.",
+    "Only one general-interest outlet covered the story in this set, and the excerpt gives no further detail on the receipts, applicants or basis for the figures."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "The Rio Times, a general outlet rated mixed for reliability, reports that Botswana marks the listing of Dangote refinery receipts on 15 December after 3,288 applications worth about US$10.9 million.",
+    "policy": null
+   },
+   "comparison": "No other lens or outlet was supplied, so there is no cross-source agreement or framing difference to compare. The coverage rests on one mixed-reliability general outlet with a short excerpt, and the material does not explain what the receipts are, who made the applications or how the value was calculated. Treat the figures as unverified until corroborated by industry or official sources.",
+   "articles": [
+    {
+     "outlet": "riotimes",
+     "title": "Botswana Lists Nigeria’s Dangote Refinery",
+     "url": "https://www.riotimesonline.com/dangote-refinery-botswana-depositary-receipts-listing/",
+     "date": "2026-12-14T09:47:36.000Z"
     }
    ]
   },
@@ -3487,6 +3491,49 @@
    ]
   },
   {
+   "id": "uk-fuel-margins-rose-watchdog-finds-chancellor-tells-retailers-to-cut--c0f04",
+   "region": "namerica",
+   "title": "UK fuel margins rose, watchdog finds; chancellor tells retailers to cut prices",
+   "dek": "Only one outlet supplied; its headline refers to U.S. oil drilling, but the excerpt covers UK fuel prices.",
+   "tags": [
+    "Prices",
+    "Upstream",
+    "Downstream",
+    "Forecasts"
+   ],
+   "assets": [],
+   "keyFigures": [
+    {
+     "label": "Supermarket fuel margin (starting figure cited)",
+     "value": "9.8 pence per liter"
+    },
+    {
+     "label": "CMA report date",
+     "value": "December 11"
+    }
+   ],
+   "summary": [
+    "The Competition and Markets Authority's December 11 report found that supermarket fuel margins increased, starting from 9.8 pence per liter according to the excerpt.",
+    "Chancellor John Healey told UK retailers to \"drop their prices\" and said he would be watching them \"like a hawk.\"",
+    "The excerpt says some stations are charging motorists considerably more simply because they can.",
+    "The headline describes U.S. oil drilling inching up as prices crash, a topic the supplied excerpt does not address."
+   ],
+   "lens": {
+    "industry": "OilPrice.com, rated mixed for reliability, is the only source supplied. Its headline on U.S. drilling does not match the UK fuel excerpt beneath it.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one outlet is represented, so there is no cross-source agreement to test and the coverage rests entirely on OilPrice.com, a mixed-reliability source. The headline and excerpt point to different stories, which makes the item hard to verify from the material supplied. No general or policy outlets are included, and the excerpt's figures are cut off mid-sentence, so the full CMA findings and any U.S. drilling data are missing.",
+   "articles": [
+    {
+     "outlet": "oilprice",
+     "title": "U.S. Oil Drilling Inches Up Just as Prices Crash",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
+     "date": "2026-12-11T19:30:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "malawi-shifts-more-petrol-imports-to-tanzanian-ports-after-mozambique--5f32b",
    "region": "africa",
    "title": "Malawi Shifts More Petrol Imports to Tanzanian Ports After Mozambique Supply Disruptions",
@@ -3941,6 +3988,55 @@
    ]
   },
   {
+   "id": "south-sudan-still-relies-on-donors-despite-25-billion-in-oil-revenue-368c8",
+   "region": "namerica",
+   "title": "South Sudan Still Relies on Donors Despite $25 Billion in Oil Revenue",
+   "dek": "A US ambassador criticizes how South Sudan has managed oil income, as civil servants go unpaid and food insecurity is projected to rise.",
+   "tags": [
+    "Midstream",
+    "Policy",
+    "Capex"
+   ],
+   "assets": [
+    "Nilepet",
+    "Sudan oil pipeline"
+   ],
+   "keyFigures": [
+    {
+     "label": "Estimated oil revenue since 2011 independence",
+     "value": "$25 billion"
+    },
+    {
+     "label": "Oil share of national budget revenue, 2024",
+     "value": "89%"
+    },
+    {
+     "label": "People projected to face acute food insecurity, April to July 2027",
+     "value": "8.7 million"
+    }
+   ],
+   "summary": [
+    "The US ambassador to South Sudan criticized the government's handling of an estimated $25 billion in oil revenue since independence in 2011.",
+    "Civil servants remain unpaid, and 8.7 million people are projected to face acute food insecurity between April and July 2027.",
+    "Oil accounted for 89% of South Sudan's national budget revenue in 2024.",
+    "The World Bank identified transparency gaps, including undisclosed bank accounts used for oil proceeds and no independent audits at state-owned Nilepet; pipeline disruptions in Sudan reduced oil production."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Ecofin Agency frames the story around governance and donor dependence, leading with the US ambassador's criticism and the humanitarian outlook. It presents the World Bank transparency findings as the context for the revenue concerns.",
+    "policy": null
+   },
+   "comparison": "Only one general-lens article is available, so there is no cross-lens agreement or framing contrast to compare. The story rests on a single outlet relaying the ambassador's criticism and World Bank findings secondhand, and the excerpt is truncated, so the full sourcing and the detail on Sudan pipeline disruptions cannot be verified here. Industry and policy perspectives are missing.",
+   "articles": [
+    {
+     "outlet": "ecofin",
+     "title": "South Sudan Still Relies on Donors After $25 Billion in Oil Revenue, US Ambassador Says",
+     "url": "https://www.ecofinagency.com/news-industry/1112-61774-south-sudan-still-relies-on-donors-after-25-billion-in-oil-revenue-us-ambassador-says",
+     "date": "2026-12-11T13:50:32.000Z"
+    }
+   ]
+  },
+  {
    "id": "australia-s-federal-court-upholds-north-west-shelf-life-extension-10df6",
    "region": "apac",
    "title": "Australia's Federal Court Upholds North West Shelf Life Extension",
@@ -4191,6 +4287,189 @@
      "title": "Oil prices fall on hopes of reduced US-Iran hostilities",
      "url": "https://www.rte.ie/news/business/2026/1211/1602566-oil-prices-energy/",
      "date": "2026-12-11T09:40:16.000Z"
+    }
+   ]
+  },
+  {
+   "id": "oil-prices-drift-in-thin-trading-session-433d5",
+   "region": "global",
+   "title": "Oil Prices Drift in Thin Trading Session",
+   "dek": "A single industry report describes oil prices moving sideways in light trading volume.",
+   "tags": [],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "Oil prices fluctuated during a session described as thin trading.",
+    "Only one source covers the story, an industry outlet with an established reliability rating.",
+    "The excerpt gives no price levels, percentage moves or cited causes."
+   ],
+   "lens": {
+    "industry": "Rigzone reports that oil fluctuated in thin trading. The excerpt is a single sentence and gives no detail on drivers or price levels.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one industry-lens article is available, so there is no cross-lens agreement or framing comparison to make. The story is thin: it lacks price levels, timing details, market drivers and any second source to corroborate the account.",
+   "articles": [
+    {
+     "outlet": "rigzone",
+     "title": "Oil Drifts in Thin Trading",
+     "url": "https://www.rigzone.com/news/wire/oil_drifts_in_thin_trading-10-dec-2026-185288-article/?rss=true",
+     "date": "2026-12-10T21:09:54.000Z"
+    }
+   ]
+  },
+  {
+   "id": "eni-awards-three-year-maintenance-contract-for-zubair-field-facilities-7a28d",
+   "region": "mena",
+   "title": "Eni awards three-year maintenance contract for Zubair field facilities in Iraq",
+   "dek": "Eni has contracted Egyptian Maintenance Company to maintain production and gas-separation facilities near Basra.",
+   "tags": [
+    "Upstream"
+   ],
+   "assets": [
+    "Zubair field",
+    "production and gas-separation facilities",
+    "Egyptian Maintenance Company"
+   ],
+   "keyFigures": [
+    {
+     "label": "Contract term",
+     "value": "three years"
+    },
+    {
+     "label": "Facilities covered",
+     "value": "five"
+    }
+   ],
+   "summary": [
+    "Eni has awarded Egyptian Maintenance Company a three-year maintenance contract.",
+    "The contract covers five production and gas-separation facilities at Iraq's Zubair field.",
+    "The Zubair field is located near Basra, according to the headline.",
+    "Only one industry-lens report was supplied, so no further details of the deal are available."
+   ],
+   "lens": {
+    "industry": "Oil & Gas Journal reports that Eni has awarded Egyptian Maintenance Company a three-year contract to maintain five production and gas-separation facilities at Iraq's Zubair field.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one source covered this story, an established industry publication, so there is no cross-lens comparison of agreement or framing. The report gives the contract term, the contractor and the scope of work, but it does not state the contract value, start date or any official reaction, and those gaps cannot be checked against other coverage. Readers should treat the account as a single-source report until other outlets confirm the details.",
+   "articles": [
+    {
+     "outlet": "ogj",
+     "title": "Eni lets maintenance contract for Zubair field work near Basra",
+     "url": "https://www.ogj.com/general-interest/news/55424452/eni-lets-maintenance-contract-for-zubair-field-near-basra",
+     "date": "2026-12-10T19:37:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "sinopec-forecasts-record-decline-in-china-s-oil-demand-for-2026-076e3",
+   "region": "apac",
+   "title": "Sinopec forecasts record decline in China's oil demand for 2026",
+   "dek": "Sinopec's outlook points to China's oil consumption falling sharply in 2026, which the report describes as a record annual drop.",
+   "tags": [
+    "Forecasts"
+   ],
+   "assets": [],
+   "keyFigures": [
+    {
+     "label": "Forecast change in China oil consumption, 2026",
+     "value": "8% decline"
+    },
+    {
+     "label": "Forecast China oil consumption, 2026",
+     "value": "716 million tonnes"
+    }
+   ],
+   "summary": [
+    "Sinopec forecasts China's oil consumption will fall 8% in 2026.",
+    "The forecast puts 2026 consumption at 716 million tonnes.",
+    "The report describes the expected fall as a record annual decline.",
+    "Supply disruptions and a shift to alternative energy are cited as the drivers."
+   ],
+   "lens": {
+    "industry": "Oil & Gas Journal, an industry outlet, reports the forecast and attributes the expected decline to supply disruptions and the shift to alternative energy.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one outlet is in this set, so there is no cross-lens agreement or framing difference to compare. The item is a forecast rather than a reported outcome, and the excerpt gives no detail on the supply disruptions or the energy shift behind it. The figures rest on a single company projection and have not been checked against other sources, so they should be treated as unverified.",
+   "articles": [
+    {
+     "outlet": "ogj",
+     "title": "Sinopec: China’s oil demand to post record decline in 2026",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55424387/sinopec-chinas-oil-demand-to-post-record-decline-in-2026",
+     "date": "2026-12-10T16:30:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "vista-and-emvolon-to-evaluate-methanol-from-associated-gas-in-argentin-835d6",
+   "region": "latam",
+   "title": "Vista and Emvolon to evaluate methanol from associated gas in Argentina",
+   "dek": "Two companies plan a study of turning associated gas from Argentine oil fields into methanol.",
+   "tags": [
+    "Upstream"
+   ],
+   "assets": [
+    "Vista",
+    "Emvolon",
+    "associated gas",
+    "Argentine oil fields",
+    "modular methanol production"
+   ],
+   "keyFigures": [],
+   "summary": [
+    "Vista and Emvolon will evaluate methanol production from associated gas in Argentina.",
+    "The assessment will look at modular methanol production units.",
+    "The feed source is associated gas produced in Argentine oil fields.",
+    "The material provided contains no timeline, volumes or investment figures."
+   ],
+   "lens": {
+    "industry": "An industry outlet reports that the companies will assess modular methanol production from associated gas in Argentine oil fields.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one industry-lens article was supplied, so there is no cross-lens comparison and no framing differences to assess. The report is brief and rests on a single excerpt, so details on scope, partners' roles and outcomes are missing. Treat the story as an early-stage evaluation announcement rather than a committed project.",
+   "articles": [
+    {
+     "outlet": "ogj",
+     "title": "Vista, Emvolon to evaluate methanol production from associated gas in Argentina",
+     "url": "https://www.ogj.com/general-interest/news/55424408/vista-emvolon-to-evaluate-methanol-production-from-associated-gas-in-argentina",
+     "date": "2026-12-10T16:18:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "repsol-reliance-and-ongc-videsh-near-deal-on-venezuela-oil-venture-1a6df",
+   "region": "apac",
+   "title": "Repsol, Reliance and ONGC Videsh near deal on Venezuela oil venture",
+   "dek": "Three companies are reportedly close to signing a joint oil agreement in Venezuela, according to a single industry report.",
+   "tags": [],
+   "assets": [
+    "Venezuela joint oil deal",
+    "Repsol SA",
+    "Reliance Industries Ltd.",
+    "ONGC Videsh Ltd."
+   ],
+   "keyFigures": [],
+   "summary": [
+    "Repsol SA, Reliance Industries Ltd. and ONGC Videsh Ltd. are reported to be close to signing a joint oil deal in Venezuela.",
+    "The report attributes the information to people familiar with the agreement, who are not named in the excerpt.",
+    "The excerpt gives no deal terms, financial value, or expected signing date.",
+    "The story comes from one industry outlet, and no other coverage was supplied for comparison."
+   ],
+   "lens": {
+    "industry": "Rigzone, an established industry outlet, reports that the three companies are close to signing a joint oil deal in Venezuela, citing people familiar with the agreement.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one article was supplied, so there is no cross-lens agreement or divergence to assess. The industry framing rests entirely on unnamed sources, and the excerpt offers no company or Venezuelan government confirmation. Terms, timing and any policy or regulatory context are missing, so readers should treat the report as unverified until corroborated.",
+   "articles": [
+    {
+     "outlet": "rigzone",
+     "title": "Repsol, Reliance, ONGC Close to Signing VEN Oil Deal",
+     "url": "https://www.rigzone.com/news/wire/repsol_reliance_ongc_close_to_signing_ven_oil_deal-10-dec-2026-185285-article/?rss=true",
+     "date": "2026-12-10T15:44:12.000Z"
     }
    ]
   }
