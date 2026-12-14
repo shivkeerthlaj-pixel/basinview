@@ -1,0 +1,1460 @@
+{
+ "generatedAt": "2026-12-14T10:00:10.558Z",
+ "summariser": "Claude (launch set); feed excerpts for newer stories",
+ "regions": [
+  {
+   "id": "global",
+   "name": "Global Markets",
+   "short": "Global"
+  },
+  {
+   "id": "mena",
+   "name": "Middle East & GCC",
+   "short": "Middle East"
+  },
+  {
+   "id": "namerica",
+   "name": "North America",
+   "short": "N. America"
+  },
+  {
+   "id": "europe",
+   "name": "Europe & North Sea",
+   "short": "Europe"
+  },
+  {
+   "id": "africa",
+   "name": "Africa",
+   "short": "Africa"
+  },
+  {
+   "id": "latam",
+   "name": "Latin America",
+   "short": "LatAm"
+  },
+  {
+   "id": "apac",
+   "name": "Asia-Pacific",
+   "short": "Asia-Pac"
+  },
+  {
+   "id": "eurasia",
+   "name": "Russia & Caspian",
+   "short": "Russia/Caspian"
+  }
+ ],
+ "stories": [
+  {
+   "id": "bp-serica-north-sea",
+   "region": "europe",
+   "title": "BP sells its UK North Sea business to Serica Energy for up to $3.6bn",
+   "dek": "BP exits a basin it has worked for six decades; Serica takes over Clair, Schiehallion and ETAP and becomes the largest listed UK North Sea producer.",
+   "tags": [
+    "M&A",
+    "Upstream",
+    "Decommissioning"
+   ],
+   "assets": [
+    "Clair",
+    "Clair Ridge",
+    "Schiehallion / Glen Lyon",
+    "ETAP"
+   ],
+   "keyFigures": [
+    {
+     "label": "Upfront",
+     "value": "$2.45bn"
+    },
+    {
+     "label": "Contingent",
+     "value": "up to $1.15bn"
+    },
+    {
+     "label": "Rights issue",
+     "value": "~$440m"
+    },
+    {
+     "label": "Staff moving",
+     "value": "~1,000"
+    }
+   ],
+   "summary": [
+    "BP agreed to sell its four producing UK North Sea assets, ETAP in the Central North Sea and Glen Lyon, Clair and Clair Ridge west of Shetland, to Serica Energy.",
+    "The price is about $2.45bn upfront plus up to $1.15bn tied to future production and project milestones; decommissioning liabilities move to Serica.",
+    "Serica will fund the deal with a fully underwritten rights issue of roughly $440m and a new bridge loan, and says the deal roughly triples its production and reserves.",
+    "BP CEO Meg O'Neill said the business no longer competes for capital inside BP's global portfolio; completion is expected by the end of 2027."
+   ],
+   "lens": {
+    "industry": "Trade press and the two companies' own releases frame this as a scale play: Serica becomes the leading listed UK North Sea company, with its hubs producing around a fifth of UK oil and gas once the deal closes. The focus is on deal mechanics, funding and the transfer of decommissioning liabilities.",
+    "general": "General and business outlets lead with the end of an era, BP leaving the North Sea after more than 60 years, and with the sterling value (up to £2.7bn). Investor sites add questions about BP's dividend cover and Serica's share issue.",
+    "policy": null
+   },
+   "comparison": "Everyone agrees on the price, the assets and the 2027 completion target. Industry coverage treats it as consolidation that keeps mature fields running longer; general coverage treats it as a symbolic retreat by a major. No policy or climate outlet in our feed has covered it yet, so questions about UK energy security, the windfall tax and decommissioning risk are missing.",
+   "articles": [
+    {
+     "outlet": "bp",
+     "title": "bp agrees sale of North Sea business to Serica Energy",
+     "url": "https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy",
+     "date": "2026-12-13T07:00:00Z"
+    },
+    {
+     "outlet": "serica",
+     "title": "Acquisition of bp's North Sea business",
+     "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-14-acquisition-bps-north-sea-business",
+     "date": "2026-12-13T07:00:00Z"
+    },
+    {
+     "outlet": "advfn",
+     "title": "Serica Energy PLC Acquisition of bp's North Sea business",
+     "url": "https://uk.advfn.com/stock-market/london/serica-energy-SER/share-news/Serica-Energy-PLC-Acquisition-of-bp-s-North-Sea-b/99890031",
+     "date": "2026-12-14T07:05:00Z"
+    },
+    {
+     "outlet": "energyvoice",
+     "title": "BP agrees $3.6bn deal to sell North Sea business to Serica Energy",
+     "url": "https://www.energyvoice.com/oilandgas/608403/bp-3-6bn-north-sea-business-serica/",
+     "date": "2026-12-14T07:20:00Z"
+    },
+    {
+     "outlet": "proactive",
+     "title": "Serica Energy strikes $2.45bn deal for BP assets to triple North Sea production",
+     "url": "https://uk.finance.yahoo.com/news/serica-energy-strikes-2-45bn-081200670.html",
+     "date": "2026-12-14T08:12:00Z"
+    },
+    {
+     "outlet": "rte",
+     "title": "BP to sell North Sea business for up to £2.7 billion to Serica",
+     "url": "https://www.rte.ie/news/business/2026/1214/1602806-bp-to-sell-north-sea-business-for-l2-7-billion-to-serica/",
+     "date": "2026-12-14T08:30:00Z"
+    },
+    {
+     "outlet": "securitiesio",
+     "title": "Serica Agrees to Buy BP's North Sea Hubs for US$2.45 Billion Upfront",
+     "url": "https://www.securities.io/serica-agrees-to-buy-bps-north-sea-hubs-for-us-2-45-billion-upfront/",
+     "date": "2026-12-14T09:00:00Z"
+    },
+    {
+     "outlet": "britbrief",
+     "title": "BP to sell North Sea oil operation after more than 60 years for £2.7bn",
+     "url": "https://britbrief.co.uk/business/energy/bp-to-sell-north-sea-oil-operation-after-60-years-for-27bn.html",
+     "date": "2026-12-14T09:10:00Z"
+    },
+    {
+     "outlet": "gurufocus",
+     "title": "BP Agrees to Sell North Sea Oil and Gas Assets for Up to $3.6 Billion",
+     "url": "https://www.gurufocus.com/news/9254309/bp-bp-agrees-to-sell-north-sea-oil-and-gas-assets-for-up-to-36-billion",
+     "date": "2026-12-14T01:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "uk-licence-ban-bill",
+   "region": "europe",
+   "title": "UK bill to permanently ban new North Sea licences reaches Parliament",
+   "dek": "The Energy Independence Bill stops new offshore licensing but allows tie-backs next to existing fields; ministers also float making producers pay for carbon storage.",
+   "tags": [
+    "Policy",
+    "Upstream",
+    "CCS"
+   ],
+   "assets": [
+    "UK Continental Shelf"
+   ],
+   "keyFigures": [
+    {
+     "label": "Extra output allowed",
+     "value": "~60m boe by 2055"
+    },
+    {
+     "label": "Headline tax rate",
+     "value": "78%"
+    }
+   ],
+   "summary": [
+    "The UK government's Energy Independence Bill, introduced on 3 December, would bar the North Sea Transition Authority from issuing new offshore licences.",
+    "Operators could still drill deposits next to fields they already hold if they tie them back to existing infrastructure; the government estimates this could add about 60 million boe by 2055.",
+    "Separately, ministers are discussing a 'carbon take-back' obligation that would require producers to arrange permanent storage for a growing share of the CO2 from the oil and gas they sell."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Business coverage stresses how small the concession is relative to the basin and notes the 78% combined tax rate operators already face.",
+    "policy": "Policy coverage focuses on who ends up paying for a carbon take-back scheme and on Scottish criticism that the costs and job losses fall on the north-east."
+   },
+   "comparison": "Coverage is thin. We found no trade-press or company reaction in our feed yet, so the industry view on licence bans and a take-back obligation is a blindspot here. Read alongside the BP/Serica deal, which happened the same month.",
+   "articles": [
+    {
+     "outlet": "yahoofin",
+     "title": "Britain Moves to Ban New North Sea Oil Licenses",
+     "url": "https://finance.yahoo.com/energy/articles/britain-moves-ban-north-sea-230000836.html",
+     "date": "2026-12-03T23:00:00Z"
+    },
+    {
+     "outlet": "factrail",
+     "title": "Britain May Make North Sea Oil Producers Pay for Carbon Storage. Who Ultimately Pays?",
+     "url": "https://factrail.ai/articles/uk-north-sea-carbon-take-back-obligation-acorn-december-2026",
+     "date": "2026-12-14T06:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "vestas-north-sea",
+   "region": "europe",
+   "title": "Vestas CEO backs extending Danish North Sea oil and gas for energy security",
+   "dek": "One of wind power's best-known executives sides with producers in Denmark's debate over its 2050 phase-out.",
+   "tags": [
+    "Policy",
+    "Energy security"
+   ],
+   "assets": [
+    "Danish North Sea"
+   ],
+   "keyFigures": [],
+   "summary": [
+    "The head of wind-turbine maker Vestas said Denmark should keep producing North Sea oil and gas for longer.",
+    "He argued that Europe's push to cut emissions should not come at the cost of energy security, putting a renewables leader on the same side as oil and gas producers."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Reported as a notable crossover: a renewables chief arguing for continued hydrocarbon output.",
+    "policy": null
+   },
+   "comparison": "Single-source story. Low coverage means it has not yet been independently confirmed or debated in our feed.",
+   "articles": [
+    {
+     "outlet": "bloomberg",
+     "title": "Vestas CEO Backs North Sea Oil, Gas Extension on Energy Security",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/vestas-ceo-backs-north-sea-oil-gas-extension-on-energy-security",
+     "date": "2026-12-10T11:23:00Z"
+    }
+   ]
+  },
+  {
+   "id": "houthi-eastwest-pipeline",
+   "region": "mena",
+   "title": "Houthis claim strikes on Saudi East-West pipeline, Jeddah port and Riyadh",
+   "dek": "Yemen's Houthis say they hit pumping station No. 9, a GASCO plant serving Riyadh and Jeddah port. Riyadh has not confirmed any damage.",
+   "tags": [
+    "Security",
+    "Midstream",
+    "Crude exports"
+   ],
+   "assets": [
+    "East-West Pipeline (Petroline)",
+    "Pump Station 9",
+    "Jeddah port",
+    "GASCO Riyadh"
+   ],
+   "keyFigures": [
+    {
+     "label": "Pipeline flow rerouted",
+     "value": "~4m b/d"
+    },
+    {
+     "label": "Share of world supply",
+     "value": "~4%"
+    },
+    {
+     "label": "Claimed targets",
+     "value": "5"
+    }
+   ],
+   "summary": [
+    "Houthi military spokesman Yahya Saree said the group carried out five operations in Saudi Arabia on 12–13 December, including pumping station No. 9 on the East-West oil pipeline, a gas facility supplying Riyadh, Riyadh's financial district and Jeddah port.",
+    "The group said the strikes caused fires and damage and called them retaliation for Saudi airstrikes in Yemen. Saudi authorities had not commented at the time of writing.",
+    "The pipeline matters because Saudi Arabia has been moving about 4m b/d to the Red Sea port of Yanbu to avoid the disrupted Strait of Hormuz."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "General and regional outlets mostly relay the Houthi statement, several noting clearly that the claims are unverified. Coverage from Turkish, Russian and Iranian-diaspora outlets carries the claim more prominently than Gulf media.",
+    "policy": "Security and analysis outlets set the attack in the wider Yemen escalation and point to a prison strike the Houthis cited as the trigger."
+   },
+   "comparison": "Coverage splits on how much weight to give an unverified claim. Some outlets headline the claim as fact; others stress that Saudi Arabia has not confirmed it. No trade-press outlet in our feed had yet assessed actual flow impact, which is the key question for crude exporters.",
+   "articles": [
+    {
+     "outlet": "iranintl",
+     "title": "Iran-backed Houthis claim attacks on Jeddah port, Saudi oil pipeline",
+     "url": "https://www.iranintl.com/en/202612134840",
+     "date": "2026-12-13T01:10:00Z"
+    },
+    {
+     "outlet": "globaleye24",
+     "title": "Houthis claim new strikes on Saudi pipeline, port and gas plant",
+     "url": "https://globaleye24.com/news/houthis-claim-new-strikes-on-saudi-pipeline-port-and-gas-plant-5145",
+     "date": "2026-12-13T01:09:00Z"
+    },
+    {
+     "outlet": "clashreport",
+     "title": "Houthis Claim Strikes on Saudi Oil Pipeline, Jeddah Port and Riyadh",
+     "url": "https://clashreport.com/world/articles/houthis-claim-strikes-on-saudi-oil-pipeline-jeddah-port-and-riyadh-j4ll8mm4igo",
+     "date": "2026-12-13T01:43:00Z"
+    },
+    {
+     "outlet": "tafs",
+     "title": "Houthis claim attacks on oil pipeline, Riyadh financial district and port of Jeddah",
+     "url": "https://tafs.uz/en/2026/12/13/houthis-claim-attacks-on-oil-pipeline-riyadh-financial-district-and-port-of-jeddah",
+     "date": "2026-12-13T03:53:00Z"
+    },
+    {
+     "outlet": "tribune",
+     "title": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+     "url": "https://tribune.com.pk/story/2645332/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port",
+     "date": "2026-12-13T06:00:00Z"
+    },
+    {
+     "outlet": "anews",
+     "title": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+     "url": "https://www.anews.com.tr/middle-east/2026/12/13/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port",
+     "date": "2026-12-13T10:17:00Z"
+    },
+    {
+     "outlet": "yenisafak",
+     "title": "Houthis claim attacks on Saudi pipeline, Riyadh district, Jeddah Port",
+     "url": "https://en.yenisafak.com/world/houthis-claim-attacks-on-saudi-pipeline-riyadh-district-jeddah-port-3726659",
+     "date": "2026-12-13T10:31:00Z"
+    },
+    {
+     "outlet": "defensepost",
+     "title": "Houthis Claim Five Attacks on Saudi Pipeline, Jeddah Port, Riyadh",
+     "url": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/",
+     "date": "2026-12-13T12:00:00Z"
+    },
+    {
+     "outlet": "rt",
+     "title": "Houthis claim attacks on Saudi port and oil pipeline",
+     "url": "https://rt-english.com/news/650094-houthi-attack-saudi-port-oil-pipeline/",
+     "date": "2026-12-13T17:25:00Z"
+    }
+   ]
+  },
+  {
+   "id": "qatar-lng-tanker-attack",
+   "region": "mena",
+   "title": "Qatar blames Iran after LNG carrier Umm Slal is hit in the Strait of Hormuz",
+   "dek": "The Nakilat-owned Q-Max caught fire on an outbound transit, threatening a fragile recovery in Qatari LNG exports.",
+   "tags": [
+    "Security",
+    "LNG",
+    "Shipping"
+   ],
+   "assets": [
+    "Umm Slal (Q-Max)",
+    "Ras Laffan",
+    "Strait of Hormuz"
+   ],
+   "keyFigures": [
+    {
+     "label": "Qatar LNG via Hormuz",
+     "value": "~93%"
+    },
+    {
+     "label": "Exports vs pre-war",
+     "value": "~40%"
+    },
+    {
+     "label": "Capacity lost since March",
+     "value": "~17%"
+    }
+   ],
+   "summary": [
+    "The Qatari LNG carrier Umm Slal was struck by an unidentified projectile north of Khasab on 7 December and caught fire; no crew were reported hurt.",
+    "Qatar's Foreign Ministry blamed Iran the next day. The ship is owned by Nakilat, which is still assessing the damage.",
+    "The attack comes as Qatar tries to rebuild exports. Berthings at Ras Laffan reached a wartime high in November, but exports are estimated at only around 40% of pre-war levels."
+   ],
+   "lens": {
+    "industry": "Shipping and trade outlets focus on what it means for LNG flows, noting no immediate sign that Qatar will slow shipments but that traders are watching closely.",
+    "general": null,
+    "policy": "Policy and regional analysts stress Qatar's dependence on Hormuz as its only viable export route, the fiscal hit (a 2026 deficit of about QAR 54bn) and the risk that force majeure runs past year-end."
+   },
+   "comparison": "Both lenses agree on the facts of the strike. Industry coverage asks how cargoes will move; policy coverage asks how long Qatar can absorb the shock and who is to blame. Mainstream general outlets are underrepresented in our feed for this story.",
+   "articles": [
+    {
+     "outlet": "gcaptain",
+     "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
+     "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
+     "date": "2026-12-08T06:00:00Z"
+    },
+    {
+     "outlet": "almonitor",
+     "title": "Qatar blames Iran for LNG tanker attack in Strait of Hormuz as exports lag",
+     "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag",
+     "date": "2026-12-08T14:00:00Z"
+    },
+    {
+     "outlet": "indrastra",
+     "title": "Qatar Can Afford the Hormuz Shock but Cannot Route Around It",
+     "url": "https://www.indrastra.com/2026/12/qatar-can-afford-hormuz-shock-but.html",
+     "date": "2026-12-12T09:00:00Z"
+    },
+    {
+     "outlet": "innovationattorney",
+     "title": "Iran's War on Gulf Shipping",
+     "url": "https://theinnovationattorney.substack.com/p/irans-war-on-gulf-shipping",
+     "date": "2026-12-13T09:00:00Z"
+    },
+    {
+     "outlet": "garowe",
+     "title": "Hormuz Crisis Cuts Deep Into Gulf Economies as Shock Spreads to the Horn of Africa",
+     "url": "https://www.garoweonline.com/en/news/world/gulf-states/hormuz-crisis-cuts-deep-into-gulf-economies-as-shock-spreads-to-the-horn-of-africa",
+     "date": "2026-12-13T08:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "qatarenergy-2029-us-lng",
+   "region": "mena",
+   "title": "QatarEnergy: lost LNG trains will not return until 2029, and it will buy more US LNG",
+   "dek": "Two of 14 trains (about 17% of capacity) stay offline until mid to late 2029, and North Field expansion is delayed because equipment cannot reach Qatar.",
+   "tags": [
+    "LNG",
+    "Upstream",
+    "Trading"
+   ],
+   "assets": [
+    "Ras Laffan",
+    "North Field East",
+    "North Field South",
+    "Pearl GTL"
+   ],
+   "keyFigures": [
+    {
+     "label": "Capacity offline",
+     "value": "~17%"
+    },
+    {
+     "label": "Back online",
+     "value": "mid to late 2029"
+    },
+    {
+     "label": "New US LNG sought",
+     "value": "7–10 mtpa"
+    },
+    {
+     "label": "NFE start",
+     "value": "H1 2027"
+    }
+   ],
+   "summary": [
+    "Energy minister and QatarEnergy CEO Saad al-Kaabi told the Doha Forum that two of the company's 14 LNG trains, about 17% of export capacity, will not return until mid to late 2029.",
+    "North Field South and part of North Field West are delayed because equipment cannot be shipped in through Hormuz. North Field East is still expected to start commissioning in the first half of 2027, and Pearl GTL should restart within weeks.",
+    "QatarEnergy plans to contract another 7–10 million tonnes a year of US LNG. Al-Kaabi said this would make it the world's largest LNG trader as well as seller."
+   ],
+   "lens": {
+    "industry": "Energy trade outlets focus on the timeline: when each train and expansion phase returns, and why spot gas prices still fell that week despite the news.",
+    "general": "General and business coverage leads with the strategic shift: the world's top LNG seller is also becoming a major buyer, and talk of Hormuz normalising was premature.",
+    "policy": null
+   },
+   "comparison": "Sources agree on the dates. They differ on emphasis: market tightness and pricing on one side, Qatar's strategic pivot to trading on the other.",
+   "articles": [
+    {
+     "outlet": "yahoofin",
+     "title": "Qatar LNG Squeeze to Extend into 2029",
+     "url": "https://finance.yahoo.com/energy/articles/qatar-lng-squeeze-extend-2029-000000636.html",
+     "date": "2026-12-08T00:00:00Z"
+    },
+    {
+     "outlet": "energynewsbeat",
+     "title": "Qatar's 17% LNG Loss Lasts Until 2029, and Hormuz Is Delaying Its Expansion",
+     "url": "https://energynewsbeat.co/lng/qatars-17-lng-loss-lasts-until-2029-and-hormuz-is-delaying-its-expansion/",
+     "date": "2026-12-06T10:00:00Z"
+    },
+    {
+     "outlet": "euronews",
+     "title": "QatarEnergy turns to US LNG as Hormuz crisis puts pressure on global energy markets",
+     "url": "https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets",
+     "date": "2026-12-08T09:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "brent-rebound-houthi",
+   "region": "global",
+   "title": "Brent rebounds to about $85.7 after Houthi claims, a day after a four-month low",
+   "dek": "Crude reversed part of Friday's 6% drop, but the move was muted, a sign the market now prices confirmed lost barrels rather than headlines.",
+   "tags": [
+    "Prices",
+    "Security"
+   ],
+   "assets": [
+    "Brent",
+    "WTI"
+   ],
+   "keyFigures": [
+    {
+     "label": "Brent (14 Dec)",
+     "value": "~$85.71"
+    },
+    {
+     "label": "WTI (14 Dec)",
+     "value": "~$77.93"
+    },
+    {
+     "label": "Brent close, 11 Dec",
+     "value": "$84.77"
+    },
+    {
+     "label": "11 Dec move",
+     "value": "−6%"
+    }
+   ],
+   "summary": [
+    "Brent rose about 1% to roughly $85.71 a barrel on Monday 14 December, and WTI to about $77.93, after the Houthis claimed weekend attacks on Saudi infrastructure.",
+    "On Friday 11 December Brent fell about 6% to $84.77, its lowest close since late August, as hopes of a ceasefire outweighed an unverified Iranian claim that tankers had hit mines.",
+    "Earlier in the month Brent traded near $90–92 as Hormuz shipping attacks offset rising US output and inventory builds."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Market-news sites frame the move as a risk premium returning but capped by glut expectations, record US output and the IEA's lower surplus forecast.",
+    "policy": null
+   },
+   "comparison": "Almost all coverage of this story in our feed comes from automated or AI-assisted market sites, which we rate 'unverified'. Treat exact intraday prices as indicative and check them against an exchange or a wire service.",
+   "articles": [
+    {
+     "outlet": "finscans",
+     "title": "Brent Rallies to $85.71 as Houthi Attacks Target Saudi Infrastructure",
+     "url": "https://finscans.com/news/2026/12/14/brent-rallies-to-8571-as-houthi-attacks-target-saudi",
+     "date": "2026-12-14T07:00:00Z"
+    },
+    {
+     "outlet": "gazewire",
+     "title": "Oil Prices Recover on Red Sea Risk Premium, IEA Supply Revision",
+     "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/oil-prices-recover-on-red-sea-risk-premium-iea-supply-revision",
+     "date": "2026-12-14T09:20:00Z"
+    },
+    {
+     "outlet": "discoveryalert",
+     "title": "Oil Price Floor Holds as Brent Shrugs Off Houthi Threats",
+     "url": "https://discoveryalert.com/analysis/oil-price-floor-houthi-threats-brent-december-2026/",
+     "date": "2026-12-14T05:00:00Z"
+    },
+    {
+     "outlet": "discoveryalert",
+     "title": "Strait of Hormuz Oil Risk: Brent Slides 6% on Peace Hopes",
+     "url": "https://discoveryalert.com/analysis/strait-hormuz-oil-risk-december-2026/",
+     "date": "2026-12-13T05:00:00Z"
+    },
+    {
+     "outlet": "piqmarkets",
+     "title": "Brent crude rises 0.24% to $90.66 as Hormuz attacks offset supply",
+     "url": "https://piqmarkets.com/story/brent-crude-rises-0-24-to-90-66-as-hormuz-attacks-offset-supply",
+     "date": "2026-12-01T10:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "iea-omr-december",
+   "region": "global",
+   "title": "IEA cuts 2027 supply forecast as attacks on tankers and infrastructure spread",
+   "dek": "The December Oil Market Report trims the 2027 surplus to 2.5m b/d and says supply from seven of the ten largest producers has become more volatile.",
+   "tags": [
+    "Forecasts",
+    "Supply",
+    "Demand"
+   ],
+   "assets": [
+    "Global oil balance"
+   ],
+   "keyFigures": [
+    {
+     "label": "2027 supply forecast",
+     "value": "106.9m b/d (−1.3m)"
+    },
+    {
+     "label": "2027 surplus",
+     "value": "2.5m b/d (was 3.8m)"
+    },
+    {
+     "label": "Nov supply",
+     "value": "103.1m b/d (−2.3m m/m)"
+    },
+    {
+     "label": "2026 demand",
+     "value": "−2.7m b/d"
+    }
+   ],
+   "summary": [
+    "The IEA lowered its 2027 global supply forecast by 1.3m b/d to 106.9m b/d, citing security risks and the lack of new OPEC+ targets for next year.",
+    "Global supply fell 2.3m b/d month on month in November to 103.1m b/d as attacks on Middle East and Russian energy infrastructure intensified, undoing most of October's recovery.",
+    "The agency still sees surpluses in Q4 2026 and in 2027, now about 2.5m b/d in 2027 versus 3.8m b/d before, and expects 2026 demand to contract by 2.7m b/d."
+   ],
+   "lens": {
+    "industry": "Trade press picks out the supply numbers, the 2.3m b/d November drop and the 1.3m b/d forecast cut, and their meaning for producers' 2027 plans.",
+    "general": "Wire and general coverage leads with the smaller surplus and the IEA's warning that attacks could push the market back into deficit.",
+    "policy": "The IEA's own report is the primary source. It frames the outlook around security risk and explicitly links it to OPEC+ not setting 2027 targets."
+   },
+   "comparison": "Well covered across all three lenses, and consistent on the numbers. Differences are mostly in headline choice: 'supply forecast cut' in the trade press versus 'smaller glut' in general news.",
+   "articles": [
+    {
+     "outlet": "iea",
+     "title": "Oil Market Report - December 2026",
+     "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+     "date": "2026-12-11T08:00:00Z"
+    },
+    {
+     "outlet": "ogj",
+     "title": "IEA cuts 2027 oil supply forecast as disruptions intensify",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55424614/iea-cuts-2027-oil-supply-forecast-as-disruptions-intensify",
+     "date": "2026-12-11T14:00:00Z"
+    },
+    {
+     "outlet": "theedge",
+     "title": "World oil market to see smaller surplus in 2027, IEA says",
+     "url": "https://theedgemalaysia.com/node/829381",
+     "date": "2026-12-11T10:00:00Z"
+    },
+    {
+     "outlet": "gcaptain",
+     "title": "World Oil Market to See Smaller Surplus in 2027",
+     "url": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/",
+     "date": "2026-12-11T11:00:00Z"
+    },
+    {
+     "outlet": "zawya",
+     "title": "World oil market to see smaller surplus in 2027, IEA says",
+     "url": "https://www.zawya.com/en/projects/commodities/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-2909418",
+     "date": "2026-12-11T11:30:00Z"
+    },
+    {
+     "outlet": "egyptoilgas",
+     "title": "IEA Sees Oil Demand Falling by 2.7 Mmbbl/d in 2026 as Supply Risks Persist",
+     "url": "https://egyptoil-gas.com/news/iea-sees-oil-demand-falling-by-2-7-mmbbl-d-in-2026-as-supply-risks-persist/",
+     "date": "2026-12-12T08:00:00Z"
+    },
+    {
+     "outlet": "nationthailand",
+     "title": "IEA lowers 2027 global oil supply forecast amid rising security risks",
+     "url": "https://www.nationthailand.com/business/economy/40074531",
+     "date": "2026-12-11T12:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "chevron-2027-capex",
+   "region": "namerica",
+   "title": "Chevron trims US shale spending 15% and shifts 2027 growth capital abroad",
+   "dek": "A $18.5–19.5bn budget holds the Permian flat and steers growth to Argentina, Guyana, West Africa and the Eastern Mediterranean.",
+   "tags": [
+    "Capex",
+    "Upstream",
+    "Shale"
+   ],
+   "assets": [
+    "Permian",
+    "DJ Basin",
+    "Bakken",
+    "Vaca Muerta",
+    "Stabroek"
+   ],
+   "keyFigures": [
+    {
+     "label": "2027 organic capex",
+     "value": "$18.5–19.5bn"
+    },
+    {
+     "label": "US shale capex",
+     "value": "~$5.0bn (−15%)"
+    },
+    {
+     "label": "Intl upstream",
+     "value": "$10.1–10.5bn"
+    },
+    {
+     "label": "US output target",
+     "value": ">2m boe/d"
+    }
+   ],
+   "summary": [
+    "Chevron set 2027 organic capex at $18.5–19.5bn, below the midpoint of its $18–21bn long-term range, plus $2.4–2.8bn for affiliates.",
+    "Spending on US shale and tight assets (Permian, DJ, Bakken) falls about 15% to roughly $5bn, while still targeting more than 2m boe/d of US output for a second year.",
+    "International upstream spending rises to as much as $10.5bn from $8.1bn, with growth projects in Argentina, Guyana, West Africa and the Eastern Mediterranean; offshore capex is about $9bn.",
+    "Management has said it plans to hold Permian output roughly flat through the 2030s, while Exxon is still targeting Permian growth."
+   ],
+   "lens": {
+    "industry": "Trade press treats it as a capital-discipline story: lower cost per barrel in the Permian, more exploration abroad, and a contrast with Exxon's growth plan.",
+    "general": "Business news leads with the headline split: less shale, more overseas, despite this year's high oil prices.",
+    "policy": null
+   },
+   "comparison": "Consistent facts across outlets. The industry lens explains why holding the Permian flat is good economics; the general lens frames it as US shale losing its growth engine.",
+   "articles": [
+    {
+     "outlet": "oilandgas360",
+     "title": "Chevron announces 2027 capex budget of $18.5 to $19.5 billion",
+     "url": "https://www.oilandgas360.com/chevron-announces-2027-capex-budget-of-18-5-to-19-5-billion/",
+     "date": "2026-12-02T21:00:00Z"
+    },
+    {
+     "outlet": "spglobal",
+     "title": "Chevron raises 2027 capex by $500M, sees US oil output at over 2M boe/d",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120326-chevron-raises-2027-capex-by-500m-sees-us-oil-output-at-over-2m-boed",
+     "date": "2026-12-03T10:00:00Z"
+    },
+    {
+     "outlet": "ogj",
+     "title": "Chevron sets 2027 capital spending budget at $18.5-19.5 billion",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55422818/chevron-sets-2027-capital-spending-budget-at-185-195-billion",
+     "date": "2026-12-03T14:00:00Z"
+    },
+    {
+     "outlet": "oilprice",
+     "title": "Chevron Cuts US Shale Spending as Overseas Oil Investment Surges",
+     "url": "https://oilprice.com/Company-News/Chevron-Cuts-US-Shale-Spending-as-Overseas-Oil-Investment-Surges.html",
+     "date": "2026-12-03T16:00:00Z"
+    },
+    {
+     "outlet": "benzinga",
+     "title": "Chevron sets 2027 capex budget",
+     "url": "https://www.benzinga.com/node/63821034",
+     "date": "2026-12-02T22:00:00Z"
+    },
+    {
+     "outlet": "webull",
+     "title": "Chevron Tightens US Shale Spending, Bets Billions on Overseas Growth",
+     "url": "https://www.webull.com/news/16029228790866944",
+     "date": "2026-12-03T00:30:00Z"
+    },
+    {
+     "outlet": "oilprice",
+     "title": "Chevron Plans to Hold Its Permian Output Flat Through the 2030s",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Chevron-Plans-to-Hold-Its-Permian-Output-Flat-Through-the-2030s.html",
+     "date": "2026-12-12T12:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "us-lng-record-henry-hub",
+   "region": "namerica",
+   "title": "US LNG exports hit records while Henry Hub stays cheap",
+   "dek": "Record feedgas and new Gulf Coast trains are pushing exports toward 19 Bcf/d in 2027, but storage and output keep US prices far below Europe and Asia.",
+   "tags": [
+    "LNG",
+    "Gas",
+    "Prices"
+   ],
+   "assets": [
+    "Henry Hub",
+    "Corpus Christi LNG",
+    "Golden Pass LNG"
+   ],
+   "keyFigures": [
+    {
+     "label": "2027 LNG exports (EIA)",
+     "value": "19.2 Bcf/d"
+    },
+    {
+     "label": "vs 2025",
+     "value": "+27%"
+    },
+    {
+     "label": "Henry Hub, early Dec",
+     "value": "~$3.5–3.7/MMBtu"
+    },
+    {
+     "label": "Winter price vs last",
+     "value": "~−33 to −36%"
+    }
+   ],
+   "summary": [
+    "The EIA's December outlook forecasts US LNG exports of 19.2 Bcf/d in 2027, 27% above 2025, as three Gulf Coast facilities start up.",
+    "Feedgas to export terminals hit record highs in early December, and the Department of Energy approved additional exports from Corpus Christi LNG on 1 December.",
+    "Despite that, Henry Hub has stayed around $3.5–3.7/MMBtu. Storage is above the five-year average, and the EIA expects winter prices about a third below last winter's."
+   ],
+   "lens": {
+    "industry": "LNG and gas trade outlets explain the paradox: record exports but cheap domestic gas, driven by production growth and full storage.",
+    "general": null,
+    "policy": "The EIA's outlook is the primary source for the forecasts, set against the wider shift of Qatari and Asian buyers toward US supply."
+   },
+   "comparison": "No mainstream general-news coverage in our feed. Industry and agency sources agree on direction; the main unknown is how quickly new trains ramp up in 2027.",
+   "articles": [
+    {
+     "outlet": "eia",
+     "title": "Short-Term Energy Outlook, December 2026",
+     "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+     "date": "2026-12-08T15:00:00Z"
+    },
+    {
+     "outlet": "globallnghub",
+     "title": "Natural gas prices weekly update – JKM, TTF and Henry Hub (7 December 2026)",
+     "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-7-december-2026/",
+     "date": "2026-12-07T09:00:00Z"
+    },
+    {
+     "outlet": "energynewsbeat",
+     "title": "Why U.S. Gas Stays Cheap Even as LNG Exports Hit a Record",
+     "url": "https://energynewsbeat.co/lng/why-u-s-gas-stays-cheap-even-as-lng-exports-hit-a-record/",
+     "date": "2026-12-02T12:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "exxon-lng-mozambique-png",
+   "region": "africa",
+   "title": "Exxon set to approve about $45bn of LNG in Mozambique and Papua New Guinea",
+   "dek": "FT report: about $30bn for Rovuma LNG and $14.5bn for Papua LNG within weeks, as Exxon pushes to become an LNG 'global powerhouse'.",
+   "tags": [
+    "LNG",
+    "FID",
+    "Upstream"
+   ],
+   "assets": [
+    "Rovuma LNG",
+    "Papua LNG"
+   ],
+   "keyFigures": [
+    {
+     "label": "Rovuma LNG",
+     "value": "~$30bn"
+    },
+    {
+     "label": "Papua LNG",
+     "value": "~$14.5bn"
+    },
+    {
+     "label": "Rovuma capacity",
+     "value": "~18.6 mtpa"
+    }
+   ],
+   "summary": [
+    "Exxon Mobil is preparing to approve construction of two large LNG plants within weeks, according to the Financial Times, as relayed by Reuters.",
+    "The plan is to commit about $30bn to Rovuma LNG in Mozambique and $14.5bn to Papua LNG. Exxon's LNG head said the company will also weigh more US investment and expand trading.",
+    "As of 9–10 December no final investment decision had been formally announced for Rovuma."
+   ],
+   "lens": {
+    "industry": "Energy trade coverage frames it as Exxon's push to diversify LNG supply away from Hormuz-exposed sources.",
+    "general": "Business news relays the FT report and the size of the commitment.",
+    "policy": null
+   },
+   "comparison": "All coverage traces back to one Financial Times report, so this is one source amplified rather than independent confirmation. Watch for an official Exxon or Mozambican government announcement.",
+   "articles": [
+    {
+     "outlet": "energynow",
+     "title": "Exxon to Approve Major LNG Plants in Mozambique and Papua New Guinea",
+     "url": "https://energynow.com/2026/12/exxon-to-approve-major-lng-plants-in-mozambique-and-papua-new-guinea/",
+     "date": "2026-12-14T06:00:00Z"
+    },
+    {
+     "outlet": "investing",
+     "title": "Exxon Mobil set to reportedly approve $45 billion LNG projects in Mozambique, PNG",
+     "url": "https://www.investing.com/news/company-news/exxon-mobil-set-to-reportedly-approve-45-billion-lng-projects-in-mozambique-png-5083971",
+     "date": "2026-12-13T08:42:00Z"
+    }
+   ]
+  },
+  {
+   "id": "mozambique-tax-local-content",
+   "region": "africa",
+   "title": "Mozambique rewrites petroleum tax and local-content rules ahead of LNG wave",
+   "dek": "Cabinet approves a petroleum tax bill, and a new decree sets 2027 procurement-plan deadlines and fines for operators.",
+   "tags": [
+    "Policy",
+    "LNG",
+    "Fiscal"
+   ],
+   "assets": [
+    "Rovuma LNG",
+    "Mozambique LNG",
+    "Coral South",
+    "Coral North",
+    "Pande-Temane"
+   ],
+   "keyFigures": [
+    {
+     "label": "Decree",
+     "value": "88/2026"
+    },
+    {
+     "label": "Plans due",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Missed report fine",
+     "value": "US$150,000"
+    }
+   ],
+   "summary": [
+    "On 1 December Mozambique's cabinet approved a bill updating petroleum taxation and investment incentives to match the scale of new gas projects.",
+    "Decree 88/2026, published on 7 December, requires 2027 procurement plans by 31 December. It fines a missed report US$150,000 and false information 1–10% of contract value.",
+    "At a London summit, the chairman of state company ENH argued that local content should be judged by lasting capability, not contracts won."
+   ],
+   "lens": {
+    "industry": "Industry-focused outlets stress supply-chain capability and the expected jump in spending.",
+    "general": "Business news covers the tax bill and its link to the revised $26bn Rovuma development plan.",
+    "policy": null
+   },
+   "comparison": "Coverage agrees on the rules. One of the three sources is an automated aggregator, so check decree details against the official gazette.",
+   "articles": [
+    {
+     "outlet": "ecofin",
+     "title": "Mozambique Reviews Oil and Gas Tax Rules Ahead of Major LNG Developments",
+     "url": "https://www.ecofinagency.com/news-industry/0312-61442-mozambique-reviews-oil-and-gas-tax-rules-ahead-of-major-lng-developments",
+     "date": "2026-12-03T11:07:00Z"
+    },
+    {
+     "outlet": "mozminingj",
+     "title": "Businesses Behind Africa's Oil and Gas Boom May Matter More Than the Barrels",
+     "url": "https://mozambiqueminingjournal.com/businesses-behind-africas-oil-and-gas-boom-may-matter-more-than-the-barrels/",
+     "date": "2026-12-08T09:00:00Z"
+    },
+    {
+     "outlet": "discoveryalert",
+     "title": "Mozambique Local Content: What LNG Investment Delivers to Locals",
+     "url": "https://discoveryalert.com/analysis/mozambique-local-content-lng-investment-december-2026/",
+     "date": "2026-12-11T05:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-november-output",
+   "region": "africa",
+   "title": "Nigeria's November output rises to 1.716m b/d, above its OPEC quota again",
+   "dek": "The regulator credits steadier field operations and no major pipeline outages, while growth this decade is expected to rest on gas and local producers.",
+   "tags": [
+    "Production",
+    "Upstream",
+    "OPEC+"
+   ],
+   "assets": [
+    "Bonga North",
+    "Ubeta",
+    "Niger Delta pipelines"
+   ],
+   "keyFigures": [
+    {
+     "label": "Nov crude + condensate",
+     "value": "1.716m b/d"
+    },
+    {
+     "label": "Oct crude (NNPC)",
+     "value": "1.44m b/d"
+    },
+    {
+     "label": "Budget price",
+     "value": "$64.85/bbl"
+    }
+   ],
+   "summary": [
+    "The Nigerian Upstream Petroleum Regulatory Commission said crude and condensate averaged 1.716m b/d in November, again above Nigeria's OPEC ceiling.",
+    "NNPC's separate October data showed crude alone at 1.44m b/d, with combined crude, condensate and NGL sales at a 2026 high outside June.",
+    "The African Energy Chamber says growth this decade will rely on gas and local producers because new deepwater fields will start late."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Regional and business outlets focus on the quota overshoot, budget assumptions and the crackdown on oil theft.",
+    "policy": null
+   },
+   "comparison": "The headline figures mix crude-only and crude-plus-condensate numbers from different agencies, a common source of confusion. Compare like for like before quoting.",
+   "articles": [
+    {
+     "outlet": "riotimes",
+     "title": "Nigeria November Oil Output Rises to 1.7M",
+     "url": "https://www.riotimesonline.com/nigeria-november-2026-oil-output-rises-1-7m-barrels/",
+     "date": "2026-12-13T10:50:00Z"
+    },
+    {
+     "outlet": "finscans",
+     "title": "Nigeria Crude Output Slips to 1.44 Million Bpd as Sales Hit 26.86 Million Boe",
+     "url": "https://finscans.com/news/2026/12/11/nigeria-crude-output-slips-to-144-million-bpd-as-sales-hit",
+     "date": "2026-12-11T08:00:00Z"
+    },
+    {
+     "outlet": "intellinews",
+     "title": "Nigeria's output growth rests on gas and local producers as deepwater lags – African Energy Chamber",
+     "url": "https://www.intellinews.com/nigerias-output-growth-rests-on-gas-and-local-producers-as-deepwater-lags-african-energy-chamber/",
+     "date": "2026-12-10T09:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-gas-30bn",
+   "region": "africa",
+   "title": "Nigeria targets $30bn of gas investment and 12 bcf/d by 2030",
+   "dek": "Officials also hail 62% local content in oil and gas and aim for 70% by 2027.",
+   "tags": [
+    "Gas",
+    "Policy",
+    "Local content"
+   ],
+   "assets": [
+    "Nigeria LNG",
+    "AKK pipeline"
+   ],
+   "keyFigures": [
+    {
+     "label": "Gas output 2025",
+     "value": "7.61 bcf/d"
+    },
+    {
+     "label": "2030 target",
+     "value": "12 bcf/d"
+    },
+    {
+     "label": "Local content",
+     "value": "62% → 70% by 2027"
+    },
+    {
+     "label": "NLNG utilisation",
+     "value": "87%"
+    }
+   ],
+   "summary": [
+    "At a gas stakeholders' symposium in Abuja, Minister of State for Gas Ekperikpe Ekpo said Nigeria is targeting $30bn of gas investment and 12 bcf/d of production by 2030.",
+    "Gas output rose from 6.83 bcf/d in 2023 to an average of 7.61 bcf/d in 2025. First gas deliveries to Abuja are expected before end-2026, with Kaduna and Kano in 2027.",
+    "Separately, ministers said Nigerian content in the sector has reached 62% and set a 70% target for 2027, while NLNG utilisation rose to 87%."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Nigerian press relays the government targets largely without challenge.",
+    "policy": null
+   },
+   "comparison": "Coverage relies on official statements. There is no independent analysis in our feed of whether the 2030 target is achievable.",
+   "articles": [
+    {
+     "outlet": "thisday",
+     "title": "Ekpo: Nigeria Targeting $30bn Gas Investment, 12bcf Daily Production by 2030",
+     "url": "https://www.thisdaylive.com/2026/12/12/ekpo-nigeria-targeting-30bn-gas-investment-12bcf-daily-production-by-2030/",
+     "date": "2026-12-12T06:00:00Z"
+    },
+    {
+     "outlet": "allafrica",
+     "title": "Nigeria Targets 70 Percent Local Content in Oil, Gas By 2027 As Ministers Hail 62 Percent Milestone",
+     "url": "https://allafrica.com/stories/202612040270.html",
+     "date": "2026-12-04T08:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "exxon-guyana-1-1m",
+   "region": "latam",
+   "title": "Exxon lifts Guyana capacity to 1.1m b/d as a new adjacent block sits in legal limbo",
+   "dek": "The Stabroek consortium keeps growing, but the neighbouring block lies in territory disputed with Venezuela before the ICJ.",
+   "tags": [
+    "Upstream",
+    "Production",
+    "Geopolitics"
+   ],
+   "assets": [
+    "Stabroek",
+    "Uaru"
+   ],
+   "keyFigures": [
+    {
+     "label": "Capacity",
+     "value": "1.1m b/d"
+    },
+    {
+     "label": "Exports",
+     "value": "~1m b/d"
+    },
+    {
+     "label": "Discovered",
+     "value": ">11bn boe"
+    }
+   ],
+   "summary": [
+    "The Exxon-led consortium has raised Guyana's oil production capacity to about 1.1m b/d, and the country now exports around 1m b/d.",
+    "Exxon has also taken control of an offshore block next to Stabroek, but the area is caught up in the Guyana–Venezuela border case at the International Court of Justice, which could take years."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Coverage frames Guyana's rapid rise and the unresolved territorial risk.",
+    "policy": null
+   },
+   "comparison": "Single-source story in our feed. The ICJ dispute is the key risk to watch.",
+   "articles": [
+    {
+     "outlet": "yahoofin",
+     "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
+     "url": "https://finance.yahoo.com/energy/articles/exxon-hits-1-1-million-220000393.html",
+     "date": "2026-12-13T22:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "sinopec-china-peak-demand",
+   "region": "apac",
+   "title": "Sinopec says China's oil demand peaked in 2025 and will fall a record 8% this year",
+   "dek": "The war-driven price spike sped up the switch to EVs; gasoline is seen down 9.5% and diesel down 12%.",
+   "tags": [
+    "Demand",
+    "Refining",
+    "Energy transition"
+   ],
+   "assets": [
+    "China refined products"
+   ],
+   "keyFigures": [
+    {
+     "label": "2026 oil demand",
+     "value": "716 mt (−8%)"
+    },
+    {
+     "label": "2027",
+     "value": "~720 mt"
+    },
+    {
+     "label": "Refined products",
+     "value": "356 mt (−9.5%)"
+    },
+    {
+     "label": "Diesel",
+     "value": "−12%"
+    }
+   ],
+   "summary": [
+    "Sinopec's Economics & Development Research Institute forecasts Chinese oil consumption will fall about 8% in 2026 to 716 million tonnes, the biggest annual drop on record, with a modest rebound to about 720 mt in 2027.",
+    "The institute now believes China's demand already peaked in 2025, earlier than its previous 2026–27 estimate.",
+    "Refined product consumption is seen falling 9.5% to 356 mt, its lowest since the pandemic, with gasoline down 9.5% and diesel down 12%, driven by supply disruptions and faster electrification."
+   ],
+   "lens": {
+    "industry": "Trade press reports the figures in detail and the implications for refiners.",
+    "general": "General and regional coverage, including Gulf-based outlets, asks what a Chinese peak means for exporters from the Gulf to Latin America that have relied on Chinese demand.",
+    "policy": null
+   },
+   "comparison": "Widely covered and consistent on numbers. Several outlets in the feed are automated aggregators restating the same Bloomberg/Reuters report, so the effective number of independent sources is lower than the count suggests.",
+   "articles": [
+    {
+     "outlet": "bloomberg",
+     "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war",
+     "date": "2026-12-10T04:18:00Z"
+    },
+    {
+     "outlet": "ogj",
+     "title": "Sinopec: China's oil demand to post record decline in 2026",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55424387/sinopec-chinas-oil-demand-to-post-record-decline-in-2026",
+     "date": "2026-12-10T15:00:00Z"
+    },
+    {
+     "outlet": "rigzone",
+     "title": "China Oil Demand at Record Low following Iran War, Sinopec Says",
+     "url": "https://www.rigzone.com/news/wire/china_oil_demand_at_record_low_following_iran_war_sinopec_says-10-dec-2026-185278-article/",
+     "date": "2026-12-10T07:59:00Z"
+    },
+    {
+     "outlet": "yahoofin",
+     "title": "China Faces Its Biggest Oil Demand Slump on Record",
+     "url": "https://finance.yahoo.com/energy/articles/china-faces-biggest-oil-demand-083000186.html",
+     "date": "2026-12-10T08:30:00Z"
+    },
+    {
+     "outlet": "oilprice",
+     "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+     "date": "2026-12-11T17:30:00Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+     "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others",
+     "date": "2026-12-13T10:00:00Z"
+    },
+    {
+     "outlet": "finscans",
+     "title": "Sinopec Declares China Oil Demand Peaked in 2025, Forecasting 8% Drop in 2026",
+     "url": "https://finscans.com/news/2026/12/11/sinopec-declares-china-oil-demand-peaked-in-2025",
+     "date": "2026-12-11T08:00:00Z"
+    },
+    {
+     "outlet": "archyde",
+     "title": "Sinopec: China Oil Demand Peaked in 2025, Set for Record 8% Drop This Year",
+     "url": "https://www.archyde.com/sinopec-china-oil-demand-peaked-in-2025-set-for-record-8-drop-this-year/",
+     "date": "2026-12-13T08:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "india-china-tankers",
+   "region": "apac",
+   "title": "India lets state refiners charter China-linked tankers for Gulf cargoes",
+   "dek": "A six-month waiver for IOC, BPCL and HPCL covers crude, LPG and LNG as freight rates soar during the Middle East crisis.",
+   "tags": [
+    "Shipping",
+    "Downstream",
+    "Energy security"
+   ],
+   "assets": [
+    "Indian Oil",
+    "Bharat Petroleum",
+    "Hindustan Petroleum"
+   ],
+   "keyFigures": [
+    {
+     "label": "Waiver length",
+     "value": "6 months or end of crisis"
+    },
+    {
+     "label": "Order date",
+     "value": "7 Dec 2026"
+    }
+   ],
+   "summary": [
+    "A 7 December Finance Ministry order lets Indian Oil, Bharat Petroleum and Hindustan Petroleum charter vessels flagged, owned or operated in China or Hong Kong.",
+    "The exemption from India's 2020 restrictions covers crude, LPG and LNG loaded in the Gulf. It lasts six months or until the Middle East crisis ends.",
+    "The aim is to add ships willing to transit Hormuz and to ease freight costs that have soared since the war began."
+   ],
+   "lens": {
+    "industry": "Trade outlets focus on the shipping capacity and freight-rate relief.",
+    "general": "Market-news coverage repeats the order's terms.",
+    "policy": "Policy coverage reads it as a notable, if temporary, softening of India's China restrictions in the name of energy security."
+   },
+   "comparison": "All lenses agree on the terms. Policy coverage alone dwells on the India–China angle, which is the part most likely to matter after the waiver expires.",
+   "articles": [
+    {
+     "outlet": "chinaglobalsouth",
+     "title": "India Eases China Shipping Restrictions as Refiners Seek Gulf Oil and Gas Supplies",
+     "url": "https://chinaglobalsouth.com/2026/12/08/india-eases-china-shipping-curbs-gulf-oil-gas-imports/",
+     "date": "2026-12-08T09:00:00Z"
+    },
+    {
+     "outlet": "indianoilgas",
+     "title": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+     "url": "https://www.indianoilandgas.com/",
+     "date": "2026-12-10T05:00:00Z"
+    },
+    {
+     "outlet": "energynewspro",
+     "title": "India temporarily opens its oil and gas chartering to China-linked vessels",
+     "url": "https://energynews.pro/en/india-temporarily-opens-its-oil-and-gas-chartering-to-china-linked-vessels",
+     "date": "2026-12-09T08:00:00Z"
+    },
+    {
+     "outlet": "finscans",
+     "title": "India Lifts Chinese Tanker Ban for 3 State Refiners Amid Shipping Crisis",
+     "url": "https://finscans.com/news/2026/12/08/india-lifts-chinese-tanker-ban-for-3-state-refiners-amid",
+     "date": "2026-12-08T07:00:00Z"
+    },
+    {
+     "outlet": "piqmarkets",
+     "title": "India lifts Chinese tanker ban for three state refiners",
+     "url": "https://piqmarkets.com/story/india-lifts-chinese-tanker-ban-for-three-state-refiners",
+     "date": "2026-12-08T08:00:00Z"
+    },
+    {
+     "outlet": "discoveryalert",
+     "title": "India Energy Security: What the Chinese Tanker Waiver Really Reveals",
+     "url": "https://discoveryalert.com/analysis/india-energy-security-chinese-tanker-waiver-december-2026/",
+     "date": "2026-12-09T05:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "iran-s-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz-7e9ef",
+   "region": "mena",
+   "title": "Iran’s Guards Say US-Escorted Tankers Struck Sea Mines in Hormuz",
+   "dek": "Iran's Revolutionary Guards have said three oil tankers struck sea mines and caught fire in the Strait of Hormuz despite being escorted by US military aircraft. The post Iran’s Guards Say US-Escorted ",
+   "tags": [
+    "Prices",
+    "Shipping",
+    "Policy"
+   ],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "Iran's Revolutionary Guards have said three oil tankers struck sea mines and caught fire in the Strait of Hormuz despite being escorted by US military aircraft. The post Iran’s Guards Say US-Escorted Tankers Struck Sea Mines in Hormuz appeared first on The Defense Post ."
+   ],
+   "lens": {
+    "industry": null,
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Not yet summarised.",
+   "articles": [
+    {
+     "outlet": "defensepost",
+     "title": "Iran’s Guards Say US-Escorted Tankers Struck Sea Mines in Hormuz",
+     "url": "https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/",
+     "date": "2026-12-13T15:04:02.000Z"
+    },
+    {
+     "outlet": "energynewsbeat",
+     "title": "Iran Says Mines Hit Five Tankers in Hormuz, and Israel’s New Prime Minister Faces His First Test",
+     "url": "https://energynewsbeat.co/crude-oil/iran-says-mines-hit-five-tankers-in-hormuz-and-israels-new-prime-minister-faces-his-first-test/",
+     "date": "2026-12-13T20:05:30.000Z"
+    },
+    {
+     "outlet": "intellinews",
+     "title": "Iran says three tankers hit sea mines in Strait of Hormuz",
+     "url": "https://www.intellinews.com/iran-says-three-tankers-hit-sea-mines-in-strait-of-hormuz/",
+     "date": "2026-12-14T08:26:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "u-s-rig-count-increased-by-1-is-at-608-57a7d",
+   "region": "namerica",
+   "title": "U.S. rig count increased by 1, is at 608",
+   "dek": "This week’s Baker Hughes Rig Count shows that the U.S. increased by 1 from last week, resulting in a total […]",
+   "tags": [],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "This week’s Baker Hughes Rig Count shows that the U.S. increased by 1 from last week, resulting in a total […]"
+   ],
+   "lens": {
+    "industry": null,
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Not yet summarised.",
+   "articles": [
+    {
+     "outlet": "oilandgas360",
+     "title": "U.S. rig count increased by 1, is at 608",
+     "url": "https://www.oilandgas360.com/baker-hughes-rig-count-12-11/#utm_source=rss&utm_medium=rss&utm_campaign=baker-hughes-rig-count-12-11",
+     "date": "2026-12-11T18:30:58.000Z"
+    },
+    {
+     "outlet": "ogj",
+     "title": "Petrodata Rig Count",
+     "url": "https://www.ogj.com/drilling-production/document/17298979/petrodata-rig-count",
+     "date": "2026-12-11T20:59:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "oil-falls-6-after-us-vote-netanyahu-ouster-8a05f",
+   "region": "global",
+   "title": "Oil falls 6% after US vote, Netanyahu ouster",
+   "dek": "Brent crude futures dropped $5.67, or 6.29%, to $84.51 a barrel",
+   "tags": [
+    "Prices"
+   ],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "Brent crude futures dropped $5.67, or 6.29%, to $84.51 a barrel"
+   ],
+   "lens": {
+    "industry": null,
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Not yet summarised.",
+   "articles": [
+    {
+     "outlet": "tribune",
+     "title": "Oil falls 6% after US vote, Netanyahu ouster",
+     "url": "https://tribune.com.pk/story/2645142/oil-falls-6-after-us-vote-netanyahu-ouster",
+     "date": "2026-12-11T16:47:06.000Z"
+    },
+    {
+     "outlet": "oilandgas360",
+     "title": "Oil falls as U.S. House vote on Iran war and Netanyahu ouster ease supply concerns",
+     "url": "https://www.oilandgas360.com/oil-falls-as-u-s-house-vote-on-iran-war-and-netanyahu-ouster-ease-supply-concerns/#utm_source=rss&utm_medium=rss&utm_campaign=oil-falls-as-u-s-house-vote-on-iran-war-and-netanyahu-ouster-ease-supply-concerns",
+     "date": "2026-12-11T20:30:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "loading-resumes-at-key-med-port-for-saudi-crude-a5c11",
+   "region": "mena",
+   "title": "Loading Resumes at Key Med Port for Saudi Crude",
+   "dek": "Oil tankers resumed loading crude at Egypt's Sidi Kerir oil terminal on the Mediterranean.",
+   "tags": [
+    "Midstream",
+    "Shipping"
+   ],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "Oil tankers resumed loading crude at Egypt's Sidi Kerir oil terminal on the Mediterranean."
+   ],
+   "lens": {
+    "industry": null,
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Not yet summarised.",
+   "articles": [
+    {
+     "outlet": "rigzone",
+     "title": "Loading Resumes at Key Med Port for Saudi Crude",
+     "url": "https://www.rigzone.com/news/wire/loading_resumes_at_key_med_port_for_saudi_crude-11-dec-2026-185296-article/?rss=true",
+     "date": "2026-12-11T14:45:21.000Z"
+    },
+    {
+     "outlet": "gcaptain",
+     "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+     "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
+     "date": "2026-12-11T19:21:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "weekly-gas-storage-inventories-decrease-by-23-bcf-fc3dc",
+   "region": "namerica",
+   "title": "Weekly Gas Storage: Inventories decrease by 23 Bcf",
+   "dek": "Natural Gas Inventories as of December 4, 2026 The EIA has released its natural gas inventory report, showing a net […]",
+   "tags": [
+    "Gas",
+    "Midstream",
+    "Forecasts"
+   ],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "Natural Gas Inventories as of December 4, 2026 The EIA has released its natural gas inventory report, showing a net […]"
+   ],
+   "lens": {
+    "industry": null,
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Not yet summarised.",
+   "articles": [
+    {
+     "outlet": "oilandgas360",
+     "title": "Weekly Gas Storage: Inventories decrease by 23 Bcf",
+     "url": "https://www.oilandgas360.com/weekly-gas-storage-12-4/#utm_source=rss&utm_medium=rss&utm_campaign=weekly-gas-storage-12-4",
+     "date": "2026-12-10T18:55:42.000Z"
+    },
+    {
+     "outlet": "ogj",
+     "title": "US natural gas storage",
+     "url": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298988/us-natural-gas-storage",
+     "date": "2026-12-10T19:42:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build-9b02b",
+   "region": "global",
+   "title": "EIA: Brent to average $85/bbl in 2027 as global oil inventories build",
+   "dek": "EIA expects Brent to average $85/bbl in 2027 as Middle East production recovers and global inventories build, while warning that regional supply routes remain vulnerable to disruption.",
+   "tags": [
+    "Prices",
+    "Midstream",
+    "Forecasts"
+   ],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "EIA expects Brent to average $85/bbl in 2027 as Middle East production recovers and global inventories build, while warning that regional supply routes remain vulnerable to disruption."
+   ],
+   "lens": {
+    "industry": null,
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Not yet summarised.",
+   "articles": [
+    {
+     "outlet": "ogj",
+     "title": "EIA: Brent to average $85/bbl in 2027 as global oil inventories build",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build",
+     "date": "2026-12-08T19:15:17.000Z"
+    },
+    {
+     "outlet": "ogj",
+     "title": "EIA: US crude oil inventories up 2.4 million bbl",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55424105/eia-us-crude-oil-inventories-up-24-million-bbl",
+     "date": "2026-12-09T16:35:53.000Z"
+    },
+    {
+     "outlet": "oilandgas360",
+     "title": "U.S. crude oil inventories increase by 2.4 million barrels",
+     "url": "https://www.oilandgas360.com/crude-inventories-12-4/#utm_source=rss&utm_medium=rss&utm_campaign=crude-inventories-12-4",
+     "date": "2026-12-09T17:11:20.000Z"
+    }
+   ]
+  }
+ ]
+}
