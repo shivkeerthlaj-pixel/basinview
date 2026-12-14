@@ -26,7 +26,7 @@ export function parseFeed(xml) {
   for (const b of blocks) {
     const title = decode(tag(b, 'title'));
     let link = decode(tag(b, 'link')) || attr(b, 'link', 'href') || decode(tag(b, 'guid'));
-    const desc = decode(tag(b, 'description') || tag(b, 'summary') || tag(b, 'content:encoded') || tag(b, 'content')).slice(0, 600);
+    const desc = decode(tag(b, 'description') || tag(b, 'summary') || tag(b, 'content:encoded') || tag(b, 'content')).replace(/\s*The post .*? appeared first on .*$/i, '').replace(/\s*\[(\u2026|\.\.\.)\]\s*$/, '\u2026').slice(0, 600);
     const dateRaw = decode(tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated') || tag(b, 'dc:date'));
     const d = new Date(dateRaw);
     if (!title || !/^https?:\/\//.test(link)) continue;

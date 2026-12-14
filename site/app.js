@@ -199,7 +199,7 @@
       if (!list.length) return;
       var id = 'rh-' + r.id;
       wrap.appendChild(h('section', { class: 'region-block', 'aria-labelledby': id },
-        h('div', { class: 'head' }, h('h2', { id: id }, r.name), h('a', { href: '#region-' + r.id, class: 'small' }, 'All ' + list.length + ' stories')),
+        h('div', { class: 'head' }, h('h2', { id: id }, r.name), h('a', { href: '#region-' + r.id, class: 'small' }, list.length === 1 ? 'View story' : 'All ' + list.length + ' stories')),
         grid(list.slice(0, 3))));
     });
     return wrap;

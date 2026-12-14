@@ -87,7 +87,8 @@ async function main() {
   const isSummarised = (s) => s.comparison !== 'Not yet summarised.';
   const urlsOf = (s) => s.articles.map((a) => a.url);
   const summarisedUrls = new Set(stories.filter(isSummarised).flatMap(urlsOf));
-  const keptSeed = seed.stories.filter((s) => s.articles.some((a) => a.date >= cutoff) && !urlsOf(s).some((u) => summarisedUrls.has(u)));
+  const seedCutoff = new Date(Date.now() - Math.max(MAX_AGE_DAYS, 21) * 864e5).toISOString();
+  const keptSeed = seed.stories.filter((s) => s.articles.some((a) => a.date >= seedCutoff) && !urlsOf(s).some((u) => summarisedUrls.has(u)));
   const seedUrls = new Set(keptSeed.flatMap(urlsOf));
   const shown = stories.filter((s) => !urlsOf(s).some((u) => seedUrls.has(u)) && (isSummarised(s) || new Set(s.articles.map((a) => a.outlet)).size >= 2));
   if (!aiAvailable()) console.log('No AI key set: new stories use feed descriptions. Add ANTHROPIC_API_KEY (or OpenRouter) to enable summaries.');
