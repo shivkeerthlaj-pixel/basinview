@@ -19,7 +19,7 @@ const MAX_STORIES = +env('MAX_STORIES', 3000);
 const BACKFILL = env('BACKFILL', '') === '1' || env('BACKFILL', '') === 'true';
 const CONCURRENCY = +env('AI_CONCURRENCY', 3);
 const archivePath = join(here, 'archive.json');
-const SUMMARISE_LIMIT = +env('SUMMARISE_LIMIT', 60);
+const SUMMARISE_LIMIT = +env('SUMMARISE_LIMIT', 400);
 
 const { outlets } = JSON.parse(readFileSync(join(here, 'outlets.json'), 'utf8'));
 const OUT = Object.fromEntries(outlets.map((o) => [o.id, o]));

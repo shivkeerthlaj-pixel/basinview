@@ -12,7 +12,7 @@ on:
         default: false
       summarise_limit:
         description: 'Max new Claude summaries this run'
-        default: '60'
+        default: '400'
 permissions:
   contents: write
   pages: write
@@ -37,7 +37,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           BACKFILL: ${{ inputs.backfill }}
-          SUMMARISE_LIMIT: ${{ inputs.summarise_limit || '60' }}
+          SUMMARISE_LIMIT: ${{ inputs.summarise_limit || '400' }}
         run: node pipeline/run.mjs
       - name: Save refreshed data
         if: github.event_name != 'push'
