@@ -45,7 +45,9 @@ export const SUMMARY_SYSTEM = `You are the editor of BasinView, an oil and gas n
 You receive one story: several articles from different outlets, each with outlet name, lens (industry | general | policy), reliability rating, headline and short excerpt.
 Write ONLY from the supplied material. Never add facts, figures or dates that are not in it. Use neutral, plain English and no em dashes.
 Return strict JSON, nothing else, with this shape:
-{"title": string (<= 14 words, factual, no clickbait),
+{"relevant": boolean (true only if the story is materially about the oil, gas, LNG or refining industry, its markets, assets, companies or policy),
+ "region": one of "global" | "mena" | "namerica" | "europe" | "africa" | "latam" | "apac" | "eurasia" (where the assets or events are; mena = Middle East & North Africa incl. GCC, Iran, Iraq, Egypt, Libya, Algeria; eurasia = Russia, Caspian, Central Asia; global = OPEC+, IEA, benchmark prices without one region),
+ "title": string (<= 14 words, factual, no clickbait),
  "dek": string (one sentence of context),
  "summary": [3-4 short factual bullets],
  "lens": {"industry": string|null, "general": string|null, "policy": string|null} (1-2 sentences each, ONLY from that lens's articles; null if that lens has no articles),

@@ -15,13 +15,14 @@ const here = dirname(fileURLToPath(import.meta.url));
 const env = (k, d) => process.env[k] ?? d;
 const MAX_AGE_DAYS = +env('MAX_AGE_DAYS', 7);
 const MAX_STORIES = +env('MAX_STORIES', 80);
-const SUMMARISE_LIMIT = +env('SUMMARISE_LIMIT', 40);
+const SUMMARISE_LIMIT = +env('SUMMARISE_LIMIT', 60);
 
 const { outlets } = JSON.parse(readFileSync(join(here, 'outlets.json'), 'utf8'));
 const OUT = Object.fromEntries(outlets.map((o) => [o.id, o]));
 const { feeds } = JSON.parse(readFileSync(join(here, 'feeds.json'), 'utf8'));
 const seed = JSON.parse(readFileSync(join(here, 'stories.seed.json'), 'utf8'));
 const cachePath = join(here, 'cache.json');
+const REGIONS = new Set(seed.regions.map((r) => r.id));
 const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, 'utf8')) : {};
 
 async function fetchFeed(f) {
@@ -74,9 +75,10 @@ async function main() {
         cache[key] = ai;
       } catch (e) { console.warn('summary failed:', e.message); }
     }
+    if (ai && ai.relevant === false) continue;
     if (!ai) ai = { title: g[0].title, dek: g[0].description.slice(0, 200), summary: [g[0].description.slice(0, 280) || g[0].title], lens: { industry: null, general: null, policy: null }, comparison: 'Not yet summarised.', keyFigures: [], assets: [] };
     stories.push({
-      id: slugify(ai.title || g[0].title) + '-' + key.slice(0, 5), region,
+      id: slugify(ai.title || g[0].title) + '-' + key.slice(0, 5), region: REGIONS.has(ai.region) ? ai.region : region,
       title: ai.title, dek: ai.dek, tags: tagsFor(text), assets: ai.assets || [], keyFigures: ai.keyFigures || [],
       summary: ai.summary || [], lens: ai.lens || {}, comparison: ai.comparison || '', articles
     });
