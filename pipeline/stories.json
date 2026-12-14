@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T10:37:29.999Z",
+ "generatedAt": "2026-12-14T10:42:43.874Z",
  "summariser": "Claude (claude-haiku-5-5)",
  "regions": [
   {
@@ -1338,11 +1338,11 @@
    ]
   },
   {
-   "id": "bp-to-sell-north-sea-business-to-serica-energy-for-up-to-3-6bn-be61f",
+   "id": "bp-agrees-up-to-3-6bn-deal-to-sell-north-sea-business-to-serica-energy-e5b70",
    "region": "europe",
    "sector": "oil_gas",
-   "title": "BP to sell North Sea business to Serica Energy for up to $3.6bn",
-   "dek": "BP is exiting the North Sea after more than 60 years by selling its UK operation to Serica Energy.",
+   "title": "BP agrees up to $3.6bn deal to sell North Sea business to Serica Energy",
+   "dek": "BP is exiting the North Sea after more than 60 years through a sale to UK producer Serica Energy.",
    "tags": [
     "Gas",
     "M&A",
@@ -1350,41 +1350,41 @@
     "Security"
    ],
    "assets": [
-    "BP UK North Sea business",
-    "UK North Sea oil and gas fields"
+    "BP North Sea business",
+    "UK North Sea assets"
    ],
    "keyFigures": [
     {
      "label": "Maximum deal value",
-     "value": "up to $3.6 billion"
+     "value": "up to $3.6bn"
     },
     {
-     "label": "Euro equivalent",
-     "value": "around 3.34 billion euros"
+     "label": "Initial deal value",
+     "value": "$2.45bn"
     },
     {
-     "label": "Pound figure reported by RTE News",
-     "value": "2.7 billion pounds"
+     "label": "Further deferred payments",
+     "value": "up to $1.15bn"
     }
    ],
    "summary": [
-    "BP has agreed to sell its UK North Sea business to UK-based producer Serica Energy in a deal valued at up to $3.6 billion, according to the company statement cited by coverage.",
-    "Euronews gives the value as around 3.34 billion euros, and RTE News reports 2.7 billion pounds.",
-    "Serica expects the transaction will triple its production, according to OEDigital.",
-    "RTE News describes the sale as ending BP's involvement in the North Sea oil industry after more than 60 years."
+    "BP has agreed to sell its remaining North Sea business to UK-based Serica Energy in a deal valued at up to $3.6bn.",
+    "The Guardian reports the deal was initially worth $2.45bn, with up to $1.15bn in further payments, and that completion is expected by the end of next year.",
+    "Serica expects the transaction will triple its production, according to Offshore Engineer.",
+    "BBC News says the move is likely to prompt fresh debate about Britain's energy strategy and the future of its oil and gas industry."
    ],
    "lens": {
-    "industry": "Upstream, Offshore Energy and OEDigital report that BP will sell its UK North Sea business to Serica Energy for up to $3.6 billion. OEDigital adds that Serica expects the deal to triple its production.",
-    "general": "Euronews, RTE News and Reuters frame the sale as BP leaving the North Sea after more than 60 years, with values given in dollars, euros and pounds. RTE News puts the figure at 2.7 billion pounds.",
+    "industry": "Industry outlets (Energy Voice, Upstream, Offshore Energy, Offshore Engineer) focus on the deal terms, with the sale valued at up to $3.6bn. Offshore Engineer reports that Serica expects the deal to triple its production.",
+    "general": "General outlets frame the sale as BP ending more than 60 years of North Sea operations. Euronews, RTÉ and Reuters report the deal value in euros or pounds as well as dollars, and the Guardian adds the initial price and deferred payments.",
     "policy": null
    },
-   "comparison": "Industry and general outlets agree on the core facts: BP is selling its UK North Sea business to Serica for up to $3.6 billion. They differ in emphasis, with trade titles focusing on deal value and production impact while general outlets stress BP's exit from the basin. The coverage relies heavily on a company statement and short excerpts, and the 'up to' figure is conditional, so buyer and seller claims are unverified. Missing are independent assessments of the price, reserves, and timing of completion, and any policy or regulatory response. One industry article in the group reports a separate ConocoPhillips Permian sale under consideration, which is not part of this deal.",
+   "comparison": "All lenses agree on the buyer, Serica Energy, and the headline value of up to $3.6bn. Industry coverage centres on deal mechanics and Serica's production claim, while general outlets stress BP's exit after six decades and the wider policy debate. Currency conversions differ across outlets, and no policy-lens coverage is included. The production-tripling claim and closing expectations rely on company statements that have not been independently verified.",
    "articles": [
     {
-     "outlet": "energynow",
-     "title": "ConocoPhillips Considers Selling Permian Assets Worth $2 Billion, Bloomberg News Reports",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWhweTc3bUZiT19OMHVFTzJGb2xxZmpHQS1Lei1rQ18tY1hNY3pFenZ5MXRLVl9obW05OUNDMGxlcnhFNHRQbmF3dHdrODFoNXhOUTJKenZJVDUycnhJZ0JtZEZHbVZsOWtCVHVMUDRFRThEOS0wa1pDM25lVVZoM09ILUE3X0xXaFNySFJSYnBxM0UteWF5d0p4SEFEOVF3Q1N5TXZfbVNldHh3RGNmY2xlZHpKdGNv?oc=5",
-     "date": "2026-12-12T03:56:38.000Z"
+     "outlet": "energyvoice",
+     "title": "BP agrees $3.6bn deal to sell North Sea business to Serica Energy",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnJtZHFEaWp3U3dNRnRRSElBWTY2V1h2WWU5N3hZUEtYZzBSUDAwOXRTWkU1SDBLUzhNY0R1WDN3SlBxSVdsQXFPY01ublVVZTh5R2ZVSjExNEN4cTJHVlhuNXQ1LThVdVBEY3l1QlVubWJRRUlzSWJvenNZYUcydkFKWlpfdjg?oc=5",
+     "date": "2026-12-13T23:32:27.000Z"
     },
     {
      "outlet": "upstream",
@@ -1411,6 +1411,12 @@
      "date": "2026-12-14T08:26:48.000Z"
     },
     {
+     "outlet": "guardian",
+     "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+     "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+     "date": "2026-12-14T09:03:06.000Z"
+    },
+    {
      "outlet": "oedigital",
      "title": "Serica Energy Strikes Up to $3.6B Deal for BP's North Sea Business",
      "url": "https://www.oedigital.com/news/545027-serica-energy-strikes-up-to-3-6b-deal-for-bp-s-north-sea-business",
@@ -1421,6 +1427,166 @@
      "title": "BP sells UK oil and gas fields to Serica for up to $3.6 billion",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTF2MUI4cmFDR01hWDJNVHJUcU9VejA0ZVpIMmM5cDZfSjVCX1JobzV0ZDVwcXBoTzU2X2FVUjRLRGg4Mkw4OGJsWjV0YW56bERXQkVhT1I0ZGRTM3JZYnhLVnN6ekNydG1mckpKdDBpUzlFU2xOYmtXS045TlVSeE9uTDR3bUV2U2tDTDgtT0lBM2lwWWJ4S2l6RVd2Sk5LWkd6WURRVVB0MkdVeXJRcDU1TWMzUEp1M0x3ZFJzLVRjM3BoN09CclNlMm0?oc=5",
      "date": "2026-12-14T09:13:28.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+     "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-14T10:01:31.000Z"
+    }
+   ]
+  },
+  {
+   "id": "expro-to-buy-baker-hughes-subsea-unit-for-3-5-billion-80fbb",
+   "region": "global",
+   "sector": "oil_gas",
+   "title": "Expro to buy Baker Hughes subsea unit for $3.5 billion",
+   "dek": "Oilfield services company Expro has agreed to acquire a Baker Hughes subsea business in a deal valued at around $3.5 billion.",
+   "tags": [
+    "M&A",
+    "Upstream",
+    "Policy"
+   ],
+   "assets": [
+    "Subsea and surface pressure systems (SSPS) business",
+    "Subsea and flexible pipe businesses"
+   ],
+   "keyFigures": [
+    {
+     "label": "Transaction value",
+     "value": "around $3.5 billion"
+    }
+   ],
+   "summary": [
+    "Expro has agreed to buy Baker Hughes' subsea business in a transaction valued at around $3.5 billion, according to multiple outlets.",
+    "Offshore Technology describes the unit as the subsea and surface pressure systems (SSPS) business.",
+    "Offshore Energy and Offshore Engineer (OEDigital) describe the target as subsea and flexible pipe operations.",
+    "General outlets Bloomberg, Reuters and Zawya report the deal primarily as a sale of Baker Hughes' subsea unit."
+   ],
+   "lens": {
+    "industry": "Offshore Technology describes the target as the SSPS business, while Offshore Energy and OEDigital say it covers subsea equipment and flexible pipe operations. Energy Voice reports the deal as Expro buying up the Baker Hughes subsea unit.",
+    "general": "Bloomberg, Reuters and Zawya report Baker Hughes' agreement to sell its subsea unit to Expro for $3.5 billion. Coverage is brief and relies on headlines, with no article excerpts available.",
+    "policy": null
+   },
+   "comparison": "All seven articles agree on the buyer, seller and the roughly $3.5 billion value. Industry outlets add scope detail but describe it differently, with one citing SSPS and others citing flexible pipe businesses, so the exact perimeter of the deal is unclear from this material. Most articles have no excerpt, so the reporting rests largely on headlines, and no company statement, closing timeline or regulatory conditions appear in the supplied text.",
+   "articles": [
+    {
+     "outlet": "bloomberg",
+     "title": "Expro to Buy Baker Hughes’ Subsea Business for $3.5 Billion",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUV6dDlJaHZUd1JKTXNpUFQ5cnMwbnJ3OHlZSndrSzBaa1BqS3BDOUVMOFFpSUpuRFlqamJUTl94blcxR2FMZGh5bGJZU2ZnSFBOR002czU1V1JRU2lkRjdCV05DNS1ZZE1VWVR5OFFXZHpvZ1VzM2hDb2dDSGVtLWltMWJfUUt5aUV2bWY0SlNVUFRKUzRHbGlPMlJ1bEZnTWdmRnp0UmFaUmFF?oc=5",
+     "date": "2026-12-14T00:45:00.000Z"
+    },
+    {
+     "outlet": "reuters",
+     "title": "Baker Hughes agrees to sell subsea unit to Expro in $3.5 billion deal",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVh6aDZPSXFib1ZWYmNBZDZULXdFemhJUjdCQU5VUjdiQkU0M25qYjVENGZhaDN2bjh5NjJoSGFMY3o1S2J6VGhuaVhjMFRmMTJHTUxGOFdGaEUzRzlqWTB6Z0N5Vjkzd1dWb1BLU0ExUE9oNk05anRMYmxULTlZZWI0WVA1Y3ktTGJ6aHNsTEdsOV80QmYxbnZ1Xy1zZ1o4VF9LenU2V3djbHVCbFJN?oc=5",
+     "date": "2026-12-14T01:17:51.000Z"
+    },
+    {
+     "outlet": "zawya",
+     "title": "Baker Hughes agrees to sell subsea unit to Expro in $3.5bln deal",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2hXZGpqcV8xXzl5YnVFTFEwU0FPVzUtbzBtcnpYejRackM1MHJUdFNBN2lDOWI4WHB2UjZIcVJaWVE2aFVoSzBuNjN1d1VHbWpfdmdkV21xVE9USWhpeHJnQWRiS3RuaXpKU2hWOExtZ1Y5MjZzLV82Z1phRV9JcjhqSjBJQjVOUUJqQzFPRDFqWnN2elJlbDl1MmhzaXR4UnVRUEdRdw?oc=5",
+     "date": "2026-12-14T06:25:00.000Z"
+    },
+    {
+     "outlet": "offshoretech",
+     "title": "Baker Hughes to divest SSPS subsea business to Expro for $3.5bn",
+     "url": "https://www.offshore-technology.com/news/baker-hughes-divest-ssps-subsea-expro-3-5bn/",
+     "date": "2026-12-14T07:46:04.000Z"
+    },
+    {
+     "outlet": "energyvoice",
+     "title": "Expro buys up Baker Hughes subsea unit in $3.5bn deal",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPanlRRnVHaHE0MnlhVzhlVUJKZ1BzdFJCNDZpWmhhY2tCc05TSTJhTEkySmsxOVQxYkJLVGZsU3FHSGozYng5MmRMV0NnMWgydnNkMDV6Nm1hUjNuOG5yWDZTRUtRMEZMZm5fQkMwTmFZWkNoM2JLMG44Z2JBV2xkV0R3?oc=5",
+     "date": "2026-12-14T08:03:18.000Z"
+    },
+    {
+     "outlet": "offshoreenergy",
+     "title": "Expro buying Baker Hughes' subsea and flexibles businesses for $3.5 billion",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFZidlJTdlhycUJHTFZRa0NKVUhXNTJQMHN5bmdmQ0pfdU9xdVhaNjRtUlV2OHZwTDlpMmFxOGd5QVVvT1M0X0p6Yi1XTUh1Z2s4OVRkQzQwVmVqV1hHbkp3cUFjeG9lMzZsdzZEV1h4TnRNQURjeXMzV0YzVWJKS3JSS0FDa1Y1SU0yWXlOVXRpcHdUWVBVQkZXQVJLclppdnlacmZKMEVLcktTaUlkQkdtcUk5TktPekFSN1l3?oc=5",
+     "date": "2026-12-14T08:18:26.000Z"
+    },
+    {
+     "outlet": "oedigital",
+     "title": "Expro to Buy Baker Hughes' Subsea and Flexible Pipe Operations for $3.5B",
+     "url": "https://www.oedigital.com/news/545028-expro-to-buy-baker-hughes-subsea-and-flexible-pipe-operations-for-3-5b",
+     "date": "2026-12-14T09:14:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "tgs-wins-european-offshore-wind-site-survey-contract-for-ramform-vangu-f86a6",
+   "region": "europe",
+   "sector": "renewables",
+   "title": "TGS wins European offshore wind site survey contract for Ramform Vanguard",
+   "dek": "Seismic data specialist TGS will use its seismic vessel for an offshore wind site characterisation campaign in Europe.",
+   "tags": [
+    "M&A",
+    "Shipping",
+    "Offshore wind"
+   ],
+   "assets": [
+    "Ramform Vanguard",
+    "TGS"
+   ],
+   "keyFigures": [
+    {
+     "label": "Survey duration",
+     "value": "approximately 50 days"
+    },
+    {
+     "label": "Scheduled operations",
+     "value": "second quarter 2027 (per most reports)"
+    }
+   ],
+   "summary": [
+    "TGS has secured an offshore wind site characterisation contract in Europe for its seismic vessel Ramform Vanguard.",
+    "The campaign is expected to last approximately 50 days, with operations scheduled for the second quarter of 2027 in some reports.",
+    "One report gives an acquisition start in early August 2026, which conflicts with the 2027 timing in other reports.",
+    "The customer's identity and the survey location were not disclosed in the material reviewed."
+   ],
+   "lens": {
+    "industry": "Trade outlets report that TGS has won an offshore wind site characterisation contract in Europe for the Ramform Vanguard seismic vessel. The survey is described as lasting about 50 days, with the customer not named.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "All the articles are industry trade outlets reporting the same contract announcement, so they agree on the core facts: TGS, Ramform Vanguard, a European offshore wind survey and a duration of about 50 days. Framing is minimal, and the timing differs, with one report giving an early August 2026 start while others cite the second quarter of 2027, which should be checked. There is no general or policy coverage, and the customer and wider project are not identified. Two articles in the batch (Cadeler and SSE on the Berwick Bank B vessel deal) concern a separate story and were not used. The coverage rests on a single company announcement, so it should be treated as unverified until confirmed by independent sources.",
+   "articles": [
+    {
+     "outlet": "oedigital",
+     "title": "TGS Adds Offshore Wind Survey for Ramform Vanguard Seismic Vessel",
+     "url": "https://www.oedigital.com/news/544985-tgs-adds-offshore-wind-survey-for-ramform-vanguard-seismic-vessel",
+     "date": "2026-12-11T13:20:13.000Z"
+    },
+    {
+     "outlet": "offshoreenergy",
+     "title": "TGS bags new offshore wind survey contract",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONlFiVXhYSDRHODVzanhaNVltTEhUM0NRQ2lyRVpTdjBfd1BoVjNURkJWWTlUa3hqS0IxSjRfT1p5cl9RM181ZlpyNjF2RXlLdkxjWVpxLUc2T3NZaXZuMm5DQW5rMTZ6T1U3RVpJZ2ttMHQydXJMQWpycExXTHdhcU1ybWY3aWx1ZzhackRn?oc=5",
+     "date": "2026-12-11T13:35:53.000Z"
+    },
+    {
+     "outlet": "offshoresource",
+     "title": "TGS Wins European Offshore Wind Site Characterization Contract",
+     "url": "https://offshoresource.com/news/renewables/tgs-wins-european-offshore-wind-site-characterization-contract/",
+     "date": "2026-12-11T15:53:15.000Z"
+    },
+    {
+     "outlet": "splash247",
+     "title": "TGS lands European offshore wind survey deal",
+     "url": "https://splash247.com/tgs-lands-european-offshore-wind-survey-deal/",
+     "date": "2026-12-14T09:25:00.000Z"
+    },
+    {
+     "outlet": "recharge",
+     "title": "Cadeler lands vessel deal for major UK offshore wind project",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRld1YTVwcUdTcTM4V1gwbHBTTEw3Umw3a1JZYmk5eW5sNV9yc19pZkw0cnJheW02ZW5IUGY5V2k5b3k0WUhKYzlnZS14dUJJV1U3U01oQl9pQ1B2RHpBNk9TMVJEay1mVXFrSm8yd2VsOFNEckt2WEwxNG92MlMzczJRTExZdHE4MlRrVVVWS1h3cENDeU95MUpTQTJMQ1A2SXRFYTZjNlZVNzNWMWc?oc=5",
+     "date": "2026-12-14T09:39:21.000Z"
+    },
+    {
+     "outlet": "offshorewind",
+     "title": "SSE Books Cadeler Vessel for Berwick Bank B Wind Turbine Installation",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTi1hNVlSR0R6RFV6VVBiUEVmWU1xTkRWWHVyMFFuV18tR0dKVGpYVWZjSURUNTJrQTV6aFJCQy1sZmVXeFVuX1owak1zZkFNUmhKd0phVkV0M3BKcmpHYjN2UVdqa21KOUNKdEU3NlVsa2hhMUg3Ml9zZUlxWVdneFR0VGRFNzlMREVVZ2JGUndpNkFaY1EzcnZGTDFRQ0hEN1RWRzVPVGFCYVJBSmc?oc=5",
+     "date": "2026-12-14T10:01:02.000Z"
     }
    ]
   },
@@ -1494,142 +1660,80 @@
    ]
   },
   {
-   "id": "tgs-wins-european-offshore-wind-site-survey-contract-for-ramform-vangu-2fe75",
-   "region": "europe",
-   "sector": "renewables",
-   "title": "TGS wins European offshore wind site survey contract for Ramform Vanguard",
-   "dek": "Seismic data specialist TGS will use its Ramform Vanguard vessel for a site characterisation survey supporting offshore wind in Europe.",
-   "tags": [
-    "M&A",
-    "Shipping",
-    "Offshore wind"
-   ],
-   "assets": [
-    "Ramform Vanguard seismic vessel"
-   ],
-   "keyFigures": [
-    {
-     "label": "Survey duration",
-     "value": "approximately 50 days"
-    },
-    {
-     "label": "Scheduled operations (per Offshore Source and Splash247)",
-     "value": "second quarter 2027"
-    },
-    {
-     "label": "Acquisition start (per Offshore Engineer)",
-     "value": "early August 2026"
-    }
-   ],
-   "summary": [
-    "TGS has secured an offshore wind site characterisation contract in Europe for its seismic vessel Ramform Vanguard.",
-    "Reports say the survey is expected to run for approximately 50 days, with operations scheduled for the second quarter of 2027.",
-    "One report gives an earlier start, with an acquisition campaign scheduled to begin in early August 2026.",
-    "The customer's identity was not disclosed, according to Splash247."
-   ],
-   "lens": {
-    "industry": "Offshore trade outlets report that TGS has won a European offshore wind site characterisation contract for the Ramform Vanguard seismic vessel. Most coverage cites a survey of about 50 days in the second quarter of 2027, while one report gives an August 2026 acquisition start.",
-    "general": null,
-    "policy": null
-   },
-   "comparison": "All four TGS reports agree on the core facts: a European offshore wind survey contract for Ramform Vanguard. They differ on timing, with Offshore Engineer citing an early August 2026 start while Offshore Source and Splash247 cite the second quarter of 2027, and this gap is unresolved in the material. Offshore Energy's coverage is headline-only, and the Recharge item covers a separate Cadeler vessel deal for a UK project rather than the TGS contract. No general or policy outlets are present, and the material does not show independent confirmation of the contract details, so readers should treat the figures as resting on the single underlying announcement.",
-   "articles": [
-    {
-     "outlet": "oedigital",
-     "title": "TGS Adds Offshore Wind Survey for Ramform Vanguard Seismic Vessel",
-     "url": "https://www.oedigital.com/news/544985-tgs-adds-offshore-wind-survey-for-ramform-vanguard-seismic-vessel",
-     "date": "2026-12-11T13:20:13.000Z"
-    },
-    {
-     "outlet": "offshoreenergy",
-     "title": "TGS bags new offshore wind survey contract",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONlFiVXhYSDRHODVzanhaNVltTEhUM0NRQ2lyRVpTdjBfd1BoVjNURkJWWTlUa3hqS0IxSjRfT1p5cl9RM181ZlpyNjF2RXlLdkxjWVpxLUc2T3NZaXZuMm5DQW5rMTZ6T1U3RVpJZ2ttMHQydXJMQWpycExXTHdhcU1ybWY3aWx1ZzhackRn?oc=5",
-     "date": "2026-12-11T13:35:53.000Z"
-    },
-    {
-     "outlet": "offshoresource",
-     "title": "TGS Wins European Offshore Wind Site Characterization Contract",
-     "url": "https://offshoresource.com/news/renewables/tgs-wins-european-offshore-wind-site-characterization-contract/",
-     "date": "2026-12-11T15:53:15.000Z"
-    },
-    {
-     "outlet": "splash247",
-     "title": "TGS lands European offshore wind survey deal",
-     "url": "https://splash247.com/tgs-lands-european-offshore-wind-survey-deal/",
-     "date": "2026-12-14T09:25:00.000Z"
-    },
-    {
-     "outlet": "recharge",
-     "title": "Cadeler lands vessel deal for major UK offshore wind project",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRld1YTVwcUdTcTM4V1gwbHBTTEw3Umw3a1JZYmk5eW5sNV9yc19pZkw0cnJheW02ZW5IUGY5V2k5b3k0WUhKYzlnZS14dUJJV1U3U01oQl9pQ1B2RHpBNk9TMVJEay1mVXFrSm8yd2VsOFNEckt2WEwxNG92MlMzczJRTExZdHE4MlRrVVVWS1h3cENDeU95MUpTQTJMQ1A2SXRFYTZjNlZVNzNWMWc?oc=5",
-     "date": "2026-12-14T09:39:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "expro-to-buy-baker-hughes-subsea-business-for-3-5-billion-04fa9",
-   "region": "global",
+   "id": "reliance-agrees-to-pay-india-about-1-8bn-over-kg-d6-gas-migration-e1846",
+   "region": "apac",
    "sector": "oil_gas",
-   "title": "Expro to buy Baker Hughes' subsea business for $3.5 billion",
-   "dek": "Oilfield services company Expro has agreed to acquire Baker Hughes' subsea equipment and flexible pipe operations in a deal valued at about $3.5 billion.",
+   "title": "Reliance agrees to pay India about $1.8bn over KG-D6 gas migration",
+   "dek": "Reliance Industries will pay the Indian government to close a long-running dispute over gas that migrated from neighbouring state-run ONGC fields.",
    "tags": [
-    "M&A",
     "Upstream",
     "Policy"
    ],
    "assets": [
-    "Subsea and surface pressure systems (SSPS) business",
-    "Subsea equipment business",
-    "Flexible pipe business"
+    "KG-D6 block",
+    "KG basin",
+    "ONGC fields"
    ],
    "keyFigures": [
     {
-     "label": "Deal value",
-     "value": "$3.5 billion"
+     "label": "Settlement amount (INR)",
+     "value": "INR 163.7 billion"
+    },
+    {
+     "label": "Settlement amount (USD, as reported)",
+     "value": "$1.8bn"
+    },
+    {
+     "label": "Alternative USD figure (Rigzone)",
+     "value": "$1.77B"
+    },
+    {
+     "label": "Dispute length (bne IntelliNews)",
+     "value": "13 years"
     }
    ],
    "summary": [
-    "Baker Hughes has agreed to sell its subsea and surface pressure systems (SSPS) business to Expro for around $3.5 billion, according to Offshore Technology.",
-    "Offshore Energy and Offshore Engineer describe the deal as also covering Baker Hughes' flexible pipe business.",
-    "Bloomberg and Reuters both report the $3.5 billion sale of Baker Hughes' subsea unit to Expro.",
-    "The articles provided do not give deal rationale, closing timing or conditions."
+    "Reliance Industries agreed to pay the Indian government INR 163.7 billion, reported as about $1.8bn, to settle the dispute.",
+    "The dispute concerns alleged migration of gas from ONGC-operated fields into Reliance's adjoining KG-D6 block.",
+    "Coverage describes the dispute as lasting about a decade, with one outlet citing 13 years.",
+    "Industry and general outlets report the same core terms, with minor differences in rounding and framing."
    ],
    "lens": {
-    "industry": "Industry outlets report that Expro is buying Baker Hughes' subsea and surface pressure systems business, with Offshore Energy and Offshore Engineer also including flexible pipe operations, for about $3.5 billion.",
-    "general": "General business outlets Bloomberg and Reuters report that Expro is buying Baker Hughes' subsea unit for $3.5 billion, with brief headline-level coverage.",
+    "industry": "Rigzone and Offshore Technology report that Reliance agreed to pay the Indian government to resolve the gas migration dispute in the KG basin. Rigzone gives the sum as $1.77B and Offshore Technology as $1.8bn.",
+    "general": "Reuters, Zawya and bne IntelliNews report that Reliance will pay about $1.8bn, or INR 163.7 billion, to settle the KG-D6 gas dispute with India. bne IntelliNews describes it as a 13-year row over gas migrating from ONGC fields.",
     "policy": null
    },
-   "comparison": "All sources agree on the buyer, seller and the roughly $3.5 billion value. Industry outlets add more detail on the scope, naming the SSPS business and flexible pipe operations, while general outlets stay with the headline deal terms. The excerpts give no strategic rationale, closing timeline, regulatory conditions or independent analysis, and most general coverage appears to rest on headlines alone, so the scope details should be checked against the deal announcement.",
+   "comparison": "All lenses agree on the core facts: Reliance is paying roughly $1.8bn (INR 163.7 billion) to settle a dispute over gas migrating from ONGC fields into KG-D6. The industry outlets focus on the dispute as an asset and revenue matter, while the general outlets frame it as a settlement with the Indian government. Differences lie in the dollar figure ($1.77B versus $1.8bn) and the length of the dispute (decade-old versus 13 years). The material contains no government statement or policy coverage, so the terms rest on the reporting of a single settlement and should be checked against an official source.",
    "articles": [
     {
-     "outlet": "bloomberg",
-     "title": "Expro to Buy Baker Hughes’ Subsea Business for $3.5 Billion",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUV6dDlJaHZUd1JKTXNpUFQ5cnMwbnJ3OHlZSndrSzBaa1BqS3BDOUVMOFFpSUpuRFlqamJUTl94blcxR2FMZGh5bGJZU2ZnSFBOR002czU1V1JRU2lkRjdCV05DNS1ZZE1VWVR5OFFXZHpvZ1VzM2hDb2dDSGVtLWltMWJfUUt5aUV2bWY0SlNVUFRKUzRHbGlPMlJ1bEZnTWdmRnp0UmFaUmFF?oc=5",
-     "date": "2026-12-14T00:45:00.000Z"
-    },
-    {
-     "outlet": "reuters",
-     "title": "Baker Hughes agrees to sell subsea unit to Expro in $3.5 billion deal",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVh6aDZPSXFib1ZWYmNBZDZULXdFemhJUjdCQU5VUjdiQkU0M25qYjVENGZhaDN2bjh5NjJoSGFMY3o1S2J6VGhuaVhjMFRmMTJHTUxGOFdGaEUzRzlqWTB6Z0N5Vjkzd1dWb1BLU0ExUE9oNk05anRMYmxULTlZZWI0WVA1Y3ktTGJ6aHNsTEdsOV80QmYxbnZ1Xy1zZ1o4VF9LenU2V3djbHVCbFJN?oc=5",
-     "date": "2026-12-14T01:17:51.000Z"
+     "outlet": "rigzone",
+     "title": "Reliance Agrees $1.77B Gas Dispute Settlement",
+     "url": "https://www.rigzone.com/news/wire/reliance_agrees_177b_gas_dispute_settlement-11-dec-2026-185289-article/?rss=true",
+     "date": "2026-12-11T10:02:37.000Z"
     },
     {
      "outlet": "offshoretech",
-     "title": "Baker Hughes to divest SSPS subsea business to Expro for $3.5bn",
-     "url": "https://www.offshore-technology.com/news/baker-hughes-divest-ssps-subsea-expro-3-5bn/",
-     "date": "2026-12-14T07:46:04.000Z"
+     "title": "Reliance settles KG-D6 gas migration dispute for $1.8bn",
+     "url": "https://www.offshore-technology.com/news/reliance-kg-d6-migration-dispute/",
+     "date": "2026-12-11T12:32:23.000Z"
     },
     {
-     "outlet": "offshoreenergy",
-     "title": "Expro buying Baker Hughes' subsea and flexibles businesses for $3.5 billion",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFZidlJTdlhycUJHTFZRa0NKVUhXNTJQMHN5bmdmQ0pfdU9xdVhaNjRtUlV2OHZwTDlpMmFxOGd5QVVvT1M0X0p6Yi1XTUh1Z2s4OVRkQzQwVmVqV1hHbkp3cUFjeG9lMzZsdzZEV1h4TnRNQURjeXMzV0YzVWJKS3JSS0FDa1Y1SU0yWXlOVXRpcHdUWVBVQkZXQVJLclppdnlacmZKMEVLcktTaUlkQkdtcUk5TktPekFSN1l3?oc=5",
-     "date": "2026-12-14T08:18:26.000Z"
+     "outlet": "reuters",
+     "title": "Reliance to pay $1.8 billion to settle gas dispute with India",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTVGNFJtM25RdFRtWFE5MlgwSmNCODVGX005ME50cnpIa0V5MFBISW5WYThTM01vZzZtZmZ1eGVfRkhmUUZyYm9xcm1RSUpuT1BNTS1uSmV4ZEtXZDNBSHBESTRuOFg4cExEajFwZnd6ODczb0EzUlpUQVctejJOTDBNdEhvSkhzb3ZZWlFPQnBqZ3pNOUZkcmpKOV9wSE1NSnBnVElYWHB1c1BrMms0RThRa1g?oc=5",
+     "date": "2026-12-11T12:44:59.000Z"
     },
     {
-     "outlet": "oedigital",
-     "title": "Expro to Buy Baker Hughes' Subsea and Flexible Pipe Operations for $3.5B",
-     "url": "https://www.oedigital.com/news/545028-expro-to-buy-baker-hughes-subsea-and-flexible-pipe-operations-for-3-5b",
-     "date": "2026-12-14T09:14:55.000Z"
+     "outlet": "zawya",
+     "title": "Reliance to pay $1.8bln to settle gas dispute with India",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb01pOW1PeXNwd2Vlbm5SeHNRWDh0aXNoeUxOR3RZaHVZczVtcGFxcktjbUxyNkdQLWNaX3JDQ1BVTG9sa0tPYkhCT3RqUjI0X2tSU09SRlNVb1ZSVkJUdmxjSWxNS3YwTnpQcWk2ZVJuRTVmZjREekFMWnltU2JsN29oOWNVRFRnZWh4Ul9Kd2Q2S3c1YU5jekhB?oc=5",
+     "date": "2026-12-11T13:12:00.000Z"
+    },
+    {
+     "outlet": "intellinews",
+     "title": "Reliance to pay India $1.8bn in KG-D6 gas dispute",
+     "url": "https://www.intellinews.com/reliance-to-pay-india-1-8bn-in-kg-d6-gas-dispute/",
+     "date": "2026-12-14T01:27:16.000Z"
     }
    ]
   },
@@ -1690,140 +1794,6 @@
      "title": "ExxonMobil Set to Greenlight LNG Plants in Mozambique and Papua New Guinea",
      "url": "https://www.oedigital.com/news/545031-exxonmobil-set-to-greenlight-lng-plants-in-mozambique-and-papua-new-guinea",
      "date": "2026-12-14T10:21:33.000Z"
-    }
-   ]
-  },
-  {
-   "id": "bp-agrees-3-6bn-sale-of-north-sea-business-to-serica-energy-aaf5d",
-   "region": "europe",
-   "sector": "oil_gas",
-   "title": "BP agrees $3.6bn sale of North Sea business to Serica Energy",
-   "dek": "BP is ending its six decades of North Sea operations through a deal with London-listed Serica Energy.",
-   "tags": [
-    "Upstream"
-   ],
-   "assets": [
-    "BP remaining North Sea business",
-    "Serica Energy"
-   ],
-   "keyFigures": [
-    {
-     "label": "Total deal value",
-     "value": "up to $3.6bn (£2.7bn)"
-    },
-    {
-     "label": "Initial deal value",
-     "value": "$2.45bn"
-    },
-    {
-     "label": "Further payments",
-     "value": "up to $1.15bn"
-    }
-   ],
-   "summary": [
-    "BP has agreed to sell its remaining North Sea business to the UK-based Serica Energy in a deal worth up to $3.6bn (£2.7bn).",
-    "The initial value is $2.45bn, with up to $1.15bn in further payments.",
-    "BP expects to close the transaction by the end of next year.",
-    "The deal would create the largest publicly owned company operating in UK waters, according to the Financial Times."
-   ],
-   "lens": {
-    "industry": "TradeWinds frames the deal as UK major BP pulling out of the North Sea through a $3.6bn oil field sale. Only the headline was available, so further detail from this outlet is limited.",
-    "general": "The Financial Times, The Guardian and BBC News all report the $3.6bn deal ending BP's North Sea presence after more than 60 years. The BBC says the move is likely to renew debate about Britain's energy strategy and the future of its oil and gas industry.",
-    "policy": null
-   },
-   "comparison": "All three general outlets agree on the deal value, the buyer and the end of BP's North Sea role after roughly six decades. The Financial Times stresses the resulting scale of Serica as a UK-waters operator, while the BBC focuses on the policy debate it may provoke, and The Guardian adds the expected closing timeline. The coverage relies heavily on BP's announced terms, and the material does not show independent verification of the value, the payment structure or the closing timeline. It also lacks production, asset-level or reserve details, and the industry lens offers only a headline.",
-   "articles": [
-    {
-     "outlet": "ft",
-     "title": "BP brings down curtain on six decades in North Sea with $3.6bn asset sale",
-     "url": "https://www.ft.com/content/92d091a1-c303-4506-a122-774a6aeb3b4c?syn-25a6b1a6=1",
-     "date": "2026-12-14T00:10:14.000Z"
-    },
-    {
-     "outlet": "tradewinds",
-     "title": "UK major BP pulls out of North Sea in $3.6bn oil field sale",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWmVWQWluUGFldUg5ZHk2bDhEZTJkOGVUOUZ4SXI5dkQybW13aFNHRmhuLUw1T1o1X0hJNW1QWVFJOEFGY3hkZGhBSmk2eEwycl95TndqRE5OM0U1eUpHc250VTJmeHEzWEFCU2M4alFILWhtalphWHN4dE56ekE2LU1EaS0tdkJRM19yNzZqaUh3NG5wSVA4Z2RLdlhBWHI0a3hSUFdaZ3VzVGlF?oc=5",
-     "date": "2026-12-14T08:57:25.000Z"
-    },
-    {
-     "outlet": "guardian",
-     "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-     "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-     "date": "2026-12-14T09:03:06.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-     "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-14T10:01:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "reliance-agrees-to-pay-india-about-1-8bn-over-kg-d6-gas-dispute-6ebdd",
-   "region": "apac",
-   "sector": "oil_gas",
-   "title": "Reliance agrees to pay India about $1.8bn over KG-D6 gas dispute",
-   "dek": "Reliance Industries will pay the Indian government to settle a long-running dispute over gas that migrated from neighbouring state-run ONGC fields into its KG-D6 block.",
-   "tags": [
-    "Upstream",
-    "Policy"
-   ],
-   "assets": [
-    "KG-D6 block",
-    "ONGC fields",
-    "KG basin"
-   ],
-   "keyFigures": [
-    {
-     "label": "Settlement amount",
-     "value": "INR 163.7 billion"
-    },
-    {
-     "label": "Approximate USD equivalent",
-     "value": "about $1.8bn"
-    },
-    {
-     "label": "Dispute duration (bne IntelliNews)",
-     "value": "13 years"
-    }
-   ],
-   "summary": [
-    "Reliance agreed to pay the Indian government INR 163.7 billion to settle the dispute.",
-    "The dispute concerns revenue from gas allegedly migrating from ONGC-operated fields into Reliance's adjoining KG-D6 area.",
-    "Reporting describes the row as roughly a decade old, with one outlet putting it at 13 years.",
-    "Outlets convert the payment to about $1.8bn, though one industry headline gives $1.77B."
-   ],
-   "lens": {
-    "industry": "Industry outlets Rigzone and Offshore Technology report the INR 163.7 billion settlement and frame it as resolving a gas migration dispute in the KG basin. Offshore Technology gives the figure as $1.8bn.",
-    "general": "Reuters and bne IntelliNews report that Reliance will pay India about $1.8bn to settle the KG-D6 gas dispute. bne IntelliNews adds that the row ran for 13 years and was over gas moving from ONGC's neighbouring fields.",
-    "policy": null
-   },
-   "comparison": "All sources agree on the core facts: a payment of about INR 163.7 billion (roughly $1.8bn) to settle a long-running gas migration dispute involving KG-D6 and ONGC fields. Industry outlets focus on the gas migration and basin context, while the general outlets emphasise the payment to the Indian government. Coverage gives no policy lens, no government statement and no detail on how the settlement was reached, and the Reuters excerpt is unavailable, so the reporting depends on the same underlying announcement.",
-   "articles": [
-    {
-     "outlet": "rigzone",
-     "title": "Reliance Agrees $1.77B Gas Dispute Settlement",
-     "url": "https://www.rigzone.com/news/wire/reliance_agrees_177b_gas_dispute_settlement-11-dec-2026-185289-article/?rss=true",
-     "date": "2026-12-11T10:02:37.000Z"
-    },
-    {
-     "outlet": "offshoretech",
-     "title": "Reliance settles KG-D6 gas migration dispute for $1.8bn",
-     "url": "https://www.offshore-technology.com/news/reliance-kg-d6-migration-dispute/",
-     "date": "2026-12-11T12:32:23.000Z"
-    },
-    {
-     "outlet": "reuters",
-     "title": "Reliance to pay $1.8 billion to settle gas dispute with India",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTVGNFJtM25RdFRtWFE5MlgwSmNCODVGX005ME50cnpIa0V5MFBISW5WYThTM01vZzZtZmZ1eGVfRkhmUUZyYm9xcm1RSUpuT1BNTS1uSmV4ZEtXZDNBSHBESTRuOFg4cExEajFwZnd6ODczb0EzUlpUQVctejJOTDBNdEhvSkhzb3ZZWlFPQnBqZ3pNOUZkcmpKOV9wSE1NSnBnVElYWHB1c1BrMms0RThRa1g?oc=5",
-     "date": "2026-12-11T12:44:59.000Z"
-    },
-    {
-     "outlet": "intellinews",
-     "title": "Reliance to pay India $1.8bn in KG-D6 gas dispute",
-     "url": "https://www.intellinews.com/reliance-to-pay-india-1-8bn-in-kg-d6-gas-dispute/",
-     "date": "2026-12-14T01:27:16.000Z"
     }
    ]
   },
@@ -1892,6 +1862,61 @@
    ]
   },
   {
+   "id": "iea-sees-smaller-world-oil-surplus-in-2027-than-previously-forecast-2bed5",
+   "region": "global",
+   "sector": "oil_gas",
+   "title": "IEA sees smaller world oil surplus in 2027 than previously forecast",
+   "dek": "The International Energy Agency has cut its forecast for the 2027 global oil surplus, citing supply disruption and expanding demand.",
+   "tags": [
+    "Forecasts"
+   ],
+   "assets": [],
+   "keyFigures": [
+    {
+     "label": "Forecast cut for 2027 surplus",
+     "value": "more than a third"
+    }
+   ],
+   "summary": [
+    "The IEA said the world oil market is likely to see a smaller surplus in 2027 than previously thought.",
+    "gCaptain reports the agency cut its forecast by more than a third.",
+    "The cut is attributed to the Iran war and Ukraine conflict hampering the supply outlook.",
+    "Demand is described as expanding over the same period."
+   ],
+   "lens": {
+    "industry": "Industry-lens outlets EnergyNow and gCaptain carry the same IEA headline. gCaptain adds that the forecast was cut by more than a third, as the Iran war and Ukraine conflict hamper supply while demand grows.",
+    "general": "General outlets Reuters and Zawya report that the IEA expects a smaller 2027 oil surplus than previously thought. The material supplied for these outlets contains no further detail.",
+    "policy": null
+   },
+   "comparison": "All four articles agree on the core finding: a smaller expected 2027 oil surplus from the IEA. Only the industry-lens gCaptain piece supplies context on the size of the revision and its causes, while the general and other industry pieces are largely identical wire headlines with no excerpt. No policy-lens coverage was supplied, and the causal claims rest on a single excerpt without further sourcing.",
+   "articles": [
+    {
+     "outlet": "reuters",
+     "title": "World oil market to see smaller surplus in 2027, IEA says",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0UycGtKSjY2T0NyQUdxQW5vdnA0TGdrbnl1ZmVFNWpSTEYySjVHUFNGN3ROZ1VjdWRDT21naDg1RFo0cUZvQzFubHpadTcwcno3My1JbVFoeUpVaFFRM0tFSVdiMWwxVU9lVUpNaFl6akNKUTVHTFF6dGhLTUdsOFdqd0FGTnhOR1JzYzk0cXpWb1ZPNGhSY1d4M0pPZHVmZWIxUA?oc=5",
+     "date": "2026-12-11T12:43:17.000Z"
+    },
+    {
+     "outlet": "zawya",
+     "title": "World oil market to see smaller surplus in 2027, IEA says",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMjhrTXdpb0hwdUhDUU5OR3FrVGUzTnUwd0xQUlNadkJXcTQ0TTRqUElsNTBEUVNNSlFRVVoySFdFdHVlVklud3UyTm12YWNfNnNUTnV4b3gwQkhnb0VtNl82NGRRbDM0SFZEaUo3Y3M1M0hWWmxhUHJsVmYzVkVYX1U0VjdlWU5Ea093UFgyM1ozWnljbkpsbWJUNUpiX2M?oc=5",
+     "date": "2026-12-11T13:14:00.000Z"
+    },
+    {
+     "outlet": "energynow",
+     "title": "World Oil Market to See Smaller Surplus in 2027, IEA Says",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3ozNmYzeUtyQUV0eFA3cUFpT3JGR25DRHhiMnY3VFY2SWROeEswbEpOTDVndV9yRTlTcHd6b2psYU5IMkpSbVJEOFNzTWQxTnQyVWhZN1VaTUNzZ1MycEZ3ZFAzanlMQ3piZU1QdFJSMWpvdk1MTDRvc1pQYUJnOUJPYVFmcnZWYW9lN2t2TFM?oc=5",
+     "date": "2026-12-11T16:30:09.000Z"
+    },
+    {
+     "outlet": "gcaptain",
+     "title": "World Oil Market to See Smaller Surplus in 2027",
+     "url": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/",
+     "date": "2026-12-11T17:05:21.000Z"
+    }
+   ]
+  },
+  {
    "id": "aker-solutions-signs-five-year-offshore-services-deal-with-brunei-shel-2dede",
    "region": "apac",
    "sector": "oil_gas",
@@ -1948,6 +1973,109 @@
      "title": "Aker Solutions seals long-term offshore deal in Brunei",
      "url": "https://splash247.com/aker-solutions-seals-long-term-offshore-deal-in-brunei/",
      "date": "2026-12-14T09:19:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "oil-rebounds-from-four-month-lows-on-houthi-attack-concerns-419b1",
+   "region": "mena",
+   "sector": "oil_gas",
+   "title": "Oil rebounds from four-month lows on Houthi attack concerns",
+   "dek": "Crude prices recovered after steep losses as threats to regional supply from the Houthis and the Iran war kept markets on edge.",
+   "tags": [
+    "Prices",
+    "Security"
+   ],
+   "assets": [],
+   "keyFigures": [
+    {
+     "label": "Price position",
+     "value": "Four-month low before the rebound"
+    }
+   ],
+   "summary": [
+    "Oil prices rose after steep losses that had taken them to four-month lows.",
+    "Reporting ties the rebound to fear of further Houthi attacks.",
+    "Coverage links the wider regional supply concern to the Iran war and continued attacks in the Middle East.",
+    "All four articles are general-lens reports on the same market move, with no industry or policy coverage in the material."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Outlets including The Express Tribune, Zawya and Reuters report that oil rebounded from four-month lows on fear of more Houthi attacks. Reuters frames the move around continued attacks in the Middle East, while the others name the Houthis directly.",
+    "policy": null
+   },
+   "comparison": "All four general-lens articles agree that oil prices bounced from four-month lows because of attack risk in the region. Framing differs slightly: Reuters speaks of continued attacks across the Middle East, while The Express Tribune and Zawya name Houthi threats and tie them to the Iran war. The material has no industry or policy voices, no supply volume data and no named sources in the excerpts, so the market explanation rests on general reporting that is not independently verified here.",
+   "articles": [
+    {
+     "outlet": "tribune",
+     "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+     "url": "https://tribune.com.pk/story/2645522/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+     "date": "2026-12-14T02:27:04.000Z"
+    },
+    {
+     "outlet": "zawya",
+     "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWVTRWZJY2I1aVFHanM3YkZRbXdLWll3M2RwR0Y0Ylo4MGFvVEdUMXFrcUVxdGwtUF93X0xjd09jYUFFdks2LW5xeWQ1bTFicmVfcFNzMlVnQUtiTy1fSEZuV3FuaTRZU09oMzFNRFpDNlR2bllPLWRMdk5SenQ2cjdQYWk1SU5jNDBleTlOV0R1M1lQOUMydHB6R01rTXc3ZkJyU0JkLUtGUQ?oc=5",
+     "date": "2026-12-14T04:14:00.000Z"
+    },
+    {
+     "outlet": "zawya",
+     "title": "Oil rebounds from 4-month lows on fear of more Houthi attacks",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDRQNzJNUlRES3M4bFJEdHl5WVkwRnE0Y1ZrYURaYnBZa1dwOENXMWVqM1EtXzlxZ3ZsQVdxM1FHRXlxR3hydVpadHNxUWx2M3JZSlNWM3J6OXhMYTRnS2ZWX3dfeDdrd0hVQXJXaWpSSUx2WTVDZlU3UGg4QVMzbVFwVl9LUGNvbmNyWEJaN2ZaUTdkRVduVzZxV00wMEFDLUJiMkZB?oc=5",
+     "date": "2026-12-14T08:48:27.000Z"
+    },
+    {
+     "outlet": "reuters",
+     "title": "Oil rebounds from 4-month lows on continued attacks in Middle East",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+     "date": "2026-12-14T09:00:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "wood-wins-key-contract-on-iraq-s-first-lng-import-terminal-2ae7a",
+   "region": "mena",
+   "sector": "oil_gas",
+   "title": "Wood wins key contract on Iraq's first LNG import terminal",
+   "dek": "Engineering firm Wood has been awarded a contract on Iraq's debut LNG import terminal, according to three outlets.",
+   "tags": [
+    "LNG",
+    "Midstream"
+   ],
+   "assets": [
+    "Iraq's first LNG import terminal"
+   ],
+   "keyFigures": [],
+   "summary": [
+    "Wood has secured a contract linked to Iraq's first LNG import terminal.",
+    "Upstream reports the award as a key contract on the debut terminal.",
+    "TradeArabia and Zawya carry the same news as a general business item.",
+    "The supplied excerpts are empty, so the scope and value of the contract are not described."
+   ],
+   "lens": {
+    "industry": "Upstream reports that Wood has landed a key contract on Iraq's debut LNG terminal. The coverage is a short headline-level item.",
+    "general": "TradeArabia and Zawya both report that Wood has secured a contract for Iraq's first LNG import terminal. The framing is a straightforward contract award.",
+    "policy": null
+   },
+   "comparison": "All three outlets agree on the core fact: Wood has won a contract tied to Iraq's first LNG import terminal. The industry lens frames it as a key contract, while the general outlets present it as a plain award with no added context. No policy lens coverage is present, so the government or regulatory angle of Iraq's LNG import plans is absent. The material contains no excerpts, so the contract value, scope, client and timing cannot be verified from what was supplied.",
+   "articles": [
+    {
+     "outlet": "upstream",
+     "title": "Wood lands key contract on Iraq's debut LNG terminal",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUVZKOGs0V09hXzk3VjFXd2UySTB5cnlBeW1rdmFKTGdvUk8zRTFvRVdNWk5iSVgxQTVPLUxTTXFqRTFpNFFTU0NyYnZYNjFHNTIydlp6UVRvd2gxS180blN0WUtMTno5RUFRNFFBbWlPeXRWRDBscVk4LVlUcVY4a2ZzSm5yaHNGd3gtRXhvak03b0wyUlBWcTJOTnM0bTQ?oc=5",
+     "date": "2026-12-11T23:24:50.000Z"
+    },
+    {
+     "outlet": "tradearabia",
+     "title": "Wood secures contract for Iraq’s first LNG import terminal",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVgtdVFQbWtkUlhUMjVLUUVXZUtjMDN1SldxaVRRTnFERjZvSWRPUmFhTk8xVmN3VmlCOWdkVC1pX3dsM25qQXM0RjQwTnVBeW9CNTJydy02Wm0yYWhKemZWd1BPd0dES0xrQnl2WFM5bVR5dXkxZHhmRUN6N3RGWUgyQzFZSlhUS2t3YXJHSUp6b1J4RHREQjFHNTBTMnNBcmxBclJIMzU4UQ?oc=5",
+     "date": "2026-12-13T12:43:11.000Z"
+    },
+    {
+     "outlet": "zawya",
+     "title": "Wood secures contract for Iraq’s first LNG import terminal",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1U0UzdiLXhnR3p3Wnp3NFZTRG9qemNFbjNDanJ4TFY2cWpJVWI0OGhkQ1gwNUwycHZxd3NsX1l2WUJkQmFNSy11YTMwT1d0dnR6LUZMa1dRV0dMOGx3QlphSElpdjE3UnI1dXMzS1BBNm4wSWVnZDNEYXpzNkxJZHVpWDllNEdWUjZ4eVJoSzh5SHBXTUtiZnZBT3hwM1BN?oc=5",
+     "date": "2026-12-14T05:05:00.000Z"
     }
    ]
   },
@@ -2058,55 +2186,6 @@
    ]
   },
   {
-   "id": "iea-sees-smaller-2027-oil-surplus-as-iran-war-and-ukraine-conflict-wei-0b74b",
-   "region": "global",
-   "sector": "oil_gas",
-   "title": "IEA sees smaller 2027 oil surplus as Iran war and Ukraine conflict weigh",
-   "dek": "The International Energy Agency has cut its forecast for the 2027 world oil surplus, citing supply risks and expanding demand.",
-   "tags": [
-    "Forecasts"
-   ],
-   "assets": [],
-   "keyFigures": [
-    {
-     "label": "Forecast cut to 2027 oil surplus",
-     "value": "More than a third"
-    }
-   ],
-   "summary": [
-    "The IEA said on Friday that the world oil market is likely to see a smaller surplus in 2027 than previously forecast.",
-    "The agency cut its forecast by more than a third, according to the gCaptain report.",
-    "The reduction is attributed to the Iran war and the Ukraine conflict, which are hampering the supply outlook.",
-    "Demand is described as expanding while supply constraints tighten the balance."
-   ],
-   "lens": {
-    "industry": "Industry-focused outlets (EnergyNow, carrying the Reuters wire, and gCaptain) report the same IEA forecast revision. gCaptain's excerpt attributes the cut to the Iran war and Ukraine conflict constraining supply while demand grows.",
-    "general": "Reuters reports that the IEA expects a smaller world oil surplus in 2027. The available text provides only the headline, so the general framing of causes is not visible here.",
-    "policy": null
-   },
-   "comparison": "All three articles report the same core finding: a smaller expected 2027 oil surplus from the IEA. The industry outlets add the causes (Iran war, Ukraine conflict, supply constraints and demand growth), while the general Reuters item offers only a headline with no excerpt to compare. The coverage is a single agency forecast with no independent data or dissenting views included, so it relies heavily on the IEA's own projection and should be treated as unverified until checked against the agency's report.",
-   "articles": [
-    {
-     "outlet": "reuters",
-     "title": "World oil market to see smaller surplus in 2027, IEA says",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0UycGtKSjY2T0NyQUdxQW5vdnA0TGdrbnl1ZmVFNWpSTEYySjVHUFNGN3ROZ1VjdWRDT21naDg1RFo0cUZvQzFubHpadTcwcno3My1JbVFoeUpVaFFRM0tFSVdiMWwxVU9lVUpNaFl6akNKUTVHTFF6dGhLTUdsOFdqd0FGTnhOR1JzYzk0cXpWb1ZPNGhSY1d4M0pPZHVmZWIxUA?oc=5",
-     "date": "2026-12-11T12:43:17.000Z"
-    },
-    {
-     "outlet": "energynow",
-     "title": "World Oil Market to See Smaller Surplus in 2027, IEA Says",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3ozNmYzeUtyQUV0eFA3cUFpT3JGR25DRHhiMnY3VFY2SWROeEswbEpOTDVndV9yRTlTcHd6b2psYU5IMkpSbVJEOFNzTWQxTnQyVWhZN1VaTUNzZ1MycEZ3ZFAzanlMQ3piZU1QdFJSMWpvdk1MTDRvc1pQYUJnOUJPYVFmcnZWYW9lN2t2TFM?oc=5",
-     "date": "2026-12-11T16:30:09.000Z"
-    },
-    {
-     "outlet": "gcaptain",
-     "title": "World Oil Market to See Smaller Surplus in 2027",
-     "url": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/",
-     "date": "2026-12-11T17:05:21.000Z"
-    }
-   ]
-  },
-  {
    "id": "australian-court-dismisses-challenges-to-woodside-north-west-shelf-ext-477cb",
    "region": "apac",
    "sector": "oil_gas",
@@ -2184,13 +2263,49 @@
      "outlet": "recharge",
      "title": "TotalEnergies takes major stake in wind giant to tap data centre power market",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1dVNVludEtrSWZIbzBxbkstUlZ3UjhnV3BER2VzWkhyc3hiaG5rOG9kODhEUDN1OUlvR1Vvci16ZjVSOUF3S29NUTJpZjFzb3hqdVRhRTMyaWRUdWNvRTZ6a2JVWTdDZkVJc2xobmdMTjhwbUxFNHRVSE9MMC1Hcmp3X1dNWXdYamw0MkdDTU9vczdiNThUZHNGeG9LakwyVWtyMkw5ZkNtbWdXU19GNjItN1pzY0ZMc3VyUTd4b1VlTk5Vcjd1QldLbw?oc=5",
-     "date": "2026-12-14T10:15:32.000Z"
+     "date": "2026-12-14T10:14:31.000Z"
     },
     {
      "outlet": "upstream",
      "title": "TotalEnergies takes major stake in wind giant to tap data centre power market",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORVU5WC1iMzZiOGxyc1FUUHZOc3doQkR4VHAxeVE2M2ZYZDdOREtYNDY1RklZVmVZVjBJTmFQMVl4dngwZTRJamowSnhLaTIxdmY1amtza2lQRUNfTmFObzdBaE9GeEhBVU5DSlpUTkZORnhZNjhaNjMwb3c4dFBfZFhFc010Tm1saENCRmw5dlRBbXdlT2dEaks4M1FXSkpuVkRKZGx5VVZsQ2ZmcENoZnRzdXpzUmZrbTFyallzWkZ6RDE3cE4tNEhNNFFzTEhGbExTMw?oc=5",
      "date": "2026-12-14T10:27:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ithaca-energy-appoints-eni-executive-antonio-baldassarre-as-chief-exec-af038",
+   "region": "europe",
+   "sector": "oil_gas",
+   "title": "Ithaca Energy appoints Eni executive Antonio Baldassarre as chief executive",
+   "dek": "The independent oil and gas producer has named a senior Eni figure to lead the company as its next CEO.",
+   "tags": [],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "Ithaca Energy has appointed Antonio Baldassarre as its next Chief Executive Officer and Executive Director.",
+    "Baldassarre is described as a senior executive at Italian energy company Eni.",
+    "Both industry-lens outlets reported the appointment on 14 December 2026.",
+    "The available excerpt is cut off, so further details about the appointment are not included here."
+   ],
+   "lens": {
+    "industry": "Energy Voice and Offshore Engineer both report that Ithaca Energy has brought in an Eni veteran as its chief executive. Offshore Engineer names the appointee as Antonio Baldassarre.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Both articles are industry-lens reports and agree on the core fact: an Eni executive, Antonio Baldassarre, is Ithaca Energy's next CEO. No general or policy coverage is available, so framing differences cannot be compared. The reports are brief, one excerpt is truncated, and neither gives background on the transition or Baldassarre's record, so the picture is thin. No unverified sourcing is flagged.",
+   "articles": [
+    {
+     "outlet": "energyvoice",
+     "title": "Ithaca Energy brings in Eni veteran as CEO",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91VWxJY19BWnJVeVRTUjdVRDVVaDVKN0VodGIyMFVOdEJhZEVsMFdfVm9sbWpZbUhiYU1td3lYdWsxU054bzRoWUdmYTdRZ2R6bVBJMmlQZFVLMkdOZFR1cno3aFk1a2U2UGZIb2hBRURMSzlTSHc?oc=5",
+     "date": "2026-12-14T07:44:35.000Z"
+    },
+    {
+     "outlet": "oedigital",
+     "title": "Ithaca Energy Appoints Eni Executive as its New CEO",
+     "url": "https://www.oedigital.com/news/545030-ithaca-energy-appoints-eni-executive-as-its-new-ceo",
+     "date": "2026-12-14T09:48:39.000Z"
     }
    ]
   },
@@ -2237,6 +2352,51 @@
      "title": "Kistos Takes 30% Stake in Two North Sea Gas Developments",
      "url": "https://www.oedigital.com/news/545029-kistos-takes-30-stake-in-two-north-sea-gas-developments",
      "date": "2026-12-14T09:29:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "bp-to-sell-north-sea-assets-for-3-6bn-to-serica-energy-250aa",
+   "region": "europe",
+   "sector": "oil_gas",
+   "title": "BP to sell North Sea assets for $3.6bn to Serica Energy",
+   "dek": "BP is exiting its North Sea operations through a $3.6bn asset sale to London-listed Serica Energy.",
+   "tags": [
+    "Upstream"
+   ],
+   "assets": [
+    "BP North Sea assets"
+   ],
+   "keyFigures": [
+    {
+     "label": "Asset sale value",
+     "value": "$3.6bn"
+    }
+   ],
+   "summary": [
+    "BP has agreed a $3.6bn asset sale to London-listed Serica Energy, ending its North Sea presence after six decades according to the Financial Times.",
+    "The Financial Times reports the deal will create the largest publicly owned company operating in UK waters.",
+    "TradeWinds frames the same deal as BP pulling out of the North Sea in a $3.6bn oil field sale.",
+    "The available material is limited to headlines and short excerpts, with no detail on asset scope, timing or conditions."
+   ],
+   "lens": {
+    "industry": "TradeWinds, an industry outlet, reports that UK major BP is pulling out of the North Sea through a $3.6bn oil field sale. Its excerpt is unavailable, so the report rests on the headline alone.",
+    "general": "The Financial Times reports that BP is bringing down the curtain on six decades in the North Sea with a $3.6bn asset sale to Serica Energy. It adds that the deal will create the largest publicly owned company operating in UK waters.",
+    "policy": null
+   },
+   "comparison": "Both outlets agree on the core facts: BP is selling North Sea assets for $3.6bn and the buyer is Serica Energy. The Financial Times frames the story around the end of BP's six-decade North Sea history and the new company's size, while TradeWinds frames it as a market exit aimed at industry readers. Neither excerpt gives deal terms, asset details, timing or regulatory status, and TradeWinds has no excerpt at all, so the comparison rests on thin material.",
+   "articles": [
+    {
+     "outlet": "ft",
+     "title": "BP brings down curtain on six decades in North Sea with $3.6bn asset sale",
+     "url": "https://www.ft.com/content/92d091a1-c303-4506-a122-774a6aeb3b4c?syn-25a6b1a6=1",
+     "date": "2026-12-14T00:10:14.000Z"
+    },
+    {
+     "outlet": "tradewinds",
+     "title": "UK major BP pulls out of North Sea in $3.6bn oil field sale",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWmVWQWluUGFldUg5ZHk2bDhEZTJkOGVUOUZ4SXI5dkQybW13aFNHRmhuLUw1T1o1X0hJNW1QWVFJOEFGY3hkZGhBSmk2eEwycl95TndqRE5OM0U1eUpHc250VTJmeHEzWEFCU2M4alFILWhtalphWHN4dE56ekE2LU1EaS0tdkJRM19yNzZqaUh3NG5wSVA4Z2RLdlhBWHI0a3hSUFdaZ3VzVGlF?oc=5",
+     "date": "2026-12-14T08:57:25.000Z"
     }
    ]
   },
@@ -2369,43 +2529,79 @@
    ]
   },
   {
-   "id": "wood-wins-contract-tied-to-iraq-s-first-lng-import-terminal-097ac",
+   "id": "limak-eyes-new-kuwait-projects-in-energy-oil-and-gas-real-estate-d695b",
    "region": "mena",
    "sector": "oil_gas",
-   "title": "Wood wins contract tied to Iraq's first LNG import terminal",
-   "dek": "Engineering group Wood has been awarded work linked to Iraq's first LNG import terminal, according to two trade outlets.",
-   "tags": [
-    "LNG",
-    "Midstream"
-   ],
-   "assets": [
-    "Iraq's first LNG import terminal"
-   ],
+   "title": "Limak eyes new Kuwait projects in energy, oil and gas, real estate",
+   "dek": "Turkish contractor Limak is reported to be looking for new work in Kuwait across several sectors, including oil and gas.",
+   "tags": [],
+   "assets": [],
    "keyFigures": [],
    "summary": [
-    "Wood has secured a contract connected to Iraq's first LNG import terminal.",
-    "Upstream describes it as a key contract, while TradeArabia reports it as a contract for the terminal.",
-    "Both reports are based on headlines only, so the scope, value and timeline are not available from the material.",
-    "Coverage is dated 11 and 13 December 2026."
+    "Limak is reported to be eyeing new projects in Kuwait.",
+    "The sectors named are energy, oil and gas, and real estate.",
+    "Both outlets carry the same headline, and no excerpt text was supplied."
    ],
    "lens": {
-    "industry": "Upstream reports that Wood has landed a key contract on Iraq's debut LNG terminal. The material supplied does not describe the scope of the work.",
-    "general": "TradeArabia reports that Wood has secured a contract for Iraq's first LNG import terminal. The article's details are not included in the material supplied.",
+    "industry": null,
+    "general": "TradeArabia and Zawya both report that Limak is eyeing new Kuwait projects in energy, oil and gas, and real estate. The coverage is limited to the headline and does not give project details.",
     "policy": null
    },
-   "comparison": "Both lenses agree that Wood has won a contract linked to Iraq's first LNG import terminal. Upstream frames it as a key contract aimed at industry readers, while TradeArabia's wording is more neutral. Neither report's body text is available, so contract value, scope, client, and timeline are all missing. Coverage rests on short headlines from established outlets, with no policy-lens reporting on the terminal.",
+   "comparison": "Both articles are general-lens and carry the identical headline, so there is no real difference in framing to compare. Neither piece has industry or policy coverage, and no excerpt was supplied, so detail beyond the headline cannot be checked here. Treat this as an early indication of interest rather than a confirmed contract or award.",
    "articles": [
     {
-     "outlet": "upstream",
-     "title": "Wood lands key contract on Iraq's debut LNG terminal",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUVZKOGs0V09hXzk3VjFXd2UySTB5cnlBeW1rdmFKTGdvUk8zRTFvRVdNWk5iSVgxQTVPLUxTTXFqRTFpNFFTU0NyYnZYNjFHNTIydlp6UVRvd2gxS180blN0WUtMTno5RUFRNFFBbWlPeXRWRDBscVk4LVlUcVY4a2ZzSm5yaHNGd3gtRXhvak03b0wyUlBWcTJOTnM0bTQ?oc=5",
-     "date": "2026-12-11T23:24:50.000Z"
+     "outlet": "tradearabia",
+     "title": "Limak eyes new Kuwait projects in energy, oil and gas, real estate",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0FYWmZvSjVfUzgwdjdBTWpITkkzVHBUc2lDeDBtVDR6MEY0SzBxMVFvcXVqZVgzdnpqaFRzMUt6Z1pDZkl1dFdQZC0xMlpQZGNPckdObXJtTEttWFRJOXhFYUJ4SGkwby1VWFBuMkc4Ym44UDg5Q0JiaXJtNG9jMFA2QlJxRGtqX0UyaTA2MzV5WUhmLTlDWUZVOWdFSEVJSFE?oc=5",
+     "date": "2026-12-12T19:58:52.000Z"
     },
     {
+     "outlet": "zawya",
+     "title": "Limak eyes new Kuwait projects in energy, oil and gas, real estate",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQay16MlFPYTlnYmREdU4ycC1yNDA0X1lMMlZlaEpWdUpNR2VZdmdaTGFoNGU4MFlOcjRzLWJJNVFDdUlQU0d3NWhkOUlOQ3g3VnZHblYxc0VlODJiNTRlVUNKRnZ3ZUJ5bmk3UklUaGJOOHA3d3JqT3BKdmlBcElHNkJKb1cyWTBxNHM5MUZMVUU3d0I1dXlndTZmNU5GZnItcWRINXdaOGlrQQ?oc=5",
+     "date": "2026-12-14T06:17:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "iea-forecasts-2-7m-barrels-per-day-decline-in-global-oil-demand-in-202-b63ad",
+   "region": "global",
+   "sector": "oil_gas",
+   "title": "IEA forecasts 2.7m barrels per day decline in global oil demand in 2026",
+   "dek": "The International Energy Agency projects a fall in global oil demand for 2026, according to two general news outlets.",
+   "tags": [
+    "Forecasts"
+   ],
+   "assets": [],
+   "keyFigures": [
+    {
+     "label": "IEA forecast change in global oil demand, 2026",
+     "value": "2.7m barrels per day decline"
+    }
+   ],
+   "summary": [
+    "The International Energy Agency forecasts a decline of 2.7 million barrels per day in global oil demand in 2026.",
+    "TradeArabia and Zawya both report the same headline figure, with the Zawya version published a day after TradeArabia.",
+    "The available material consists of headlines only, so no supporting detail, causes or methodology are included."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Both general outlets report the IEA forecast of a 2.7 million barrels per day decline in global oil demand for 2026, using near-identical headlines. Neither excerpt is available, so the coverage cannot be checked beyond the headline.",
+    "policy": null
+   },
+   "comparison": "Both outlets carry the same IEA forecast figure, so there is no disagreement on the number. With no excerpts, the framing cannot be compared and the material does not explain the drivers behind the projected decline or how the IEA reached it. The story rests entirely on a single agency forecast reported by two outlets, so it should be checked against the original IEA publication before being relied on.",
+   "articles": [
+    {
      "outlet": "tradearabia",
-     "title": "Wood secures contract for Iraq’s first LNG import terminal",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVgtdVFQbWtkUlhUMjVLUUVXZUtjMDN1SldxaVRRTnFERjZvSWRPUmFhTk8xVmN3VmlCOWdkVC1pX3dsM25qQXM0RjQwTnVBeW9CNTJydy02Wm0yYWhKemZWd1BPd0dES0xrQnl2WFM5bVR5dXkxZHhmRUN6N3RGWUgyQzFZSlhUS2t3YXJHSUp6b1J4RHREQjFHNTBTMnNBcmxBclJIMzU4UQ?oc=5",
-     "date": "2026-12-13T12:43:11.000Z"
+     "title": "IEA forecasts 2.7m barrels per day decline in global oil demand in 2026",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS3JiWUpodFVIRmE3dWNZWURmUDd6R2VZTlJDSC1QcUtWdnRxa1IzTURCTmdFdENKaHBCN2ZxN2w5Vkl5Z1FPeV9KYkNsUEhoMi02WjAybHRyQ2hhMkFxaEE2TjhQbXpVRTBkVVdaQlZTcGs3eTd4bWhXcl9xV2dhVjZIRWpUUmdIVzRLdXNQVEx3cHMybS1abWlSY0o5Zmg1bVctaE5aMXZWSVdPejE4Zw?oc=5",
+     "date": "2026-12-13T07:59:03.000Z"
+    },
+    {
+     "outlet": "zawya",
+     "title": "IEA forecasts 2.7mln barrels per day decline in global oil demand in 2026",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVZTaTliZndTcVRPQlJ0VXd2RXc3UllYUnpneGJtX0VYeFVzNzRfWjN1NHVfR0d5ZEltMUE2eWJLWDRCdXRRTFV5VUczaWtyNXYtZ3BwSTlJMjJUaDJTZFdDS1JvYkFIMHo5UU9rM2w1aTgtX1J4WFU3X2xmMzEtLU01WVE2RVBkb0FxQUIzLXZITjZFRjdJbVNCN21BSlNoRkZ1eWNpNzNHN2l2cTZoUmVLWVF4Zw?oc=5",
+     "date": "2026-12-14T06:15:00.000Z"
     }
    ]
   },
@@ -2677,6 +2873,42 @@
    ]
   },
   {
+   "id": "iran-announces-second-saturday-shutdown-amid-gas-shortages-and-flu-spr-5d341",
+   "region": "mena",
+   "sector": "oil_gas",
+   "title": "Iran announces second Saturday shutdown amid gas shortages and flu spread",
+   "dek": "Iran has announced a further shutdown, citing gas shortages and the spread of flu, according to two general news reports.",
+   "tags": [],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "Iran has announced a second shutdown, scheduled for Saturday.",
+    "The stated reasons are gas shortages and the spread of flu.",
+    "Zawya and Reuters both carried the same headline on December 11, 2026.",
+    "The supplied material gives no detail on the scope or duration of the shutdown."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Zawya and Reuters both report that Iran has announced a second shutdown on Saturday, citing gas shortages and the spread of flu. Neither excerpt provides further detail.",
+    "policy": null
+   },
+   "comparison": "Both general-lens outlets use an identical headline, so the framing is the same and no differences in emphasis can be compared. No excerpts were supplied, so the story rests on headlines alone, and neither source names an official or primary origin for the announcement. Readers should treat the scope, duration and energy-sector implications as unverified until fuller reporting or an official statement is available.",
+   "articles": [
+    {
+     "outlet": "zawya",
+     "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR3RQSk1WcEhQaEl3Z09rV2NLQ2NzUG1sWVpaT2VRWFJ6TU4tbTREWEhwWEdQcGdCWFhGcVo4MFZvRHR5M1dPLV83b0txVDVvcWtWXzlFaHlTaktOd3huQ0daMXo2ajR0SXBLbmNsXzFuRmNxMVBBeFZSbWpjY05zTDR4M2JxUnRrdmd6OUtZRU9BNVBEMEc4M1RiSUxGZ2l0dTdldXBOcHpqUUpXdWZlRWtsSU0?oc=5",
+     "date": "2026-12-11T13:15:00.000Z"
+    },
+    {
+     "outlet": "reuters",
+     "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
+     "date": "2026-12-11T19:50:59.000Z"
+    }
+   ]
+  },
+  {
    "id": "europa-withdraws-cloughton-appraisal-well-appeal-plans-full-field-deve-3e7ff",
    "region": "europe",
    "sector": "oil_gas",
@@ -2839,6 +3071,47 @@
      "title": "U.S. crude oil inventories increase by 2.4 million barrels",
      "url": "https://www.oilandgas360.com/crude-inventories-12-4/#utm_source=rss&utm_medium=rss&utm_campaign=crude-inventories-12-4",
      "date": "2026-12-09T17:11:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "bp-agrees-3-6-billion-deal-to-end-more-than-60-years-of-north-sea-prod-34746",
+   "region": "europe",
+   "sector": "oil_gas",
+   "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+   "dek": "BP's agreed deal ends a North Sea production run of more than six decades, ahead of its Strategy Day for investors.",
+   "tags": [
+    "Policy"
+   ],
+   "assets": [],
+   "keyFigures": [
+    {
+     "label": "Deal value",
+     "value": "$3.6 billion"
+    },
+    {
+     "label": "Duration of North Sea production",
+     "value": "More than 60 years"
+    }
+   ],
+   "summary": [
+    "BP has agreed a $3.6 billion deal to end production in the North Sea that has run for more than 60 years.",
+    "The deal comes ahead of BP's Strategy Day, when investors expect updates on company direction.",
+    "Investors will look for clues on how CEO Meg O'Neill plans to invest the company's Iran war windfall.",
+    "The available coverage does not name the counterparty or set out the deal's terms beyond the headline figure."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "CNBC reports the deal as a $3.6 billion agreement to end more than 60 years of North Sea production. It frames the story around investor interest in how BP will use its Iran war windfall at its Strategy Day.",
+    "policy": null
+   },
+   "comparison": "Only one outlet, an established general news source, covered this story, so there is no cross-lens agreement to compare. The framing centres on investor expectations and the Iran war windfall rather than on the operational or regulatory details of the North Sea exit. Industry and policy coverage is missing, so the deal's terms, buyer and reasons cannot be checked against other sources. Readers should treat the account as based on a single source.",
+   "articles": [
+    {
+     "outlet": "cnbc",
+     "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+     "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+     "date": "2026-12-14T10:33:04.000Z"
     }
    ]
   },
@@ -3084,32 +3357,49 @@
    ]
   },
   {
-   "id": "ithaca-energy-appoints-eni-executive-antonio-baldassarre-as-new-ceo-ac9bd",
-   "region": "europe",
+   "id": "botswana-marks-listing-of-dangote-refinery-receipts-1d946",
+   "region": "africa",
    "sector": "oil_gas",
-   "title": "Ithaca Energy Appoints Eni Executive Antonio Baldassarre as New CEO",
-   "dek": "Ithaca Energy has named a senior Eni executive to lead the company as chief executive and executive director.",
-   "tags": [],
-   "assets": [],
-   "keyFigures": [],
+   "title": "Botswana Marks Listing of Dangote Refinery Receipts",
+   "dek": "A single general-interest report says Botswana is marking the listing of receipts linked to Nigeria's Dangote refinery.",
+   "tags": [
+    "Downstream"
+   ],
+   "assets": [
+    "Dangote refinery"
+   ],
+   "keyFigures": [
+    {
+     "label": "Applications listed",
+     "value": "3,288"
+    },
+    {
+     "label": "Value of applications",
+     "value": "about US$10.9 million"
+    },
+    {
+     "label": "Listing date",
+     "value": "15 December"
+    }
+   ],
    "summary": [
-    "Ithaca Energy has appointed Antonio Baldassarre as its next Chief Executive Officer and Executive Director.",
-    "Baldassarre is described as a senior executive at Italian energy company Eni.",
-    "The report was published by Offshore Engineer on 14 December 2026.",
-    "The available excerpt is cut off, so further details of the appointment are not included here."
+    "Botswana is marking the listing of Dangote refinery receipts on 15 December.",
+    "The report says the listing followed 3,288 applications worth about US$10.9 million.",
+    "Only one outlet, rated mixed for reliability, covered the story in the material provided.",
+    "The excerpt gives no detail on the listing mechanism, the issuer or the parties involved."
    ],
    "lens": {
-    "industry": "Offshore Engineer reports that Ithaca Energy has appointed Antonio Baldassarre, a senior executive at Eni, as its next CEO and Executive Director. The excerpt does not give further details of the role or the timing of the move.",
-    "general": null,
+    "industry": null,
+    "general": "The Rio Times reports that Botswana marks the listing of Dangote refinery receipts on 15 December after 3,288 applications worth about US$10.9 million. The excerpt does not explain what the receipts represent or how the listing works.",
     "policy": null
    },
-   "comparison": "Only one industry outlet covered this story, so there is no second source to confirm the appointment or compare framing. The excerpt is truncated, which limits what can be said about the terms, background or strategic reasons behind the move. Readers should treat the account as single-sourced until other outlets or the company's own announcement are checked.",
+   "comparison": "No industry or policy outlets are present, so there is nothing to compare against. The story rests on one general-interest source rated mixed for reliability, and its excerpt is brief and does not explain the mechanism behind the listing. The figures and the date should be treated as unverified until corroborated by primary or independent reporting. Coverage of the refinery's operations, ownership or market role is absent from this set.",
    "articles": [
     {
-     "outlet": "oedigital",
-     "title": "Ithaca Energy Appoints Eni Executive as its New CEO",
-     "url": "https://www.oedigital.com/news/545030-ithaca-energy-appoints-eni-executive-as-its-new-ceo",
-     "date": "2026-12-14T09:48:39.000Z"
+     "outlet": "riotimes",
+     "title": "Botswana Lists Nigeria’s Dangote Refinery",
+     "url": "https://www.riotimesonline.com/dangote-refinery-botswana-depositary-receipts-listing/",
+     "date": "2026-12-14T09:47:36.000Z"
     }
    ]
   },
@@ -3236,47 +3526,6 @@
      "title": "Silicon-CIGS tandem solar cell based on transparent indium tin oxide layer achieves 23% efficiency",
      "url": "https://www.pv-magazine.com/2026/12/14/silicon-cigs-tandem-solar-cell-based-on-transparent-indium-tin-oxide-layer-achieves-23-efficiency/",
      "date": "2026-12-14T09:22:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "bp-agrees-3-6-billion-deal-to-end-more-than-60-years-of-north-sea-prod-34746",
-   "region": "europe",
-   "sector": "oil_gas",
-   "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
-   "dek": "BP's agreed deal ends a North Sea production run of more than six decades, ahead of its Strategy Day for investors.",
-   "tags": [
-    "Policy"
-   ],
-   "assets": [],
-   "keyFigures": [
-    {
-     "label": "Deal value",
-     "value": "$3.6 billion"
-    },
-    {
-     "label": "Duration of North Sea production",
-     "value": "More than 60 years"
-    }
-   ],
-   "summary": [
-    "BP has agreed a $3.6 billion deal to end production in the North Sea that has run for more than 60 years.",
-    "The deal comes ahead of BP's Strategy Day, when investors expect updates on company direction.",
-    "Investors will look for clues on how CEO Meg O'Neill plans to invest the company's Iran war windfall.",
-    "The available coverage does not name the counterparty or set out the deal's terms beyond the headline figure."
-   ],
-   "lens": {
-    "industry": null,
-    "general": "CNBC reports the deal as a $3.6 billion agreement to end more than 60 years of North Sea production. It frames the story around investor interest in how BP will use its Iran war windfall at its Strategy Day.",
-    "policy": null
-   },
-   "comparison": "Only one outlet, an established general news source, covered this story, so there is no cross-lens agreement to compare. The framing centres on investor expectations and the Iran war windfall rather than on the operational or regulatory details of the North Sea exit. Industry and policy coverage is missing, so the deal's terms, buyer and reasons cannot be checked against other sources. Readers should treat the account as based on a single source.",
-   "articles": [
-    {
-     "outlet": "cnbc",
-     "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
-     "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-     "date": "2026-12-14T09:17:30.000Z"
     }
    ]
   },
@@ -3453,76 +3702,6 @@
    ]
   },
   {
-   "id": "propane-extends-america-s-natural-gas-advantage-beyond-the-pipeline-1ecae",
-   "region": "namerica",
-   "sector": "oil_gas",
-   "title": "Propane Extends America's Natural Gas Advantage Beyond the Pipeline",
-   "dek": "An industry-lens Reuters wire piece frames propane as extending the US natural gas position past pipeline delivery.",
-   "tags": [
-    "Gas",
-    "Midstream"
-   ],
-   "assets": [],
-   "keyFigures": [],
-   "summary": [
-    "An industry-lens article from EnergyNow, carried on the Reuters wire, is the only source in this story.",
-    "The headline says propane extends America's natural gas advantage beyond the pipeline.",
-    "No excerpt was supplied, so the body text, figures and supporting detail cannot be checked here.",
-    "No general or policy coverage was available to compare against."
-   ],
-   "lens": {
-    "industry": "EnergyNow, citing the Reuters wire, presents propane as extending America's natural gas advantage beyond the pipeline. The framing is industry-oriented, but the article body was not available for review.",
-    "general": null,
-    "policy": null
-   },
-   "comparison": "Only one industry-lens article was supplied, with a headline and no excerpt, so there is no cross-lens comparison and no way to tell what the lenses agree on or how they frame the story differently. Nothing else is missing from the record beyond the article text itself. The source is established, but the claim of a natural gas advantage rests entirely on the headline until the full piece is read.",
-   "articles": [
-    {
-     "outlet": "energynow",
-     "title": "BEYOND THE PIPELINE: Propane Extends America’s Natural Gas Advantage Beyond the Pipeline",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGZCcm13cUEyZzZad0JaNlRFT0R5NEFIQzF2ZkFkVXUxRWtfN3pNbXVWbXhpWGZtZk5GN0hKaUZwNkhPbTVid01HdWJSWkJxaURXTXFycXFWMVFsUlZnNXVoSVlhSGtwdkNJemtYYWJaV0lKbElsT0lLcmdudk9MdHBJUkNfeXV6XzEzUzVHYmowRXJsV2xmMEgzNHVpVjAtTW1DdnVid0NaUW41Y2JmRWROQ1Qtb0l1?oc=5",
-     "date": "2026-12-14T09:10:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "oil-prices-rebound-from-four-month-lows-amid-middle-east-attacks-dfdad",
-   "region": "mena",
-   "sector": "oil_gas",
-   "title": "Oil prices rebound from four-month lows amid Middle East attacks",
-   "dek": "Crude prices recovered from recent lows as attacks in the Middle East continued, according to a single general-news report.",
-   "tags": [
-    "Security"
-   ],
-   "assets": [],
-   "keyFigures": [
-    {
-     "label": "Price position",
-     "value": "Rebounded from 4-month lows"
-    }
-   ],
-   "summary": [
-    "Oil prices rebounded from four-month lows, according to Reuters.",
-    "The rebound is linked in the headline to continued attacks in the Middle East.",
-    "The article excerpt was not available, so no further details on the attacks, volumes or price levels can be confirmed.",
-    "Only one outlet covered the story in the material supplied."
-   ],
-   "lens": {
-    "industry": null,
-    "general": "Reuters reports that oil prices rebounded from four-month lows because of continued attacks in the Middle East.",
-    "policy": null
-   },
-   "comparison": "Only one general-lens article is available, so there is no industry or policy framing to compare. The account relies entirely on a headline with no excerpt, and no independent outlet confirms the attacks or the price move. Readers should treat the causal link between the attacks and the rebound as unverified until further sourcing is available.",
-   "articles": [
-    {
-     "outlet": "reuters",
-     "title": "Oil rebounds from 4-month lows on continued attacks in Middle East",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
-     "date": "2026-12-14T09:00:48.000Z"
-    }
-   ]
-  },
-  {
    "id": "petronas-takes-over-vietnam-s-largest-gas-field-faces-commercial-test-db290",
    "region": "apac",
    "sector": "oil_gas",
@@ -3618,44 +3797,74 @@
    ]
   },
   {
-   "id": "cnn-stock-quote-pages-for-rig-and-bp-published-in-december-dcae3",
-   "region": "global",
+   "id": "four-saudi-firms-sign-oil-and-gas-service-contracts-in-syria-39826",
+   "region": "mena",
    "sector": "oil_gas",
-   "title": "CNN stock quote pages for RIG and BP published in December",
-   "dek": "Two CNN stock quote and forecast pages covering oil-sector companies, with no article text supplied.",
-   "tags": [
-    "Prices",
-    "Forecasts"
-   ],
-   "assets": [
-    "RIG",
-    "BP"
-   ],
+   "title": "Four Saudi firms sign oil and gas service contracts in Syria",
+   "dek": "A general news outlet reports that four Saudi companies have signed oil and gas service deals covering Syria.",
+   "tags": [],
+   "assets": [],
    "keyFigures": [],
    "summary": [
-    "CNN published a stock quote and forecast page for RIG on 2026-12-11.",
-    "CNN published a stock quote and forecast page for BP on 2026-12-14.",
-    "Both items carry only a headline and no excerpt, so no company news, figures or analysis can be confirmed.",
-    "The pages are general market quote listings rather than reporting on operations, projects or policy."
+    "Zawya reports that four Saudi firms have signed oil and gas service contracts in Syria.",
+    "The report is available only as a headline, with no excerpt supplied for this story.",
+    "No company names, contract values, project scope or timelines are given in the material.",
+    "Coverage comes from a single general-interest outlet, with no industry or policy reporting to cross-check it."
    ],
    "lens": {
     "industry": null,
-    "general": "CNN ran stock quote and price forecast pages for RIG and BP, with no excerpt text available to describe any events or developments.",
+    "general": "Zawya, a general news outlet, reports that four Saudi firms have signed oil and gas service contracts in Syria. The item is a headline only, so no further detail on scope or parties is available.",
     "policy": null
    },
-   "comparison": "Only one outlet, CNN, is represented, and both items are automated quote pages rather than reporting, so there is no basis for comparing framing across lenses. Nothing in the material is verified against industry or policy sources, and the stock forecast labelling should not be read as analysis. The story is included because both tickers are oil-sector companies, but it contains no substantive news.",
+   "comparison": "Only one lens is represented, so there is no cross-lens agreement or framing difference to compare. The story rests on a single general-interest headline with no excerpt, no named firms and no contract details, and no industry or policy source has been supplied to verify it. Readers should treat the report as unconfirmed until more detailed reporting is available.",
    "articles": [
     {
-     "outlet": "cnn",
-     "title": "RIG Stock Quote Price and Forecast",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUQ01jQ3pvd0ZteFduc3NfQW9HNi1iUEdPT09JSFdCemYzbVVvZzNBOXdQNmRsNkI2SnFPZXk2S1NKZFdjeHBRcDVWM0JYaTQ?oc=5",
-     "date": "2026-12-11T19:26:13.000Z"
+     "outlet": "zawya",
+     "title": "Four Saudi firms sign oil, gas service contracts in Syria",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbjVSRENlc3daSkxJQ0R1Rzg3M19JZ3ItTDhWcU9hU3FQVll3MTFTODhqZWJjVzJEdUdBNWdwcURDRGJGUVJqYTVnV0hJaFhXRmRwcTByY1dtYkFneXN2Ni0xWjVoQW56cnhqSThhSEtIUUI3MnBwLVJVaGVXYjg1M3psbjJ5V05YZ0NqN2UzbkhlWGwxc1NJRFlPRmhkb29kYV9ha0FSNFM3Zw?oc=5",
+     "date": "2026-12-14T08:29:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "netherlands-receives-multiple-applications-for-two-ijmuiden-ver-gamma--a7d13",
+   "region": "europe",
+   "sector": "renewables",
+   "title": "Netherlands Receives Multiple Applications for Two IJmuiden Ver Gamma Offshore Wind Sites",
+   "dek": "Several applications have been lodged for two 1 GW offshore wind sites in the Netherlands, according to an industry outlet.",
+   "tags": [
+    "Offshore wind"
+   ],
+   "assets": [
+    "IJmuiden Ver Gamma offshore wind sites"
+   ],
+   "keyFigures": [
+    {
+     "label": "Offshore wind sites",
+     "value": "Two"
     },
     {
-     "outlet": "cnn",
-     "title": "BP Stock Quote Price and Forecast",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95SVdsd3JBZGhvWFRNNWRtSWZrajJaTDNJdG5ENzZDbERDSW5KQkpYMjhTVXBVelRiN2hCaDZLY3lyWlVGUS1zLUo2SE9Pdw?oc=5",
-     "date": "2026-12-14T08:32:25.000Z"
+     "label": "Capacity per site",
+     "value": "1 GW"
+    }
+   ],
+   "summary": [
+    "The Netherlands has received multiple applications for two offshore wind sites.",
+    "Both sites are part of the IJmuiden Ver Gamma area and are each described as 1 GW.",
+    "The available material is a single headline with no article excerpt, so further detail such as applicants or timelines cannot be confirmed here."
+   ],
+   "lens": {
+    "industry": "An industry outlet reports that the Netherlands has received multiple applications for two 1 GW IJmuiden Ver Gamma offshore wind sites.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one industry-lens source is available, covering the story through its headline alone, so there is no cross-outlet agreement to test and no general or policy framing to compare. The report is not independently corroborated, and the material does not name the awarding body, applicants or next steps, so readers should treat the details as unverified until a second source or the official process record is checked.",
+   "articles": [
+    {
+     "outlet": "offshorewind",
+     "title": "Netherlands Receives Multiple Applications for Two 1 GW IJmuiden Ver Gamma Offshore Wind Sites",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnJYcjF5aUZ0RWEydjB3V2xCZC1IengyTUR5ZThPb1IwM2hyTUFzM2lscmpBaGNoc0t5MlBlZ1k5Ym02bDRNcDZWUkgwX3BRV3JBbW1VYVNldWdwM3BvNm1ZVEl6SDBlZkMxcGpsOVRmdWh5R1V1ejFtRXpiX2RlTktNRDZpdlUtS3MxUnk3YWR4dGdwNEh2R3NvekczeEV3VmVKaGducUxBdlpZTVBJLTA0Tm9iUWVPZlpJZTUzU2RfdWhqWWJTcml6RWFHTms?oc=5",
+     "date": "2026-12-14T08:15:41.000Z"
     }
    ]
   },
@@ -3698,6 +3907,77 @@
      "title": "Nigeria targets 90-day decisions on oil and gas development plans",
      "url": "https://www.intellinews.com/nigeria-targets-90-day-decisions-on-oil-and-gas-development-plans/",
      "date": "2026-12-14T08:11:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dewa-s-green-hydrogen-project-produces-122-tonnes-since-2021-7a32a",
+   "region": "mena",
+   "sector": "renewables",
+   "title": "DEWA's Green Hydrogen project produces 122 tonnes since 2021",
+   "dek": "A single general-interest report says the utility's green hydrogen project has delivered 122 tonnes of output since it began in 2021.",
+   "tags": [
+    "Hydrogen"
+   ],
+   "assets": [
+    "DEWA Green Hydrogen project"
+   ],
+   "keyFigures": [
+    {
+     "label": "Hydrogen produced since 2021",
+     "value": "122 tonnes"
+    }
+   ],
+   "summary": [
+    "DEWA's Green Hydrogen project has produced 122 tonnes since 2021, according to the headline.",
+    "The report links the output to clean energy and sustainable mobility.",
+    "Only one outlet covered the story, and no excerpt was available for further detail."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Zawya reports that the DEWA Green Hydrogen project has produced 122 tonnes since 2021 and frames the output as supporting clean energy and sustainable mobility.",
+    "policy": null
+   },
+   "comparison": "Only one general-lens outlet covered this story, so there is no industry or policy framing to compare. The report gives a cumulative production figure and a stated purpose but no independent confirmation, methodology or context on how the output is used. Readers should treat the figure as unverified until project operators or other sources corroborate it.",
+   "articles": [
+    {
+     "outlet": "zawya",
+     "title": "DEWA’s Green Hydrogen project produces 122 tonnes since 2021, supporting clean energy and sustainable mobility",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQkpKdHFoSnBnNVRBVG1kcF8weTEyQV9zUFhrQUxEZXU4X1Q1X0Q5LVR0V1d5eENxWDgtSUlHNDBHcmxoaUJ5eGVuSTlKSFoxNno1RzYySUUtU2NwU1hxUURRSEFYQ0NpVmRnZDlWZF9MX2RTbTM2M25FUklwWThfREFHYkdHODd6Y1hxTkg1X0NmZkhCWklMRFNxOFB6V3NXRkhJNm1FNVNKemZoTy00STJocFlQdkk3Wm1wQnVLbHlVWWdIOHJmTnFsTWtsZy1Ld0NramIySDB3cHpicEx3MXNVV2wzTUkxQlJxa3hTOUFIZUp2T0FrM2MxWmZMaF93?oc=5",
+     "date": "2026-12-14T08:05:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "jeonnam-offshore-wind-farm-projects-advance-under-financial-cooperatio-fddc1",
+   "region": "apac",
+   "sector": "renewables",
+   "title": "Jeonnam offshore wind farm projects advance under financial cooperation deal",
+   "dek": "An industry trade outlet reports that offshore wind projects in Jeonnam are moving forward following a financial cooperation agreement.",
+   "tags": [
+    "Offshore wind"
+   ],
+   "assets": [
+    "Jeonnam Offshore Wind Farm Projects"
+   ],
+   "keyFigures": [],
+   "summary": [
+    "Offshore wind farm projects in Jeonnam are reported to be moving forward.",
+    "The development is linked to a financial cooperation deal.",
+    "Only the headline was available, so project scale, partners, terms and timelines are not confirmed in this material."
+   ],
+   "lens": {
+    "industry": "offshoreWIND.biz reports that Jeonnam offshore wind farm projects are moving forward with a financial cooperation deal. The article excerpt was not available, so no further detail can be verified.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one industry-lens source is available, so there is no cross-outlet agreement or contrasting framing to compare. The coverage rests on a single headline with no excerpt, so the story cannot be independently verified. Readers should treat the deal terms and project status as unconfirmed until a second source or the full report is reviewed.",
+   "articles": [
+    {
+     "outlet": "offshorewind",
+     "title": "Jeonnam Offshore Wind Farm Projects Move Forward with Financial Cooperation Deal",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWptQWM4Qk9jVFRkUlBfVGRZLWN0NTl1TDBvbnlpTTl1WW9qaWFMbFVZNkVFV0ZjdFk5WDRMSFZRZTc4bG42ZFh3cENEcVEtcmxwYW1yd1hXUEhHSW1URWNJc29uZ0gtZTRJSER6c1lHRXpHOWU1ZjJoaTZaTlVnbnEtRTVIUmNqQ2JJajhDNmRyRk5USnhyekUtUGtrcnZwVERaZU1lUkg2RFVlVzNTVDVJV3ZCazRoY3NwTA?oc=5",
+     "date": "2026-12-14T08:01:52.000Z"
     }
    ]
   },
@@ -3840,6 +4120,43 @@
      "title": "Orsted tipped for success in Taiwan offshore wind auction",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmpxZENJV2tqQjBXS3Bacy1UbHFTTWVDcGRLd0NmR25PZk9FNzFmcWdheUM0UF9lbG92Q3NIWGNQQmhTaWl4SWh5eS1ad00wSEpUMHBOODJCWmkyODY0YnVhZ200YlNITWFxd0FhMnFhWXRUbDZsQlZFZEZoOHBlaDdTNldTTHNHb3pETnMyWFc5MFBxTi0yVlNWVDl4OXZLbEE4eHlMZFRQQ1E?oc=5",
      "date": "2026-12-14T07:48:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dnv-advises-on-243m-financing-for-heygaz-biomethane-portfolio-48638",
+   "region": "global",
+   "sector": "both",
+   "title": "DNV advises on $243m financing for Heygaz biomethane portfolio",
+   "dek": "DNV has advised on the financing of the Heygaz biomethane portfolio, which spans five countries.",
+   "tags": [],
+   "assets": [
+    "Heygaz biomethane portfolio"
+   ],
+   "keyFigures": [
+    {
+     "label": "Financing",
+     "value": "$243m"
+    }
+   ],
+   "summary": [
+    "DNV is reported to have advised on financing for the Heygaz biomethane portfolio.",
+    "The financing is stated at $243m.",
+    "The portfolio is described as spanning five countries, which are not named in the available material.",
+    "Coverage comes from a single general-news outlet, with no excerpt and no industry or policy coverage supplied."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "TradeArabia reports that DNV advised on $243m of financing for the Heygaz biomethane portfolio across five countries. The report gives no further detail on the assets, parties or terms.",
+    "policy": null
+   },
+   "comparison": "Only one general-lens article was supplied, so there is no cross-lens agreement to assess and no framing comparison is possible. The report is thin: it names no countries, assets, lenders or borrowers, and it gives no excerpt. Readers should treat the figures as unverified until an industry or primary source confirms them.",
+   "articles": [
+    {
+     "outlet": "tradearabia",
+     "title": "DNV advises on $243m financing for Heygaz biomethane portfolio across five countries",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1pvSHE0N2R4MjJfcDYyVjB5anBWMlc0TGtpVGk4a2VUbWxPQnhLdjctY3JKdjJ1ZGdha014b0p3N1NnNTRkM1NFZ2FxNTFXMVBFVVI4WUlHUGxaTWpGTHdWcXVjVjRqTml1NU9PU2JqdmU0d2RkQzNTUG5Nb05ja3B4ekdTZ2pJTDZ5SHh1SGNCSlFZSzYtZ0RrOUx6WWFEUWtnaEtKZ1BGbW8wM1NGTU1VeUtGeEFkMXFpYXp3aUYzcUo1?oc=5",
+     "date": "2026-12-14T07:44:55.000Z"
     }
    ]
   },
@@ -4480,6 +4797,41 @@
    ]
   },
   {
+   "id": "masdar-named-preferred-bidder-for-seventh-phase-of-dubai-solar-park-b6013",
+   "region": "mena",
+   "sector": "renewables",
+   "title": "Masdar named preferred bidder for seventh phase of Dubai solar park",
+   "dek": "Masdar has emerged as preferred bidder for the seventh phase of the MBR solar park in Dubai, according to a single general-interest report.",
+   "tags": [
+    "Solar"
+   ],
+   "assets": [
+    "MBR solar park",
+    "7th phase of MBR solar park"
+   ],
+   "keyFigures": [],
+   "summary": [
+    "Masdar has emerged as the preferred bidder for the 7th phase of the MBR solar park in Dubai.",
+    "The report is based on a headline only, with no excerpt available.",
+    "The material does not state project capacity, value, timelines or the award process.",
+    "Only one outlet covered the story in the material supplied."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Zawya reports that Masdar has emerged as preferred bidder for the 7th phase of the MBR solar park in Dubai. The available material is a headline only, with no further detail on terms or scale.",
+    "policy": null
+   },
+   "comparison": "Only one general-lens source is available, so there is no cross-lens comparison of framing or agreement. The report rests on a headline with no excerpt, so the details of the bid and the project remain unverified and should be checked against further reporting before relying on them.",
+   "articles": [
+    {
+     "outlet": "zawya",
+     "title": "Masdar emerges preferred bidder for 7th phase of MBR solar park in Dubai",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWhNTnZ2Tk1yZkdwbDZPNElCX2FoODJRT0xiSWtpM1AxT2tJcl9JT0xjeXJkR05MRV9XbGNvU21KdkdGb2s1WU1VLUlwY0M2eDJTY2lUSXV2V1pvYnI3bTEwZFZfRC1QdTBlR0Fwd0lBVXFoY2ZLZVZpTGxrYXFkdTJrUWs3OW9hT0ExZVM5RFFVZFJOSnRtQi1XQnpHMTA2R29la0Y0YUs0RzFMWFpEQU1iaEJFU0dZ?oc=5",
+     "date": "2026-12-14T05:03:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "pipeline-politics-weigh-on-carney-s-plans-for-canada-s-oil-sands-fbf92",
    "region": "namerica",
    "sector": "oil_gas",
@@ -4518,6 +4870,44 @@
      "title": "Pipeline politics weigh on Carney’s plans for Canada’s oil sands",
      "url": "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68?syn-25a6b1a6=1",
      "date": "2026-12-14T05:00:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "saudi-arabia-advances-fuel-displacement-with-4-000-km-gas-pipeline-con-a283c",
+   "region": "mena",
+   "sector": "oil_gas",
+   "title": "Saudi Arabia advances fuel displacement with 4,000 km gas pipeline contracts",
+   "dek": "A single general-interest report says Saudi Arabia is moving to displace liquid fuel through gas pipeline contracts totalling 4,000 km.",
+   "tags": [
+    "Midstream"
+   ],
+   "assets": [
+    "Saudi Arabia gas pipeline contracts"
+   ],
+   "keyFigures": [
+    {
+     "label": "Gas pipeline contracts",
+     "value": "4,000 km"
+    }
+   ],
+   "summary": [
+    "Zawya reports that Saudi Arabia is advancing liquid fuel displacement.",
+    "The headline cites contracts for 4,000 km of gas pipeline.",
+    "The article excerpt was not available, so no further project details, parties, timelines or values can be confirmed from this material."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Zawya presents the story as Saudi Arabia advancing liquid fuel displacement through 4,000 km of gas pipeline contracts. The available text is the headline only, with no excerpt.",
+    "policy": null
+   },
+   "comparison": "Only one outlet covers this story, and only its headline was supplied, so there is no cross-lens comparison and no evidence of how industry or policy sources frame it. The headline gives the scale (4,000 km) but not the operators, contract values, timing or the reasoning behind the fuel switch. Readers should treat the details as unverified until the full report or further coverage is checked.",
+   "articles": [
+    {
+     "outlet": "zawya",
+     "title": "Saudi Arabia advances liquid fuel displacement with 4,000 km of gas pipeline contracts",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSHQ5SjZ6UTlwZElISWVkMC02OFA0QV9tSFlaa1dKNUE1QkFtTXEtS0ZsTXZnR1VnM0pZSHNHSEp4T01ISnNFYmFxb1NlbWJ0YUVNSjlMWnpsdUdjVEhIbVRmR0xKUXlyN1pXcEZ6cHhOWDlPNGlsc3g5S3lIZGFsbFU4Qnk5OVo3NUc4MURMU25vRVpVRkpWR0lnNDRRMGlVVGFLMlhaUXJIN1JsVkFGX29Yb0xMaUtSZ1lEeWNHZWpDdl80VW1XX3lqcjFyRTg?oc=5",
+     "date": "2026-12-14T04:38:00.000Z"
     }
    ]
   },
@@ -4723,35 +5113,216 @@
    ]
   },
   {
-   "id": "oil-rebounds-from-four-month-lows-on-fears-of-more-houthi-attacks-ffc4f",
+   "id": "bangladesh-garment-makers-secure-idcol-financing-for-rooftop-solar-05e59",
+   "region": "apac",
+   "sector": "renewables",
+   "title": "Bangladesh garment makers secure IDCOL financing for rooftop solar",
+   "dek": "A Bangladeshi garment industry association has signed a financing agreement with a state-backed lender to fund rooftop solar at apparel factories.",
+   "tags": [
+    "Solar"
+   ],
+   "assets": [
+    "Rooftop solar installations at apparel factories"
+   ],
+   "keyFigures": [],
+   "summary": [
+    "The Bangladesh Garment Manufacturers and Exporters Association (BGMEA) has signed an agreement with state-backed lender Infrastructure Development Company Limited (IDCOL).",
+    "The agreement is to finance rooftop solar installations at apparel factories.",
+    "The report is a single general-interest item, so it does not give further detail on terms, scale or timing."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "bne IntelliNews reports that the BGMEA has signed an agreement with state-backed lender IDCOL to finance rooftop solar installations at apparel factories.",
+    "policy": null
+   },
+   "comparison": "Only one general-lens article is available, so there is no cross-lens comparison of framing or agreement between sources. The coverage is brief and omits financing terms, system size and expected output, and it rests on a single report. Readers should check the BGMEA or IDCOL announcements before relying on the details.",
+   "articles": [
+    {
+     "outlet": "intellinews",
+     "title": "Bangladesh garment makers secure IDCOL financing for rooftop solar",
+     "url": "https://www.intellinews.com/bangladesh-garment-makers-secure-idcol-financing-for-rooftop-solar/",
+     "date": "2026-12-14T01:51:52.000Z"
+    }
+   ]
+  },
+  {
+   "id": "citi-raises-2026-brent-forecast-warns-of-150-oil-if-hormuz-disruption--e9d18",
    "region": "mena",
    "sector": "oil_gas",
-   "title": "Oil rebounds from four-month lows on fears of more Houthi attacks",
-   "dek": "Brent crude recovered after steep losses as threats tied to the Houthis and the Iran war kept worries about regional supplies alive.",
+   "title": "Citi raises 2026 Brent forecast, warns of $150 oil if Hormuz disruption persists",
+   "dek": "Citi has raised its 2026 Brent crude forecast and set out a scenario tied to a continued disruption around the Strait of Hormuz.",
    "tags": [
     "Prices",
-    "Security"
+    "Forecasts"
+   ],
+   "assets": [
+    "Strait of Hormuz"
+   ],
+   "keyFigures": [
+    {
+     "label": "Scenario Brent price if Hormuz disruption persists (Citi)",
+     "value": "$150 per barrel"
+    }
+   ],
+   "summary": [
+    "Citi has raised its Brent crude forecast for 2026.",
+    "The bank sees oil reaching $150 per barrel if disruption around the Strait of Hormuz persists.",
+    "The story is a single Reuters wire report carried by EnergyNow, with no other outlets covering it in this set."
+   ],
+   "lens": {
+    "industry": "The industry-lens report, carried from a Reuters wire, states that Citi raised its 2026 Brent forecast and sees $150 oil if Hormuz disruption persists. The available text is headline only, so no further detail on assumptions or supply conditions can be confirmed.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one article is available, from an industry-lens outlet rated established, so there is no cross-outlet comparison and no general or policy framing to contrast. The excerpt is empty, so the revised forecast figure and the reasoning behind the $150 scenario cannot be verified from this material. The story relies on a single bank's forecast and should be read as a projection, not a confirmed market outcome. Missing from the coverage: the new base-case Brent number, the duration or nature of the Hormuz disruption, and any independent analyst or market response.",
+   "articles": [
+    {
+     "outlet": "energynow",
+     "title": "Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5",
+     "date": "2026-12-14T01:51:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ranking-of-the-top-crude-oil-producers-in-2025-by-country-ddcfd",
+   "region": "global",
+   "sector": "oil_gas",
+   "title": "Ranking of the top crude oil producers in 2025 by country",
+   "dek": "A visual ranking of countries by crude oil output for 2025, reported from a single industry-lens source.",
+   "tags": [],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "The article ranks countries by crude oil production for 2025, based on its headline.",
+    "It is presented as a visual ranking piece intended to show how countries compare.",
+    "The supplied excerpt is empty, so specific volumes and country positions cannot be confirmed from this material.",
+    "Only one outlet covered the story in the supplied set."
+   ],
+   "lens": {
+    "industry": "The industry-lens article, carried via a Reuters wire, is framed as a ranking of the top crude oil producers in 2025 and invites readers to see how countries compare.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one article is available, so there is no cross-lens comparison and no way to check how other outlets frame the ranking. The material offers a headline and no excerpt, so the underlying production figures and their source data are not visible and remain unverified. Readers should treat the country order as unconfirmed until the full ranking and its data source are reviewed.",
+   "articles": [
+    {
+     "outlet": "energynow",
+     "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+     "date": "2026-12-14T01:45:21.000Z"
+    }
+   ]
+  },
+  {
+   "id": "oil-trade-through-the-strait-of-hormuz-charted-by-country-7eb4e",
+   "region": "mena",
+   "sector": "oil_gas",
+   "title": "Oil Trade Through the Strait of Hormuz Charted by Country",
+   "dek": "A visual breakdown of oil flows through the Strait of Hormuz, broken down by country.",
+   "tags": [],
+   "assets": [
+    "Strait of Hormuz"
+   ],
+   "keyFigures": [],
+   "summary": [
+    "A single industry-lens item charts oil trade through the Strait of Hormuz by country.",
+    "The item was carried by EnergyNow via a Reuters wire and attributes the chart to Visual Capitalist.",
+    "No excerpt was supplied, so the underlying volumes and country figures could not be checked here."
+   ],
+   "lens": {
+    "industry": "The item presents a chart of oil trade through the Strait of Hormuz, organised by country of origin or destination.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one headline-level item is available, so no lens comparison is possible and no claims beyond the chart's subject can be confirmed. The story rests on a single industry-lens wire item with no excerpt or accompanying analysis, so readers should check the original chart and its data source before relying on any specific figures.",
+   "articles": [
+    {
+     "outlet": "energynow",
+     "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+     "date": "2026-12-14T01:28:34.000Z"
+    }
+   ]
+  },
+  {
+   "id": "how-wti-and-brent-crude-differ-and-the-effect-of-the-iran-war-a482b",
+   "region": "global",
+   "sector": "oil_gas",
+   "title": "How WTI and Brent crude differ, and the effect of the Iran war",
+   "dek": "An industry-lens explainer compares the two main crude benchmarks and links the comparison to the Iran war.",
+   "tags": [
+    "Prices"
    ],
    "assets": [],
    "keyFigures": [],
    "summary": [
-    "Brent crude rose after steep losses that had taken prices to four-month lows.",
-    "Houthi threats are keeping concerns over regional oil supplies alive, according to the report.",
-    "The Iran war is cited alongside the Houthi threats as a source of supply uncertainty.",
-    "The coverage comes from a single general-interest outlet and its excerpt, with no industry or policy perspective included."
+    "The article explains the core differences between West Texas Intermediate (WTI) and Brent crude.",
+    "It connects the benchmark comparison to the effect of the Iran war on crude markets.",
+    "Only the headline was supplied, so the article's specific claims and figures cannot be confirmed here.",
+    "The piece is a single industry-lens report from one outlet, distributed via a Reuters wire."
    ],
    "lens": {
-    "industry": null,
-    "general": "The Express Tribune reports that Brent rose after steep losses as Houthi threats and the Iran war kept concerns over regional oil supplies alive. The framing centres on market reaction to geopolitical risk.",
+    "industry": "An industry-lens piece from EnergyNow, carried on a Reuters wire, sets out the core differences between WTI and Brent crude and their link to the Iran war.",
+    "general": null,
     "policy": null
    },
-   "comparison": "Only one outlet, a general-lens source rated established, covered this story, so there is no cross-lens comparison of agreement or framing. The coverage relies on a short excerpt and does not detail specific attacks, supply volumes or the status of the Iran war, and those points could not be verified from the material supplied. Readers should treat the causal link between the threats and the price move as the outlet's interpretation until corroborated by industry or policy sources.",
+   "comparison": "Only one article is available, from the industry lens, so there is no cross-lens agreement or framing contrast to compare. The material is a headline with no excerpt, so the explanation of benchmark differences and the claimed effect of the Iran war cannot be checked against the text. Readers should treat the Iran war impact as unverified until corroborated by general or policy coverage.",
    "articles": [
     {
-     "outlet": "tribune",
-     "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
-     "url": "https://tribune.com.pk/story/2645522/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-     "date": "2026-12-14T02:27:04.000Z"
+     "outlet": "energynow",
+     "title": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5",
+     "date": "2026-12-14T01:25:54.000Z"
+    }
+   ]
+  },
+  {
+   "id": "microsoft-and-chevron-sign-20-year-power-deal-for-texas-data-center-64fba",
+   "region": "namerica",
+   "sector": "oil_gas",
+   "title": "Microsoft and Chevron Sign 20-Year Power Deal for Texas Data Center",
+   "dek": "Chevron and Engine No. 1 are supplying power for a Microsoft data center in Texas, according to Reuters-wire headlines.",
+   "tags": [
+    "Policy"
+   ],
+   "assets": [
+    "Texas power plant (Chevron and Engine No. 1)",
+    "Texas data center (Microsoft)"
+   ],
+   "keyFigures": [
+    {
+     "label": "Reported power plant cost",
+     "value": "$7 billion"
+    },
+    {
+     "label": "Reported power deal term",
+     "value": "20 years"
+    }
+   ],
+   "summary": [
+    "Reuters-wire reporting says Microsoft was in talks with Chevron and Engine No. 1 over a $7 billion Texas power plant.",
+    "A later report says Microsoft and Chevron signed a 20-year power deal for a Texas data center.",
+    "The available material gives only headlines, with no excerpts, so details of the plant and contract terms are not confirmed here."
+   ],
+   "lens": {
+    "industry": "Industry-lens coverage from the same wire service reports the talks first and then the signed 20-year power deal for the Texas data center. Both pieces centre on Chevron and Engine No. 1 as the power partners.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one outlet is represented, and both items are industry-lens headlines from the same wire service, so there is no cross-outlet framing to compare. The coverage moves from talks to a signed deal, but the material contains no excerpts, no named regulators or independent sources, and no figures beyond the headline values. Readers should treat the plant cost and contract length as unverified until corroborated by other outlets.",
+   "articles": [
+    {
+     "outlet": "energynow",
+     "title": "Microsoft in Talks With Chevron, Engine No. 1 Over $7 Billion Texas Power Plant",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZU9rTnV0VFJSdUV2Nnpza3NjNzlva01zQy1tTzdoMVhqclpFWjFTbHNwZ0NQVGQ4ekc2TUdsMVZDSVJ2TThzbEVpa0xjNFptVmRyUDZ6YTFwdWdjUUc4WDNOMDRpXzRRVkcyc244X1FfZUJwWV9TRGRYQ0JiUHVscm5ZLTZVU2ppLWxMVlJKelN6V25CNUpyNllkcGxzR29YdUtNM2FmZGFucXc?oc=5",
+     "date": "2026-12-11T16:11:24.000Z"
+    },
+    {
+     "outlet": "energynow",
+     "title": "Microsoft and Chevron Sign 20-Year Power Deal For Texas Data Center",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5",
+     "date": "2026-12-14T01:23:32.000Z"
     }
    ]
   },
@@ -4842,6 +5413,42 @@
    ]
   },
   {
+   "id": "uk-long-duration-storage-support-raises-concerns-over-china-ties-5a2cb",
+   "region": "europe",
+   "sector": "renewables",
+   "title": "UK Long-Duration Storage Support Raises Concerns Over China Ties",
+   "dek": "Ofgem's provisional shortlist for long-duration energy storage includes projects linked to China, drawing criticism over supply dependence.",
+   "tags": [
+    "Midstream",
+    "Policy"
+   ],
+   "assets": [
+    "Long-duration energy storage (LDES) projects",
+    "Cap-and-floor scheme"
+   ],
+   "keyFigures": [],
+   "summary": [
+    "The UK has approved financial support for several energy storage projects linked to China.",
+    "Ofgem published a provisional shortlist for long-duration energy storage (LDES) under a new cap-and-floor scheme in June.",
+    "Critics say the proposal could create overreliance on Chinese technology and raise foreign interference risks for Europe's energy systems.",
+    "The initiative is expected to advance UK LDES capabilities, according to the report."
+   ],
+   "lens": {
+    "industry": "An industry outlet frames the story as a risk of deepening dependence on China, citing fears of foreign interference in Europe's energy systems and critics' concerns about Chinese technology in the scheme.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one industry-lens article with mixed reliability was supplied, so there is no cross-outlet agreement to check. The framing centres on risk and critics' concerns, and the excerpt does not show government or company responses. Claims about critics and interference risk should be treated as unverified until corroborated by policy or general-interest sources.",
+   "articles": [
+    {
+     "outlet": "oilprice",
+     "title": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
+     "url": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
+     "date": "2026-12-13T20:00:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "europe-s-power-price-spike-signals-winter-strain-on-gas-storage-and-fa-136c2",
    "region": "europe",
    "sector": "both",
@@ -4916,6 +5523,128 @@
      "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
      "url": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
      "date": "2026-12-13T18:30:24.000Z"
+    }
+   ]
+  },
+  {
+   "id": "egypt-s-operational-renewable-capacity-passes-10-gw-led-by-private-dev-d19ba",
+   "region": "mena",
+   "sector": "renewables",
+   "title": "Egypt's operational renewable capacity passes 10 GW, led by private developers",
+   "dek": "Private companies dominate Egypt's solar and wind build-out, while the market still leans on state-backed power purchase agreements.",
+   "tags": [
+    "Solar"
+   ],
+   "assets": [],
+   "keyFigures": [
+    {
+     "label": "Operational renewable capacity",
+     "value": "More than 10 GW"
+    },
+    {
+     "label": "Private share of installed solar capacity",
+     "value": "94%"
+    },
+    {
+     "label": "Private share of installed wind capacity",
+     "value": "Nearly 80%"
+    },
+    {
+     "label": "Planned or underway renewable projects through 2030",
+     "value": "20.2 GW"
+    }
+   ],
+   "summary": [
+    "Egypt's operational renewable energy capacity has exceeded 10 GW, placing it among Africa's three largest renewable markets alongside South Africa and Ethiopia.",
+    "Private companies control 94% of Egypt's installed solar capacity and nearly 80% of its wind capacity.",
+    "Private firms are developing almost all of the 20.2 GW of renewable projects planned or underway through 2030.",
+    "The market still relies heavily on state-backed electricity purchase agreements, though projects supplying industrial customers directly are emerging as an alternative."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "Ecofin Agency frames Egypt's renewables as a milestone that places the country among Africa's largest markets, with private developers driving most solar and wind capacity. It also notes the continuing dependence on state-backed purchase agreements and the emergence of direct industrial supply.",
+    "policy": null
+   },
+   "comparison": "Only one general-interest outlet covered this story, so there is no cross-lens comparison and no industry or policy framing to set against it. The figures on capacity, private ownership and the 20.2 GW pipeline come from a single source and have not been corroborated here, and the excerpt is truncated, so the full context may be missing. Readers should treat the numbers as provisional until confirmed by official Egyptian data or additional outlets.",
+   "articles": [
+    {
+     "outlet": "ecofin",
+     "title": "Egypt’s Renewable Energy Capacity Tops 10 GW, Driven Largely by Private Developers",
+     "url": "https://www.ecofinagency.com/news-industry/1312-61799-egypt-s-renewable-energy-capacity-tops-10-gw-driven-largely-by-private-developers",
+     "date": "2026-12-13T17:04:16.000Z"
+    }
+   ]
+  },
+  {
+   "id": "germany-sets-out-plans-to-expand-renewable-energy-investment-4eb46",
+   "region": "europe",
+   "sector": "renewables",
+   "title": "Germany Sets Out Plans to Expand Renewable Energy Investment",
+   "dek": "An industry outlet reports on Germany's next phase of renewable growth, backed by incentives and grid-focused policy.",
+   "tags": [
+    "Policy"
+   ],
+   "assets": [],
+   "keyFigures": [],
+   "summary": [
+    "Germany has ambitious plans for its renewable energy sector after more than two decades of growth and decarbonisation.",
+    "The government plans to keep offering financial incentives to encourage private investment in renewables.",
+    "The new energy policy is expected to support electrification by easing the burden on the national electric grid.",
+    "The article says Germany must also reduce its reliance on fossil fuels, though the excerpt is cut off before detail is given."
+   ],
+   "lens": {
+    "industry": "An industry outlet frames the story as a critical new phase for Germany's renewables boom, focusing on incentives for private investment, faster capacity deployment and grid relief for electrification.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Only one industry-lens source covers this story, so there is no cross-outlet agreement or contrast to assess. The outlet is rated mixed for reliability, and the material offers no figures, dates or named projects to verify the claims about policy and deployment. The excerpt is truncated, so the full framing of the fossil fuel point cannot be confirmed. Readers should treat the account as unverified until corroborated by general or policy sources.",
+   "articles": [
+    {
+     "outlet": "oilprice",
+     "title": "Germany’s Renewable Energy Boom Enters a Critical New Phase",
+     "url": "https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html",
+     "date": "2026-12-13T16:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "tradearabia-runs-topic-pages-on-lyra-field-development-and-clean-hydro-0c545",
+   "region": "global",
+   "sector": "both",
+   "title": "TradeArabia runs topic pages on Lyra field development and clean hydrogen",
+   "dek": "Two general-lens topic index pages from one outlet cover an energy field project and clean hydrogen, with no article text supplied.",
+   "tags": [
+    "Upstream",
+    "Hydrogen"
+   ],
+   "assets": [
+    "Lyra Field"
+   ],
+   "keyFigures": [],
+   "summary": [
+    "TradeArabia published a topic index page titled Lyra Field Development on 11 December 2026.",
+    "A second TradeArabia index page, titled Clean Hydrogen, followed on 13 December 2026.",
+    "Both items are headline listings only, with no excerpts, so the underlying reporting could not be assessed.",
+    "The location and operator of the Lyra field are not stated in the material supplied."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "TradeArabia's general-lens index pages list business news and analysis on the Lyra field development and on clean hydrogen. The pages give headlines only and no substantive detail.",
+    "policy": null
+   },
+   "comparison": "Only one outlet appears, rated established, so there is no cross-outlet comparison of framing or facts. The material is two topic index pages with no excerpts, which leaves the specifics of the Lyra development and the hydrogen coverage unverified. Readers should consult the original TradeArabia articles before relying on any detail.",
+   "articles": [
+    {
+     "outlet": "tradearabia",
+     "title": "Lyra Field Development: business news, updates and analysis",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45bFlGZ0tJcDAwT3NKQ04yMG9Db1ZmRmNLc3plMEUzQ2J0QmF2a3d3MTlzWXNxb0llTVlDNm5uc1BHZE5ZSzlLUExGeG9EUlRRemh6clhTQkQ4SGpzeGNn?oc=5",
+     "date": "2026-12-11T20:04:49.000Z"
+    },
+    {
+     "outlet": "tradearabia",
+     "title": "Clean Hydrogen: business news, updates and analysis",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PWTA4MnBieEtsblhXOHl5R1lPVFN1blhEVTNJcUtJb1FRZl9oZENfWnFyeHgyTE1kR3kyNENQcGFSSU1zTzA2d2JjZ21ueDk5S1JBUzZibXIyQQ?oc=5",
+     "date": "2026-12-13T11:29:04.000Z"
     }
    ]
   }
