@@ -33,7 +33,7 @@
     {"outlet": "cnbc", "url": "https://www.cnbc.com/id/19836768/device/rss/rss.html"},
     {"outlet": "ft", "url": "https://www.ft.com/energy?format=rss"},
     {"outlet": "pvmag", "url": "https://www.pv-magazine.com/feed/"},
-    {"outlet": "renews", "url": "https://renews.biz/rss/"},
+    {"outlet": "renews", "gnews": "site:renews.biz"},
     {"outlet": "upstream", "gnews": "site:upstreamonline.com"},
     {"outlet": "offshoreenergy", "gnews": "site:offshore-energy.biz"},
     {"outlet": "offshorewind", "gnews": "site:offshorewind.biz"},
