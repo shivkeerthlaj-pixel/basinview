@@ -15,7 +15,7 @@ export function aiAvailable() {
   return PROVIDER === 'openrouter' ? !!process.env.OPENROUTER_API_KEY : !!process.env.ANTHROPIC_API_KEY;
 }
 
-export async function complete(prompt, { maxTokens = 1200, system } = {}) {
+export async function complete(prompt, { maxTokens = 2500, system } = {}) {
   if (PROVIDER === 'mock') return mock(prompt);
   if (PROVIDER === 'openrouter') {
     const key = process.env.OPENROUTER_API_KEY;
