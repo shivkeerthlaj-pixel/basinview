@@ -35,9 +35,13 @@ export function parseFeed(xml) {
   return items;
 }
 
-/* ---------- relevance filter: keep oil & gas only ---------- */
+/* ---------- relevance filter: oil & gas plus renewables ---------- */
 const OG = /\b(oil|crude|brent|wti|gas|lng|lpg|opec|refiner\w*|refinery|upstream|downstream|midstream|pipeline|drilling|rig|offshore|onshore|shale|barrel\w*|bpd|b\/d|boe|petroleum|petrochem\w*|condensate|fpso|tanker|hydrocarbon\w*|exploration|well|field|aramco|adnoc|qatarenergy|petrobras|exxon\w*|chevron|shell|bp|totalenergies|equinor|eni|repsol|ongc|sinopec|cnooc|petronas|nnpc|kpc|socar|kazmunaygas|gazprom|rosneft|lukoil|serica|harbour|woodside|santos|oxy|occidental|conocophillips|hess|apache|diamondback|devon)\b/i;
+const RENEW = /\b(renewables?|wind ?farms?|offshore wind|onshore wind|wind (power|energy|turbines?|projects?)|turbines?|solar|photovoltaic|pv|hydrogen|electrolys[ie]r?s?|ammonia|carbon capture|ccus?|geothermal|battery storage|bess|energy storage|interconnectors?|green power|clean energy|energy transition|biofuels?|saf|biomethane|floating wind|dredg\w*|jack-?up|subsea|ppa)\b/i;
+export function isRenewable(item) { return RENEW.test(item.title + ' ' + item.description); }
 export function isOilGas(item) { return OG.test(item.title + ' ' + item.description); }
+export function isEnergy(item) { return isOilGas(item) || isRenewable(item); }
+export function sectorGuess(text) { const o = OG.test(text), r = RENEW.test(text); return o && r ? 'both' : r ? 'renewables' : 'oil_gas'; }
 
 /* ---------- regions ---------- */
 export const REGION_TERMS = {
@@ -67,6 +71,7 @@ const TAGS = [
   ['OPEC+', /\bopec/i], ['M&A', /acqui|merger|takeover|\bsell\w*\b.*(stake|business|assets)|divest/i], ['Upstream', /upstream|field|drill|well|exploration|discover/i],
   ['Midstream', /pipeline|terminal|storage/i], ['Downstream', /refin|petrochem|fuel export|gasoline|diesel/i], ['Shipping', /tanker|shipping|freight|vessel/i],
   ['Security', /attack|strike|drone|missile|houthi|sabotage/i], ['Policy', /licen[cs]e|regulat|tax|law|bill|minister|government|sanction/i],
+  ['Offshore wind', /offshore wind|floating wind|wind farm/i], ['Solar', /\bsolar\b|photovoltaic/i], ['Hydrogen', /hydrogen|electroly|ammonia/i], ['CCS', /carbon capture|\bccus?\b/i], ['Dredging', /dredg/i],
   ['Capex', /capex|capital (spending|expenditure)|budget/i], ['Exploration', /discover|exploration well/i], ['Forecasts', /forecast|outlook|report/i]
 ];
 export function tagsFor(text) { return TAGS.filter(([, re]) => re.test(text)).map(([n]) => n).slice(0, 4); }

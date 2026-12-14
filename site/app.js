@@ -31,6 +31,7 @@
     saved: load('saved', []),
     hidden: load('hidden', []),
     lens: load('lens', {}),
+    sector: load('sector', 'all'),
     theme: (function () { try { return localStorage.getItem('bv.theme') || 'system'; } catch (e) { return 'system'; } })()
   };
 
@@ -41,6 +42,13 @@
   D.regions.forEach(function (r) { REG[r.id] = r; });
   var STORY = {};
   D.stories.forEach(function (s) { STORY[s.id] = s; });
+  var SECTORS = [{ id: 'all', name: 'All energy' }, { id: 'oil_gas', name: 'Oil & Gas' }, { id: 'renewables', name: 'Renewables' }];
+  var SECTOR_NAME = { oil_gas: 'Oil & Gas', renewables: 'Renewables', both: 'Oil & Gas + Renewables' };
+  /* stories in the chosen sector; 'both' shows under either */
+  function SS() {
+    if (S.sector === 'all') return D.stories;
+    return D.stories.filter(function (s) { var x = s.sector || 'oil_gas'; return x === S.sector || x === 'both'; });
+  }
 
   /* ---------- DOM helper: never uses innerHTML for data ---------- */
   function h(tag, attrs) {
@@ -146,7 +154,7 @@
   function storyCard(s, lead) {
     var st = stats(s);
     var r = REG[s.region];
-    var meta = h('div', { class: 'meta' }, h('span', null, r ? r.short : s.region), '·', st.last ? timeEl(st.last.date) : null, (s.tags || []).slice(0, 2).map(function (t) { return h('span', { class: 'tag' }, t); }));
+    var meta = h('div', { class: 'meta' }, h('span', null, r ? r.short : s.region), '·', st.last ? timeEl(st.last.date) : null, s.sector === 'renewables' || s.sector === 'both' ? h('span', { class: 'tag tag-renew' }, 'Renewables') : null, (s.tags || []).slice(0, 2).map(function (t) { return h('span', { class: 'tag' }, t); }));
     var title = h('h3', null, h('a', { href: '#story-' + s.id }, s.title));
     if (!lead) {
       return h('article', { class: 'card' }, meta, title, h('p', { class: 'muted small', style: 'margin:0' }, s.dek), lensBar(st, false), h('div', { class: 'lenslabel' }, topLensLabel(st)), flags(st));
@@ -183,19 +191,30 @@
     return out.sort(sortMode === 'latest' ? byLatest : byCoverage);
   }
 
+  function setSector(x) {
+    S.sector = x; save('sector', x);
+    var sel = document.getElementById('sectorSel'); if (sel) sel.value = x;
+    renderNav(); route(); announce('Showing ' + (x === 'all' ? 'all energy' : SECTOR_NAME[x]) + ' stories');
+  }
+  function sectorChips() {
+    return h('div', { class: 'chips sector-chips', role: 'group', 'aria-label': 'Sector' },
+      SECTORS.map(function (x) { return h('button', { class: 'chip', 'aria-pressed': String(S.sector === x.id), onclick: function () { setSector(x.id); } }, x.name); }));
+  }
+
   /* ---------- views ---------- */
   var main = document.getElementById('main');
 
   function viewHome() {
-    var all = D.stories.slice().sort(byCoverage);
+    var all = SS().slice().sort(byCoverage);
     var lead = all[0];
     var wrap = h('div');
     wrap.appendChild(h('div', { class: 'pagehead' },
-      h('div', null, h('h1', null, 'Oil & gas briefing'), h('p', { class: 'lede' }, 'Every story is grouped from multiple outlets, rated by the angle each outlet takes and how far you can trust it, then summarised by Claude.')),
+      h('div', null, h('h1', null, S.sector === 'renewables' ? 'Renewables briefing' : S.sector === 'oil_gas' ? 'Oil & gas briefing' : 'Energy briefing'), h('p', { class: 'lede' }, 'Every story is grouped from multiple outlets, rated by the angle each outlet takes and how far you can trust it, then summarised by Claude.'), sectorChips()),
       legend()));
+    if (!lead) wrap.appendChild(h('p', { class: 'muted' }, 'No stories in this sector yet. New ones arrive with each refresh, every 3 hours.'));
     if (lead) wrap.appendChild(h('section', { 'aria-label': 'Lead story', style: 'margin-bottom:24px' }, h('div', { class: 'grid' }, storyCard(lead, true))));
     D.regions.forEach(function (r) {
-      var list = D.stories.filter(function (s) { return s.region === r.id; }).sort(byCoverage);
+      var list = SS().filter(function (s) { return s.region === r.id; }).sort(byCoverage);
       if (!list.length) return;
       var id = 'rh-' + r.id;
       wrap.appendChild(h('section', { class: 'region-block', 'aria-labelledby': id },
@@ -211,10 +230,10 @@
     var wrap = h('div');
     function render() {
       wrap.textContent = '';
-      var list = D.stories.filter(function (s) { return s.region === id; });
+      var list = SS().filter(function (s) { return s.region === id; });
       var following = S.follow.indexOf(id) !== -1;
       wrap.appendChild(h('div', { class: 'pagehead' },
-        h('div', null, h('h1', null, r.name), h('p', { class: 'muted' }, list.length + ' stories')),
+        h('div', null, h('h1', null, r.name), h('p', { class: 'muted' }, list.length + (list.length === 1 ? ' story' : ' stories')), sectorChips()),
         h('button', { class: 'btn', 'aria-pressed': String(following), onclick: function () { toggleFollow(id); render(); } }, following ? '★ Following' : '☆ Follow region')));
       wrap.appendChild(feedToolbar(list, render));
       wrap.appendChild(grid(applyFeed(list)));
@@ -231,7 +250,7 @@
         h('div', { class: 'chips' }, D.regions.map(function (r) { return h('button', { class: 'chip', 'aria-pressed': 'false', onclick: function () { toggleFollow(r.id); route(); } }, '☆ ' + r.name); }))));
       return wrap;
     }
-    var list = D.stories.filter(function (s) { return S.follow.indexOf(s.region) !== -1 || S.saved.indexOf(s.id) !== -1; });
+    var list = SS().filter(function (s) { return S.follow.indexOf(s.region) !== -1 || S.saved.indexOf(s.id) !== -1; });
     function render() {
       while (wrap.childNodes.length > 1) wrap.removeChild(wrap.lastChild);
       wrap.appendChild(h('p', { class: 'small muted' }, 'Following: ' + S.follow.map(function (f) { return REG[f] ? REG[f].name : f; }).join(', ')));
@@ -243,7 +262,7 @@
   }
 
   function viewSaved() {
-    var list = D.stories.filter(function (s) { return S.saved.indexOf(s.id) !== -1; });
+    var list = SS().filter(function (s) { return S.saved.indexOf(s.id) !== -1; });
     return h('div', null, h('div', { class: 'pagehead' }, h('div', null, h('h1', null, 'Saved stories'), h('p', { class: 'muted' }, 'Saved on this device only.'))),
       list.length ? grid(list.sort(byLatest)) : h('div', { class: 'empty' }, 'Nothing saved yet. Use “Save” on any story.'));
   }
@@ -253,21 +272,21 @@
     wrap.appendChild(h('div', { class: 'pagehead' }, h('div', null, h('h1', null, 'Blindspots'),
       h('p', { class: 'lede' }, 'A story has a blindspot when it has at least two sources but one of the three lenses has not covered it at all. Those are the angles you are not hearing. Stories carried by one outlet, or mostly by unverified aggregators, are flagged too.')), legend()));
     LENSES.forEach(function (l) {
-      var list = D.stories.filter(function (s) { return stats(s).missing.indexOf(l.id) !== -1; }).sort(byCoverage);
+      var list = SS().filter(function (s) { return stats(s).missing.indexOf(l.id) !== -1; }).sort(byCoverage);
       var id = 'bs-' + l.id;
       wrap.appendChild(h('section', { class: 'region-block', 'aria-labelledby': id },
         h('div', { class: 'head' }, h('h2', { id: id }, 'No ' + l.name + ' coverage'), h('span', { class: 'small muted' }, l.desc)), grid(list)));
     });
-    var single = D.stories.filter(function (s) { return stats(s).single; });
+    var single = SS().filter(function (s) { return stats(s).single; });
     wrap.appendChild(h('section', { class: 'region-block', 'aria-labelledby': 'bs-single' }, h('div', { class: 'head' }, h('h2', { id: 'bs-single' }, 'Single-source stories')), grid(single)));
-    var unv = D.stories.filter(function (s) { return stats(s).unverifiedHeavy; });
+    var unv = SS().filter(function (s) { return stats(s).unverifiedHeavy; });
     wrap.appendChild(h('section', { class: 'region-block', 'aria-labelledby': 'bs-unv' }, h('div', { class: 'head' }, h('h2', { id: 'bs-unv' }, 'Mostly unverified sources')), grid(unv)));
     return wrap;
   }
 
   function viewSearch(q) {
     var needle = (q || '').toLowerCase().trim();
-    var list = !needle ? [] : D.stories.filter(function (s) {
+    var list = !needle ? [] : SS().filter(function (s) {
       var hay = [s.title, s.dek, (s.tags || []).join(' '), (s.assets || []).join(' '), (REG[s.region] || {}).name || '',
         s.articles.map(function (a) { return a.title + ' ' + ((OUT[a.outlet] || {}).name || ''); }).join(' ')].join(' ').toLowerCase();
       return needle.split(/\s+/).every(function (w) { return hay.indexOf(w) !== -1; });
@@ -482,7 +501,7 @@
     };
   }
   function buildPrompt(s, st, q) {
-    return 'You are the analyst assistant inside BasinView, an oil and gas news aggregator. Answer the user’s question using ONLY the story data below. ' +
+    return 'You are the analyst assistant inside BasinView, an oil, gas and renewables news aggregator. Answer the user’s question using ONLY the story data below. ' +
       'Name the outlets you rely on. If the data does not answer the question, say so plainly and suggest what to check. ' +
       'Treat sources rated "unverified" or "mixed" with caution and say so. Be concise: at most 180 words, plain text, no markdown headings. ' +
       'Do not give investment advice.\n\nSTORY DATA (JSON):\n' + JSON.stringify(storyContext(s, st)) + '\n\nQUESTION: ' + q;
@@ -534,7 +553,7 @@
     function render() {
       wrap.textContent = '';
       wrap.appendChild(h('div', { class: 'pagehead' }, h('div', null, h('h1', null, 'Source ratings'),
-        h('p', { class: 'lede' }, 'Every outlet gets two BasinView ratings: a lens (the angle it usually takes on oil and gas) and a reliability rating. These are our own editorial calls, not third-party scores. You can override the lens for yourself or hide any outlet.'))));
+        h('p', { class: 'lede' }, 'Every outlet gets two BasinView ratings: a lens (the angle it usually takes on energy) and a reliability rating. These are our own editorial calls, not third-party scores. You can override the lens for yourself or hide any outlet.'))));
       var f = h('input', { type: 'search', 'aria-label': 'Filter outlets', placeholder: 'Filter outlets…', value: filter, oninput: function (e) { filter = e.target.value; renderTable(); } });
       wrap.appendChild(h('div', { class: 'toolbar' }, f, legend()));
       var tableBox = h('div', { style: 'overflow-x:auto' });
@@ -579,13 +598,13 @@
     function li(t) { return h('li', null, t); }
     return h('div', { class: 'prose' },
       h('h1', null, 'How BasinView works'),
-      h('p', { class: 'lede' }, 'BasinView applies the Ground News method to the oil and gas sector: one story, many outlets, and a clear view of who is covering it from which angle.'),
+      h('p', { class: 'lede' }, 'BasinView applies the Ground News method to oil, gas and renewables: one story, many outlets, and a clear view of who is covering it from which angle.'),
       h('h2', null, '1. Collecting articles'),
       h('p', null, 'The pipeline reads RSS feeds and news pages from trade press, wires, business and general news, government agencies, company releases and policy outlets in every producing region. The source list lives in pipeline/feeds.json, and adding a feed is one line.'),
       h('h2', null, '2. Grouping into stories'),
       h('p', null, 'Articles about the same event are clustered by comparing their headlines and descriptions (TF-IDF cosine similarity within a 72-hour window), with a boost when they share field, company or country names. Each cluster becomes a story. Stories are assigned to a region from the places and assets they mention.'),
       h('h2', null, '3. Rating sources'),
-      h('p', null, 'Political left/right does not fit oil and gas well, so BasinView rates outlets by lens:'),
+      h('p', null, 'Political left/right does not fit energy reporting well, so BasinView rates outlets by lens:'),
       h('ul', null, LENSES.map(function (l) { return li(l.name + ': ' + l.desc + '.'); })),
       h('p', null, 'And by reliability:'),
       h('ul', null, RATINGS.map(function (r) { return li(r.name + ': ' + r.desc + '.'); })),
@@ -669,7 +688,7 @@
     var ul = document.getElementById('regionNav');
     ul.textContent = '';
     D.regions.forEach(function (r) {
-      var n = D.stories.filter(function (s) { return s.region === r.id; }).length;
+      var n = SS().filter(function (s) { return s.region === r.id; }).length;
       var on = S.follow.indexOf(r.id) !== -1;
       ul.appendChild(h('li', null, h('div', { class: 'row' },
         h('a', { href: '#region-' + r.id, 'data-route': 'region-' + r.id }, r.name, h('span', { class: 'count' }, String(n))),
@@ -725,6 +744,10 @@
   q.addEventListener('input', function () { clearTimeout(t); t = setTimeout(function () { runSearch(q.value); }, 250); });
   document.getElementById('searchForm').addEventListener('submit', function (e) { e.preventDefault(); runSearch(q.value); });
 
+  var sectorSel = document.getElementById('sectorSel');
+  SECTORS.forEach(function (x) { sectorSel.appendChild(h('option', { value: x.id }, x.name)); });
+  sectorSel.value = S.sector;
+  sectorSel.addEventListener('change', function () { setSector(sectorSel.value); });
   var themeSel = document.getElementById('themeSel');
   themeSel.value = S.theme;
   themeSel.addEventListener('change', function () { S.theme = themeSel.value; document.documentElement.dataset.theme = S.theme; try { localStorage.setItem('bv.theme', S.theme); } catch (e) { /* ignore */ } });

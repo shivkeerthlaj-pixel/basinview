@@ -7,14 +7,14 @@ import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
-import { parseFeed, isOilGas, cluster, classifyRegion, tagsFor, slugify } from './lib.mjs';
+import { parseFeed, isEnergy, cluster, classifyRegion, tagsFor, slugify, sectorGuess } from './lib.mjs';
 import { completeJSON, SUMMARY_SYSTEM, summaryPrompt, providerLabel, aiAvailable } from './ai.mjs';
 import { buildSite } from './build-site.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const env = (k, d) => process.env[k] ?? d;
 const MAX_AGE_DAYS = +env('MAX_AGE_DAYS', 7);
-const MAX_STORIES = +env('MAX_STORIES', 80);
+const MAX_STORIES = +env('MAX_STORIES', 120);
 const SUMMARISE_LIMIT = +env('SUMMARISE_LIMIT', 60);
 
 const { outlets } = JSON.parse(readFileSync(join(here, 'outlets.json'), 'utf8'));
@@ -33,7 +33,8 @@ async function fetchFeed(f) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 20000);
   try {
-    const r = await fetch(f.url, { signal: ctrl.signal, headers: { 'user-agent': 'BasinViewBot/1.0 (+news aggregator; respects robots)' } });
+    const url = f.gnews ? 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + encodeURIComponent(f.gnews + ' when:3d') : f.url;
+    const r = await fetch(url, { signal: ctrl.signal, headers: { 'user-agent': 'BasinViewBot/1.0 (+news aggregator; respects robots)' } });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return await r.text();
   } finally { clearTimeout(t); }
@@ -43,16 +44,20 @@ async function main() {
   const started = Date.now();
   const cutoff = new Date(Date.now() - MAX_AGE_DAYS * 864e5).toISOString();
   const results = await Promise.allSettled(feeds.map(fetchFeed));
-  let items = [];
+  let items = []; const perFeed = [];
   results.forEach((r, i) => {
     const f = feeds[i];
-    if (r.status === 'rejected') { console.warn(`feed failed: ${f.outlet} ${f.url} (${r.reason?.message})`); return; }
-    const parsed = parseFeed(r.value).map((it) => ({ ...it, outlet: f.outlet }));
+    if (r.status === 'rejected') { console.warn(`feed failed: ${f.outlet} ${f.url || f.gnews} (${r.reason?.message})`); return; }
+    let parsed = parseFeed(r.value).map((it) => ({ ...it, outlet: f.outlet }));
+    // Google News: drop the " - Publisher" suffix and the HTML-only description
+    if (f.gnews) parsed = parsed.map((it) => ({ ...it, title: it.title.replace(/\s+-\s+[^-]{2,60}$/, ''), description: '' }));
+    perFeed.push(`${f.outlet}:${parsed.length}`);
     items.push(...parsed);
   });
   const seen = new Set();
-  items = items.filter((it) => it.date >= cutoff && isOilGas(it) && OUT[it.outlet] && !seen.has(it.url) && seen.add(it.url));
-  console.log(`${items.length} oil & gas articles from ${feeds.length} feeds`);
+  items = items.filter((it) => it.date >= cutoff && isEnergy(it) && OUT[it.outlet] && !seen.has(it.url) && seen.add(it.url));
+  console.log('fetched ' + perFeed.join(' '));
+  console.log(`${items.length} energy articles from ${feeds.length} feeds`);
 
   const groups = cluster(items)
     .map((g) => ({ g, outlets: new Set(g.map((a) => a.outlet)).size, last: g.reduce((m, a) => (a.date > m ? a.date : m), '') }))
@@ -79,6 +84,7 @@ async function main() {
     if (!ai) ai = { title: g[0].title, dek: g[0].description.slice(0, 200), summary: [g[0].description.slice(0, 280) || g[0].title], lens: { industry: null, general: null, policy: null }, comparison: 'Not yet summarised.', keyFigures: [], assets: [] };
     stories.push({
       id: slugify(ai.title || g[0].title) + '-' + key.slice(0, 5), region: REGIONS.has(ai.region) ? ai.region : region,
+      sector: ['oil_gas', 'renewables', 'both'].includes(ai.sector) ? ai.sector : sectorGuess(text),
       title: ai.title, dek: ai.dek, tags: tagsFor(text), assets: ai.assets || [], keyFigures: ai.keyFigures || [],
       summary: ai.summary || [], lens: ai.lens || {}, comparison: ai.comparison || '', articles
     });
@@ -94,7 +100,7 @@ async function main() {
   const seedUrls = new Set(keptSeed.flatMap(urlsOf));
   const shown = stories.filter((s) => !urlsOf(s).some((u) => seedUrls.has(u)) && (isSummarised(s) || new Set(s.articles.map((a) => a.outlet)).size >= 2));
   if (!aiAvailable()) console.log('No AI key set: new stories use feed descriptions. Add ANTHROPIC_API_KEY (or OpenRouter) to enable summaries.');
-  const out = { generatedAt: new Date().toISOString(), summariser: aiAvailable() ? providerLabel() : 'Claude (launch set); feed excerpts for newer stories', regions: seed.regions, stories: [...keptSeed, ...shown] };
+  const out = { generatedAt: new Date().toISOString(), summariser: aiAvailable() ? providerLabel() : 'Claude (launch set); feed excerpts for newer stories', regions: seed.regions, stories: [...keptSeed.map((s) => ({ sector: 'oil_gas', ...s })), ...shown] };
   writeFileSync(join(here, 'stories.json'), JSON.stringify(out, null, 1));
   writeFileSync(cachePath, JSON.stringify(cache));
   const built = buildSite(join(here, 'stories.json'));
