@@ -31,11 +31,20 @@ export async function complete(prompt, { maxTokens = 2500, system } = {}) {
   }
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) throw new Error('ANTHROPIC_API_KEY is not set');
-  const r = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST',
-    headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-    body: JSON.stringify({ model: MODEL, max_tokens: maxTokens, ...(system ? { system } : {}), messages: [{ role: 'user', content: prompt }] })
-  });
+  let r;
+  for (let attempt = 0; ; attempt++) {
+    r = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
+      body: JSON.stringify({ model: MODEL, max_tokens: maxTokens, ...(system ? { system } : {}), messages: [{ role: 'user', content: prompt }] })
+    });
+    // back off on rate limits and overload, up to 4 retries
+    if ((r.status === 429 || r.status === 529 || r.status >= 500) && attempt < 4) {
+      const wait = (+r.headers.get('retry-after') || 0) * 1000 || 5000 * 2 ** attempt;
+      await new Promise((res) => setTimeout(res, Math.min(wait, 60000))); continue;
+    }
+    break;
+  }
   if (!r.ok) throw new Error(`Anthropic ${r.status}: ${await r.text()}`);
   const j = await r.json();
   return (j.content || []).filter((c) => c.type === 'text').map((c) => c.text).join('');

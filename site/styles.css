@@ -192,3 +192,5 @@ table.t{width:100%;border-collapse:collapse;font-size:.9rem}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
 .sector-chips{margin-top:10px}
 .tag-renew{color:#1d7a46;border-color:#1d7a46}
+.more-btn{display:block;margin:18px auto 0}
+.toolbar select{max-width:11rem}

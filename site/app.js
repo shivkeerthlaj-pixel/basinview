@@ -163,14 +163,30 @@
       h('div', { class: 'body' }, meta, title, h('p', { class: 'muted', style: 'margin:0' }, s.dek), lensBar(st, false), h('div', { class: 'lenslabel' }, topLensLabel(st)), flags(st)),
       h('div', { class: 'side' }, h('h4', { style: 'margin:0', class: 'small muted' }, 'Summary by Claude'), h('ul', null, s.summary.slice(0, 3).map(function (b) { return h('li', null, b); }))));
   }
+  var PAGE = 24;
   function grid(stories) {
     if (!stories.length) return h('div', { class: 'empty' }, 'No stories here yet.');
-    return h('div', { class: 'grid' }, stories.map(function (s) { return storyCard(s, false); }));
+    var g = h('div', { class: 'grid' }), shown = 0;
+    var wrap = h('div', null, g);
+    var more = h('button', { class: 'btn more-btn', type: 'button' });
+    function page() {
+      stories.slice(shown, shown + PAGE).forEach(function (s) { g.appendChild(storyCard(s, false)); });
+      shown = Math.min(shown + PAGE, stories.length);
+      if (shown < stories.length) { more.textContent = 'Show more (' + (stories.length - shown) + ' older)'; if (!more.parentNode) wrap.appendChild(more); }
+      else if (more.parentNode) more.remove();
+    }
+    more.addEventListener('click', function () { var first = shown; page(); var c = g.children[first]; if (c) { var a = c.querySelector('a'); if (a) a.focus(); } });
+    page();
+    return wrap;
   }
   function byLatest(a, b) { var x = stats(a), y = stats(b); return (y.last ? y.last.date : '').localeCompare(x.last ? x.last.date : ''); }
   function byCoverage(a, b) { return stats(b).outletCount - stats(a).outletCount || byLatest(a, b); }
+  /* Top: coverage weighted by freshness, so new multi-outlet stories lead and old ones sink */
+  function ageH(s) { var st = stats(s); return st.last ? Math.max(0, (NOW - new Date(st.last.date).getTime()) / 36e5) : 1e6; }
+  function hot(s) { return stats(s).outletCount / Math.pow(1 + ageH(s) / 24, 1.5); }
+  function byTop(a, b) { return hot(b) - hot(a) || byLatest(a, b); }
 
-  var tagFilter = null; var sortMode = 'coverage';
+  var tagFilter = null; var sortMode = 'top'; var period = 'all';
   function feedToolbar(stories, rerender) {
     var tags = {};
     stories.forEach(function (s) { (s.tags || []).forEach(function (t) { tags[t] = (tags[t] || 0) + 1; }); });
@@ -182,13 +198,19 @@
       h('label', { class: 'small muted', for: 'sortSel', style: 'margin-left:auto' }, 'Sort'),
       (function () {
         var sel = h('select', { id: 'sortSel', onchange: function (e) { sortMode = e.target.value; rerender(); } },
-          h('option', { value: 'coverage' }, 'Most covered'), h('option', { value: 'latest' }, 'Latest'));
+          h('option', { value: 'top' }, 'Top (newest first)'), h('option', { value: 'latest' }, 'Latest'), h('option', { value: 'coverage' }, 'Most covered'));
         sel.value = sortMode; return sel;
+      })(),
+      h('label', { class: 'small muted', for: 'periodSel' }, 'Period'),
+      (function () {
+        var sel = h('select', { id: 'periodSel', onchange: function (e) { period = e.target.value; rerender(); } },
+          h('option', { value: '1' }, 'Last 24 hours'), h('option', { value: '7' }, 'Last 7 days'), h('option', { value: '30' }, 'Last 30 days'), h('option', { value: 'all' }, 'Last 90 days'));
+        sel.value = period; return sel;
       })());
   }
   function applyFeed(stories) {
-    var out = stories.filter(function (s) { return !tagFilter || (s.tags || []).indexOf(tagFilter) !== -1; });
-    return out.sort(sortMode === 'latest' ? byLatest : byCoverage);
+    var out = stories.filter(function (s) { return (!tagFilter || (s.tags || []).indexOf(tagFilter) !== -1) && (period === 'all' || ageH(s) <= +period * 24); });
+    return out.sort(sortMode === 'latest' ? byLatest : sortMode === 'coverage' ? byCoverage : byTop);
   }
 
   function setSector(x) {
@@ -205,7 +227,7 @@
   var main = document.getElementById('main');
 
   function viewHome() {
-    var all = SS().slice().sort(byCoverage);
+    var all = SS().slice().sort(byTop);
     var lead = all[0];
     var wrap = h('div');
     wrap.appendChild(h('div', { class: 'pagehead' },
@@ -214,7 +236,7 @@
     if (!lead) wrap.appendChild(h('p', { class: 'muted' }, 'No stories in this sector yet. New ones arrive with each refresh, every 3 hours.'));
     if (lead) wrap.appendChild(h('section', { 'aria-label': 'Lead story', style: 'margin-bottom:24px' }, h('div', { class: 'grid' }, storyCard(lead, true))));
     D.regions.forEach(function (r) {
-      var list = SS().filter(function (s) { return s.region === r.id; }).sort(byCoverage);
+      var list = SS().filter(function (s) { return s.region === r.id && s !== lead; }).sort(byTop);
       if (!list.length) return;
       var id = 'rh-' + r.id;
       wrap.appendChild(h('section', { class: 'region-block', 'aria-labelledby': id },
@@ -272,7 +294,7 @@
     wrap.appendChild(h('div', { class: 'pagehead' }, h('div', null, h('h1', null, 'Blindspots'),
       h('p', { class: 'lede' }, 'A story has a blindspot when it has at least two sources but one of the three lenses has not covered it at all. Those are the angles you are not hearing. Stories carried by one outlet, or mostly by unverified aggregators, are flagged too.')), legend()));
     LENSES.forEach(function (l) {
-      var list = SS().filter(function (s) { return stats(s).missing.indexOf(l.id) !== -1; }).sort(byCoverage);
+      var list = SS().filter(function (s) { return stats(s).missing.indexOf(l.id) !== -1; }).sort(byTop);
       var id = 'bs-' + l.id;
       wrap.appendChild(h('section', { class: 'region-block', 'aria-labelledby': id },
         h('div', { class: 'head' }, h('h2', { id: id }, 'No ' + l.name + ' coverage'), h('span', { class: 'small muted' }, l.desc)), grid(list)));
@@ -293,7 +315,7 @@
     });
     return h('div', null, h('div', { class: 'pagehead' }, h('div', null, h('h1', null, 'Search'),
       h('p', { class: 'muted', role: 'status' }, needle ? list.length + ' result' + (list.length === 1 ? '' : 's') + ' for “' + q + '”' : 'Type in the search box to find fields, companies, regions or outlets.'))),
-      needle ? grid(list.sort(byCoverage)) : null);
+      needle ? grid(list.sort(byTop)) : null);
   }
 
   /* ---------- story page ---------- */
