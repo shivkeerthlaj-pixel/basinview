@@ -1,0 +1,33 @@
+{
+  "_about": "RSS/Atom feeds BasinView reads. outlet must match an id in outlets.json. Add a line to add a source. Some publishers change feed URLs; the pipeline skips feeds that fail and logs them.",
+  "feeds": [
+    {"outlet":"ogj","url":"https://www.ogj.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22general-interest%22%7D"},
+    {"outlet":"rigzone","url":"https://www.rigzone.com/news/rss/rigzone_latest.aspx"},
+    {"outlet":"oilprice","url":"https://oilprice.com/rss/main"},
+    {"outlet":"energyvoice","url":"https://www.energyvoice.com/category/oilandgas/feed/"},
+    {"outlet":"offshoresource","url":"https://offshoresource.com/feed/"},
+    {"outlet":"gcaptain","url":"https://gcaptain.com/feed/"},
+    {"outlet":"energynow","url":"https://energynow.com/feed/"},
+    {"outlet":"oilandgas360","url":"https://www.oilandgas360.com/feed/"},
+    {"outlet":"egyptoilgas","url":"https://egyptoil-gas.com/feed/"},
+    {"outlet":"globallnghub","url":"https://globallnghub.com/feed"},
+    {"outlet":"energynewsbeat","url":"https://energynewsbeat.co/feed/"},
+    {"outlet":"indianoilgas","url":"https://www.indianoilandgas.com/feed/"},
+    {"outlet":"zawya","url":"https://www.zawya.com/sitemaps/en/rss"},
+    {"outlet":"aljazeera","url":"https://www.aljazeera.com/xml/rss/all.xml"},
+    {"outlet":"euronews","url":"https://www.euronews.com/rss?level=theme&name=business"},
+    {"outlet":"rte","url":"https://www.rte.ie/feeds/rss/?index=/news/business/"},
+    {"outlet":"intellinews","url":"https://www.intellinews.com/feed/"},
+    {"outlet":"ecofin","url":"https://www.ecofinagency.com/news-industry?format=feed&type=rss"},
+    {"outlet":"thisday","url":"https://www.thisdaylive.com/feed/"},
+    {"outlet":"allafrica","url":"https://allafrica.com/tools/headlines/rdf/energy/headlines.rdf"},
+    {"outlet":"riotimes","url":"https://www.riotimesonline.com/feed/"},
+    {"outlet":"tribune","url":"https://tribune.com.pk/feed/business"},
+    {"outlet":"almonitor","url":"https://www.al-monitor.com/rss"},
+    {"outlet":"defensepost","url":"https://thedefensepost.com/feed/"},
+    {"outlet":"timesca","url":"https://timesca.com/feed/"},
+    {"outlet":"eurasiareview","url":"https://www.eurasiareview.com/feed/"},
+    {"outlet":"iea","url":"https://www.iea.org/api/rss/news"},
+    {"outlet":"eia","url":"https://www.eia.gov/rss/todayinenergy.xml"}
+  ]
+}

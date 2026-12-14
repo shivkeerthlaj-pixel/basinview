@@ -1,0 +1,13 @@
+{
+  "name": "basinview",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Oil & gas news aggregator by region with coverage lenses, blindspots and Claude summaries.",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "refresh": "node pipeline/run.mjs",
+    "build": "node pipeline/build-site.mjs",
+    "serve": "python3 -m http.server 8080 --directory site"
+  }
+}

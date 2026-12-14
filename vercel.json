@@ -1,0 +1,4 @@
+{
+  "outputDirectory": "site",
+  "functions": { "api/ask.mjs": { "maxDuration": 30 } }
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BasinView: Oil &amp; Gas news from every angle</title>
+<meta name="claude:search" content="An oil and gas news aggregator modelled on Ground News. Stories are grouped by region from many outlets, with coverage bars by lens (industry, general, policy), source reliability ratings, blindspot flags and Claude-written summaries. Readers can follow regions, save stories, hide sources and ask Claude about a story.">
+<meta name="description" content="Oil and gas news by region, grouped from many sources, with coverage breakdowns, blindspots and Claude summaries.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%2313293d%22/%3E%3Cpath d=%22M8 22 L13 12 L17 18 L20 14 L24 22 Z%22 fill=%22white%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('bv.theme') || 'system';
+      document.documentElement.dataset.theme = t;
+    } catch (e) { document.documentElement.dataset.theme = 'system'; }
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Site navigation">
+    <div class="brand">
+      <a href="#home" class="logo" aria-label="BasinView home">
+        <svg viewBox="0 0 32 32" aria-hidden="true" width="28" height="28"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M8 22 L13 12 L17 18 L20 14 L24 22 Z" fill="var(--bg)"/><circle cx="21.5" cy="9.5" r="2.2" fill="var(--lens-industry)"/></svg>
+        <span>BasinView</span>
+      </a>
+      <button class="icon-btn menu-close" id="menuClose" aria-label="Close menu">&#x2715;</button>
+    </div>
+    <form class="search" role="search" id="searchForm">
+      <label for="q" class="sr-only">Search stories, fields, companies and sources</label>
+      <input id="q" type="search" placeholder="Search fields, companies, sources&hellip;" autocomplete="off">
+    </form>
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="#home" data-route="home">Briefing</a></li>
+        <li><a href="#for-you" data-route="for-you">For You</a></li>
+        <li><a href="#blindspot" data-route="blindspot">Blindspots</a></li>
+        <li><a href="#saved" data-route="saved">Saved</a></li>
+      </ul>
+      <h2 class="nav-heading" id="regions-h">Regions</h2>
+      <ul class="nav" aria-labelledby="regions-h" id="regionNav"></ul>
+      <h2 class="nav-heading" id="more-h">About the data</h2>
+      <ul class="nav" aria-labelledby="more-h">
+        <li><a href="#sources" data-route="sources">Source ratings</a></li>
+        <li><a href="#method" data-route="method">How it works</a></li>
+        <li><a href="#my-settings" data-route="my-settings">My settings</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-foot">
+      <label for="themeSel">Theme</label>
+      <select id="themeSel">
+        <option value="system">Follow system</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </div>
+  </aside>
+  <div class="shell">
+    <header class="topbar">
+      <button class="icon-btn menu-open" id="menuOpen" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+      <a href="#home" class="logo small" aria-label="BasinView home"><span>BasinView</span></a>
+      <p class="updated" id="updated"></p>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="foot">
+      <p>BasinView groups oil and gas reporting from many outlets so you can see who covered a story, from what angle, and what's missing. Headlines link to the original publishers. Summaries are written by Claude from those reports and may contain errors, so check the sources.</p>
+    </footer>
+  </div>
+</div>
+<div class="live" aria-live="polite" id="live"></div>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+// AI provider layer. Default: Claude (Anthropic API). Optional: OpenRouter (any model, e.g. openai/gpt-4o-mini).
+// Choose with env AI_PROVIDER=anthropic|openrouter|mock. Keys: ANTHROPIC_API_KEY or OPENROUTER_API_KEY.
+
+const PROVIDER = (process.env.AI_PROVIDER || 'anthropic').toLowerCase();
+const MODEL = process.env.AI_MODEL || (PROVIDER === 'openrouter' ? 'openai/gpt-4o-mini' : 'claude-haiku-5-5');
+
+export function providerLabel() {
+  if (PROVIDER === 'mock') return 'Mock summariser (testing)';
+  if (PROVIDER === 'openrouter') return `${MODEL} via OpenRouter`;
+  return `Claude (${MODEL})`;
+}
+
+export function aiAvailable() {
+  if (PROVIDER === 'mock') return true;
+  return PROVIDER === 'openrouter' ? !!process.env.OPENROUTER_API_KEY : !!process.env.ANTHROPIC_API_KEY;
+}
+
+export async function complete(prompt, { maxTokens = 1200, system } = {}) {
+  if (PROVIDER === 'mock') return mock(prompt);
+  if (PROVIDER === 'openrouter') {
+    const key = process.env.OPENROUTER_API_KEY;
+    if (!key) throw new Error('OPENROUTER_API_KEY is not set');
+    const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: `Bearer ${key}`, 'x-title': 'BasinView' },
+      body: JSON.stringify({ model: MODEL, max_tokens: maxTokens, messages: [...(system ? [{ role: 'system', content: system }] : []), { role: 'user', content: prompt }] })
+    });
+    if (!r.ok) throw new Error(`OpenRouter ${r.status}: ${await r.text()}`);
+    const j = await r.json();
+    return j.choices?.[0]?.message?.content || '';
+  }
+  const key = process.env.ANTHROPIC_API_KEY;
+  if (!key) throw new Error('ANTHROPIC_API_KEY is not set');
+  const r = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
+    body: JSON.stringify({ model: MODEL, max_tokens: maxTokens, ...(system ? { system } : {}), messages: [{ role: 'user', content: prompt }] })
+  });
+  if (!r.ok) throw new Error(`Anthropic ${r.status}: ${await r.text()}`);
+  const j = await r.json();
+  return (j.content || []).filter((c) => c.type === 'text').map((c) => c.text).join('');
+}
+
+export const SUMMARY_SYSTEM = `You are the editor of BasinView, an oil and gas news aggregator modelled on Ground News.
+You receive one story: several articles from different outlets, each with outlet name, lens (industry | general | policy), reliability rating, headline and short excerpt.
+Write ONLY from the supplied material. Never add facts, figures or dates that are not in it. Use neutral, plain English and no em dashes.
+Return strict JSON, nothing else, with this shape:
+{"title": string (<= 14 words, factual, no clickbait),
+ "dek": string (one sentence of context),
+ "summary": [3-4 short factual bullets],
+ "lens": {"industry": string|null, "general": string|null, "policy": string|null}  // 1-2 sentences each, ONLY from that lens's articles; null if that lens has no articles
+ "comparison": string (2-3 sentences: what the lenses agree on, how framing differs, what is missing; flag heavy reliance on unverified sources),
+ "keyFigures": [{"label": string, "value": string}] (0-4, only numbers stated in the material),
+ "assets": [field, project, pipeline or company asset names mentioned] (0-6)}`;
+
+export function summaryPrompt(story) {
+  const lines = story.articles.map((a, i) => `[${i + 1}] ${a.outletName} | lens=${a.lens} | reliability=${a.rating} | ${a.date}\nHEADLINE: ${a.title}\nEXCERPT: ${a.description || '(none)'}`);
+  return `Region guess: ${story.region}\nArticles:\n\n${lines.join('\n\n')}\n\nReturn the JSON now.`;
+}
+
+export function parseJSON(text) {
+  const m = text.match(/\{[\s\S]*\}/);
+  if (!m) throw new Error('No JSON in model output');
+  return JSON.parse(m[0]);
+}
+
+function mock(prompt) {
+  const heads = [...prompt.matchAll(/HEADLINE: (.*)/g)].map((m) => m[1]);
+  const lenses = new Set([...prompt.matchAll(/lens=(\w+)/g)].map((m) => m[1]));
+  return JSON.stringify({
+    title: heads[0] || 'Untitled story', dek: 'Mock summary for pipeline testing.',
+    summary: heads.slice(0, 3).map((h) => `Reported: ${h}`),
+    lens: { industry: lenses.has('industry') ? 'Mock industry summary.' : null, general: lenses.has('general') ? 'Mock general summary.' : null, policy: lenses.has('policy') ? 'Mock policy summary.' : null },
+    comparison: 'Mock comparison.', keyFigures: [], assets: []
+  });
+}
