@@ -82,11 +82,14 @@ async function main() {
     });
   }
 
-  // Keep hand-built seed stories while they are recent and not already covered by a fresh cluster.
-  const freshUrls = new Set(stories.flatMap((s) => s.articles.map((a) => a.url)));
-  const keptSeed = seed.stories.filter((s) => s.articles.some((a) => a.date >= cutoff) && !s.articles.some((a) => freshUrls.has(a.url)));
-  // Unsummarised clusters with one outlet add noise; show them only if AI is on or they have 2+ outlets.
-  const shown = stories.filter((s) => s.comparison !== 'Not yet summarised.' || new Set(s.articles.map((a) => a.outlet)).size >= 2);
+  // Keep hand-built seed stories while recent. A fresh AI-summarised cluster replaces a seed story it overlaps;
+  // an unsummarised cluster that overlaps a seed story is dropped so the better summary stays.
+  const isSummarised = (s) => s.comparison !== 'Not yet summarised.';
+  const urlsOf = (s) => s.articles.map((a) => a.url);
+  const summarisedUrls = new Set(stories.filter(isSummarised).flatMap(urlsOf));
+  const keptSeed = seed.stories.filter((s) => s.articles.some((a) => a.date >= cutoff) && !urlsOf(s).some((u) => summarisedUrls.has(u)));
+  const seedUrls = new Set(keptSeed.flatMap(urlsOf));
+  const shown = stories.filter((s) => !urlsOf(s).some((u) => seedUrls.has(u)) && (isSummarised(s) || new Set(s.articles.map((a) => a.outlet)).size >= 2));
   if (!aiAvailable()) console.log('No AI key set: new stories use feed descriptions. Add ANTHROPIC_API_KEY (or OpenRouter) to enable summaries.');
   const out = { generatedAt: new Date().toISOString(), summariser: aiAvailable() ? providerLabel() : 'Claude (launch set); feed excerpts for newer stories', regions: seed.regions, stories: [...keptSeed, ...shown] };
   writeFileSync(join(here, 'stories.json'), JSON.stringify(out, null, 1));
