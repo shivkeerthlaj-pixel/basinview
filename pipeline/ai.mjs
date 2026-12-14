@@ -48,10 +48,11 @@ Return strict JSON, nothing else, with this shape:
 {"title": string (<= 14 words, factual, no clickbait),
  "dek": string (one sentence of context),
  "summary": [3-4 short factual bullets],
- "lens": {"industry": string|null, "general": string|null, "policy": string|null}  // 1-2 sentences each, ONLY from that lens's articles; null if that lens has no articles
+ "lens": {"industry": string|null, "general": string|null, "policy": string|null} (1-2 sentences each, ONLY from that lens's articles; null if that lens has no articles),
  "comparison": string (2-3 sentences: what the lenses agree on, how framing differs, what is missing; flag heavy reliance on unverified sources),
  "keyFigures": [{"label": string, "value": string}] (0-4, only numbers stated in the material),
- "assets": [field, project, pipeline or company asset names mentioned] (0-6)}`;
+ "assets": [field, project, pipeline or company asset names mentioned] (0-6)}
+Output rules: the first character must be { and the last must be }. Escape any double quote inside a string as \" (or use single quotes in prose). No comments, no trailing commas, no markdown fences.`;
 
 export function summaryPrompt(story) {
   const lines = story.articles.map((a, i) => `[${i + 1}] ${a.outletName} | lens=${a.lens} | reliability=${a.rating} | ${a.date}\nHEADLINE: ${a.title}\nEXCERPT: ${a.description || '(none)'}`);
@@ -59,9 +60,19 @@ export function summaryPrompt(story) {
 }
 
 export function parseJSON(text) {
-  const m = text.match(/\{[\s\S]*\}/);
+  const cleaned = text.replace(/```(?:json)?/gi, '').replace(/\u201c|\u201d/g, '"');
+  const m = cleaned.match(/\{[\s\S]*\}/);
   if (!m) throw new Error('No JSON in model output');
-  return JSON.parse(m[0]);
+  return JSON.parse(m[0].replace(/,\s*([}\]])/g, '$1'));
+}
+
+// Ask, parse, and retry once with the parse error if the model returns invalid JSON.
+export async function completeJSON(prompt, opts = {}) {
+  const first = await complete(prompt, opts);
+  try { return parseJSON(first); } catch (e) {
+    const retry = await complete(prompt + `\n\nYour previous reply was not valid JSON (${e.message}). Reply again with ONLY the corrected JSON object.`, opts);
+    return parseJSON(retry);
+  }
 }
 
 function mock(prompt) {

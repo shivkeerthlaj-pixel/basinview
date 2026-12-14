@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { parseFeed, isOilGas, cluster, classifyRegion, tagsFor, slugify } from './lib.mjs';
-import { complete, SUMMARY_SYSTEM, summaryPrompt, parseJSON, providerLabel, aiAvailable } from './ai.mjs';
+import { completeJSON, SUMMARY_SYSTEM, summaryPrompt, providerLabel, aiAvailable } from './ai.mjs';
 import { buildSite } from './build-site.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -70,7 +70,7 @@ async function main() {
       calls++;
       try {
         const prompt = summaryPrompt({ region, articles: g.map((a) => ({ ...a, outletName: OUT[a.outlet].name, lens: OUT[a.outlet].lens, rating: OUT[a.outlet].rating })) });
-        ai = parseJSON(await complete(prompt, { system: SUMMARY_SYSTEM }));
+        ai = await completeJSON(prompt, { system: SUMMARY_SYSTEM });
         cache[key] = ai;
       } catch (e) { console.warn('summary failed:', e.message); }
     }
