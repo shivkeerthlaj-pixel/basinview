@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T10:00:10.558Z",
+ "generatedAt": "2026-12-14T10:01:57.884Z",
  "summariser": "Claude (launch set); feed excerpts for newer stories",
  "regions": [
   {
@@ -193,6 +193,57 @@
      "title": "Britain May Make North Sea Oil Producers Pay for Carbon Storage. Who Ultimately Pays?",
      "url": "https://factrail.ai/articles/uk-north-sea-carbon-take-back-obligation-acorn-december-2026",
      "date": "2026-12-14T06:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "equinor-rav-beta",
+   "region": "europe",
+   "title": "Equinor finds gas and condensate at Rav Beta near Gullfaks",
+   "dek": "A small near-field discovery in the northern North Sea that could be tied back quickly to existing Norwegian infrastructure.",
+   "tags": [
+    "Exploration",
+    "Upstream",
+    "Gas"
+   ],
+   "assets": [
+    "Rav Beta",
+    "Valemon",
+    "Gullfaks Sør"
+   ],
+   "keyFigures": [
+    {
+     "label": "Equinor finds in area, 2026",
+     "value": "6"
+    },
+    {
+     "label": "Distance to Valemon",
+     "value": "~3.7 km"
+    }
+   ],
+   "summary": [
+    "Equinor and partners discovered gas and condensate in the Rav Beta exploration well in the northern North Sea, about 3.7 km west of the Valemon field.",
+    "The find sits close to existing infrastructure, so it could be developed as a quick tie-back.",
+    "It is Equinor's sixth discovery in the area this year, alongside two successful appraisal wells."
+   ],
+   "lens": {
+    "industry": "Trade coverage reads it as more evidence that near-field exploration on the Norwegian shelf keeps adding low-cost volumes to existing hubs.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Covered only by specialist outlets so far. General and policy media have not picked it up.",
+   "articles": [
+    {
+     "outlet": "offshoresource",
+     "title": "Equinor Discovers Gas and Condensate at Rav Beta in the North Sea",
+     "url": "https://offshoresource.com/",
+     "date": "2026-12-02T09:00:00Z"
+    },
+    {
+     "outlet": "cyprusshipping",
+     "title": "Equinor announces a new gas discovery in the North Sea",
+     "url": "https://cyprusshippingnews.com/2026/12/04/equinor-announces-a-new-gas-discovery-in-the-north-sea/",
+     "date": "2026-12-04T08:00:00Z"
     }
    ]
   },
@@ -624,6 +675,77 @@
      "title": "IEA lowers 2027 global oil supply forecast amid rising security risks",
      "url": "https://www.nationthailand.com/business/economy/40074531",
      "date": "2026-12-11T12:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "opec-defers-2027",
+   "region": "global",
+   "title": "OPEC+ keeps output policy unchanged and defers 2027 targets to June",
+   "dek": "Ministers endorsed an independent capacity audit as the baseline for 2027 quotas but could not agree numbers, with Iraq pressing for more.",
+   "tags": [
+    "OPEC+",
+    "Policy",
+    "Supply"
+   ],
+   "assets": [
+    "OPEC+ quotas"
+   ],
+   "keyFigures": [
+    {
+     "label": "Next decision",
+     "value": "6 June 2027"
+    },
+    {
+     "label": "Meeting",
+     "value": "42nd ONOMM, 29 Nov"
+    },
+    {
+     "label": "Core group",
+     "value": "7 members (UAE left May 2026)"
+    }
+   ],
+   "summary": [
+    "At its 42nd ministerial meeting on 29 November, OPEC+ kept current production policy in place and set no new numerical targets.",
+    "Members endorsed an independent assessment of each country's maximum sustainable capacity as the reference for 2027 baselines, but deferred the actual 2027 levels to 6 June 2027, or earlier if markets require.",
+    "Disagreements over capacity figures, including Iraq seeking a higher quota, and the UAE's exit from OPEC in May 2026 shaped the outcome. Seven core members also warned that shipping and insurance costs were hampering supply."
+   ],
+   "lens": {
+    "industry": "Trade press focuses on the capacity-audit mechanism and the quota disputes behind the delay.",
+    "general": "General and regional outlets frame it as a holding decision with little immediate price impact, highlighting the shipping-cost warning and Russian comments on fuel imports.",
+    "policy": null
+   },
+   "comparison": "Agreement on what was decided. The difference is tone: industry coverage reads the delay as a sign of internal tension, while general coverage reads it as stability.",
+   "articles": [
+    {
+     "outlet": "ogj",
+     "title": "OPEC+ defers 2027 output decision amid production capacity disputes",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes",
+     "date": "2026-11-30T15:00:00Z"
+    },
+    {
+     "outlet": "newsonair",
+     "title": "OPEC+ keeps oil production policy unchanged, defers decision on 2027 targets to June",
+     "url": "https://newsonair.gov.in/opec-keeps-oil-production-policy-unchanged-defers-decision-on-2027-targets-to-june/",
+     "date": "2026-11-30T11:58:00Z"
+    },
+    {
+     "outlet": "hurriyet",
+     "title": "OPEC+ delays output decision amid shipping cost concerns",
+     "url": "https://www.hurriyetdailynews.com/amp/opec-delays-output-decision-amid-shipping-cost-concerns-229985",
+     "date": "2026-11-30T09:00:00Z"
+    },
+    {
+     "outlet": "zawya",
+     "title": "Opec+ reaffirms market stability, eyes 2027 output decisions",
+     "url": "https://www.zawya.com/en/business/opec-reaffirms-market-stability-eyes-2027-output-decisions-2639361",
+     "date": "2026-11-30T08:00:00Z"
+    },
+    {
+     "outlet": "proactive",
+     "title": "OPEC+ keeps oil targets steady with 2027 quotas unresolved",
+     "url": "https://www.proactiveinvestors.com/companies/news/1102648/opec-keeps-oil-targets-steady-with-2027-quotas-unresolved-1102648.html",
+     "date": "2026-11-30T13:00:00Z"
     }
    ]
   },
@@ -1236,10 +1358,160 @@
    ]
   },
   {
+   "id": "ongc-new-chairman",
+   "region": "apac",
+   "title": "ONGC appoints Sunil Kumar as chairman",
+   "dek": "A leadership change at India's largest upstream producer as the government pushes to raise domestic output from about 62 to 80 mtoe.",
+   "tags": [
+    "People",
+    "Upstream"
+   ],
+   "assets": [
+    "ONGC"
+   ],
+   "keyFigures": [
+    {
+     "label": "Effective",
+     "value": "7 Dec 2026"
+    }
+   ],
+   "summary": [
+    "ONGC's board appointed Sunil Kumar as chairman, effective 7 December 2026.",
+    "He takes over as India pushes deepwater exploration and aims to lift domestic oil and gas output from about 62 to 80 million tonnes of oil equivalent."
+   ],
+   "lens": {
+    "industry": "Reported as a straightforward appointment by Indian trade press.",
+    "general": null,
+    "policy": null
+   },
+   "comparison": "Single-source story in our feed.",
+   "articles": [
+    {
+     "outlet": "indianoilgas",
+     "title": "Sunil Kumar Takes Charge As ONGC Chairman",
+     "url": "https://www.indianoilandgas.com/",
+     "date": "2026-12-07T06:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "cpc-kazakhstan-curbs",
+   "region": "eurasia",
+   "title": "Black Sea storms and CPC restrictions force Kazakhstan to curb output again",
+   "dek": "A year of attacks and weather disruption has exposed how few alternatives Kazakhstan has to the Russian-routed CPC pipeline.",
+   "tags": [
+    "Midstream",
+    "Crude exports",
+    "Security"
+   ],
+   "assets": [
+    "CPC pipeline",
+    "Novorossiysk terminal",
+    "Tengiz",
+    "Kashagan",
+    "Karachaganak"
+   ],
+   "keyFigures": [
+    {
+     "label": "Share of Kazakh exports via CPC",
+     "value": ">80%"
+    },
+    {
+     "label": "Recent output drop",
+     "value": "~17%"
+    },
+    {
+     "label": "Pipeline length",
+     "value": "~1,500 km"
+    }
+   ],
+   "summary": [
+    "Storms on the Black Sea again disrupted loadings at the CPC terminal near Novorossiysk, forcing Kazakhstan to curtail oil production.",
+    "KazMunayGas cited 'temporary restriction on oil intake into the CPC', a January transformer fire at Tengiz and gas-processing interruptions in Russia affecting Karachaganak.",
+    "Analysts note that Kazakhstan has built no comparable alternative export capacity. President Tokayev's late-November visit to Moscow followed the EU's 22nd sanctions package and a 17% drop in Kazakh output."
+   ],
+   "lens": {
+    "industry": null,
+    "general": null,
+    "policy": "Regional policy outlets frame it as Kazakhstan caught between Moscow and Kyiv, and as a contradiction in EU policy: banning Russian crude while relying on Kazakh oil that crosses Russia."
+   },
+   "comparison": "Covered only by regional and policy analysts in our feed. Trade press on actual CPC loading volumes is a blindspot, so check loading programmes before acting on output figures.",
+   "articles": [
+    {
+     "outlet": "timesca",
+     "title": "CPC Export Slowdown Highlights Kazakhstan's Need for Alternative Oil Routes",
+     "url": "https://timesca.com/cpc-export-slowdown-highlights-kazakhstans-need-for-alternative-oil-routes/",
+     "date": "2026-12-02T08:00:00Z"
+    },
+    {
+     "outlet": "eurasiareview",
+     "title": "Late-Night Dialogue Between Putin And Tokayev In The Kremlin: Oil Transit And The Transformation Of Eurasian Logistics",
+     "url": "https://www.eurasiareview.com/30112026-late-night-dialogue-between-putin-and-tokayev-in-the-kremlin-oil-transit-and-the-transformation-of-eurasian-logistics-analysis/",
+     "date": "2026-11-30T08:00:00Z"
+    },
+    {
+     "outlet": "timesca",
+     "title": "Attacks on CPC and Kazakhstan's Oil Exports",
+     "url": "https://timesca.com/attacks-on-cpc-and-kazakhstan-oil-exports/",
+     "date": "2026-11-12T08:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "russia-fuel-export-bans",
+   "region": "eurasia",
+   "title": "Russian fuel export bans reshape Central Asian supply as UK adds energy sanctions",
+   "dek": "Gasoline and diesel export curbs leave Central Asia and Georgia searching for supply, while London announces further sanctions on Russia's energy sector.",
+   "tags": [
+    "Downstream",
+    "Sanctions",
+    "Policy"
+   ],
+   "assets": [
+    "Russian refineries",
+    "Kondensat (Kazakhstan)"
+   ],
+   "keyFigures": [
+    {
+     "label": "Gasoline ban from",
+     "value": "2 Apr 2026"
+    },
+    {
+     "label": "Diesel curbs from",
+     "value": "8 Jul 2026"
+    }
+   ],
+   "summary": [
+    "Russia's gasoline export ban, in force since 2 April 2026, and diesel restrictions since 8 July have cut supply to Central Asia and Georgia, which relied heavily on Russian products.",
+    "Kazakhstan's Kondensat plant, the country's only authorised exporter of light products, is now an important regional supplier, including to Afghanistan.",
+    "A UK House of Commons Library briefing notes the government announced further sanctions on Russia's energy sector at the start of December."
+   ],
+   "lens": {
+    "industry": null,
+    "general": "An automated news site summarises the market effects.",
+    "policy": "The parliamentary briefing sets the sanctions in the context of the policy changes since January 2025."
+   },
+   "comparison": "Thin coverage, and one of the two sources is automated. Trade-press data on actual product flows is a blindspot.",
+   "articles": [
+    {
+     "outlet": "wisevoter",
+     "title": "Russia Restricts Fuel Exports, Reshaping Central Asia Markets",
+     "url": "https://wisevoter.com/world/2026/12/03/russia-fuel-export-curbs-central-asia-markets",
+     "date": "2026-12-03T08:00:00Z"
+    },
+    {
+     "outlet": "commonslib",
+     "title": "Sanctions against Russia: What has changed since January 2025?",
+     "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10342/CBP-10342.pdf",
+     "date": "2026-12-04T09:00:00Z"
+    }
+   ]
+  },
+  {
    "id": "iran-s-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz-7e9ef",
    "region": "mena",
    "title": "Iran’s Guards Say US-Escorted Tankers Struck Sea Mines in Hormuz",
-   "dek": "Iran's Revolutionary Guards have said three oil tankers struck sea mines and caught fire in the Strait of Hormuz despite being escorted by US military aircraft. The post Iran’s Guards Say US-Escorted ",
+   "dek": "Iran's Revolutionary Guards have said three oil tankers struck sea mines and caught fire in the Strait of Hormuz despite being escorted by US military aircraft.",
    "tags": [
     "Prices",
     "Shipping",
@@ -1248,7 +1520,7 @@
    "assets": [],
    "keyFigures": [],
    "summary": [
-    "Iran's Revolutionary Guards have said three oil tankers struck sea mines and caught fire in the Strait of Hormuz despite being escorted by US military aircraft. The post Iran’s Guards Say US-Escorted Tankers Struck Sea Mines in Hormuz appeared first on The Defense Post ."
+    "Iran's Revolutionary Guards have said three oil tankers struck sea mines and caught fire in the Strait of Hormuz despite being escorted by US military aircraft."
    ],
    "lens": {
     "industry": null,
@@ -1281,12 +1553,12 @@
    "id": "u-s-rig-count-increased-by-1-is-at-608-57a7d",
    "region": "namerica",
    "title": "U.S. rig count increased by 1, is at 608",
-   "dek": "This week’s Baker Hughes Rig Count shows that the U.S. increased by 1 from last week, resulting in a total […]",
+   "dek": "This week’s Baker Hughes Rig Count shows that the U.S. increased by 1 from last week, resulting in a total…",
    "tags": [],
    "assets": [],
    "keyFigures": [],
    "summary": [
-    "This week’s Baker Hughes Rig Count shows that the U.S. increased by 1 from last week, resulting in a total […]"
+    "This week’s Baker Hughes Rig Count shows that the U.S. increased by 1 from last week, resulting in a total…"
    ],
    "lens": {
     "industry": null,
@@ -1382,7 +1654,7 @@
    "id": "weekly-gas-storage-inventories-decrease-by-23-bcf-fc3dc",
    "region": "namerica",
    "title": "Weekly Gas Storage: Inventories decrease by 23 Bcf",
-   "dek": "Natural Gas Inventories as of December 4, 2026 The EIA has released its natural gas inventory report, showing a net […]",
+   "dek": "Natural Gas Inventories as of December 4, 2026 The EIA has released its natural gas inventory report, showing a net…",
    "tags": [
     "Gas",
     "Midstream",
@@ -1391,7 +1663,7 @@
    "assets": [],
    "keyFigures": [],
    "summary": [
-    "Natural Gas Inventories as of December 4, 2026 The EIA has released its natural gas inventory report, showing a net […]"
+    "Natural Gas Inventories as of December 4, 2026 The EIA has released its natural gas inventory report, showing a net…"
    ],
    "lens": {
     "industry": null,
