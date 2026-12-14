@@ -25,7 +25,22 @@ const cachePath = join(here, 'cache.json');
 const REGIONS = new Set(seed.regions.map((r) => r.id));
 const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, 'utf8')) : {};
 
-async function fetchFeed(f) {
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+let gnQueue = Promise.resolve();
+// Google News rate-limits bursts, so its queries go one at a time, 2.5s apart
+function fetchFeed(f) {
+  if (!f.gnews || process.env.FIXTURE_DIR) return fetchWithRetry(f);
+  const p = gnQueue.then(() => fetchWithRetry(f));
+  gnQueue = p.catch(() => {}).then(() => sleep(2500));
+  return p;
+}
+async function fetchWithRetry(f) {
+  try { return await fetchOnce(f); } catch (e) {
+    if (!/HTTP (403|429|5\d\d)|abort/i.test(e.message)) throw e;
+    await sleep(8000); return fetchOnce(f);
+  }
+}
+async function fetchOnce(f) {
   if (process.env.FIXTURE_DIR) {
     const file = join(process.env.FIXTURE_DIR, f.outlet + '.xml');
     return existsSync(file) ? readFileSync(file, 'utf8') : '';
