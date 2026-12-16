@@ -74,6 +74,32 @@
   }
   function safeUrl(u) { return /^https:\/\//i.test(u || '') ? u : null; }
 
+  /* ---------- country names ---------- */
+  var CN = null;
+  try { CN = new Intl.DisplayNames(['en'], { type: 'region' }); } catch (e) { CN = null; }
+  var CN_FIX = { GB: 'United Kingdom', US: 'United States', AE: 'United Arab Emirates', HK: 'Hong Kong', RU: 'Russia', KR: 'South Korea' };
+  function countryName(c) {
+    if (!c || c === '--' || c === 'Unknown') return 'Unknown';
+    if (CN_FIX[c]) return CN_FIX[c];
+    try { return (CN && CN.of(c)) || c; } catch (e) { return c; }
+  }
+
+  /* ---------- commercial signal: contracts, tenders, awards, FIDs, deals ---------- */
+  var COMM_STRONG = /\b(contracts?|awarded|awards?|wins?|won|secures|secured|tenders?|bids?|bidding|bidders?|epc|epci|feed|fid|final investment decision|charters?|chartered|orders?|ordered|letter of intent|loi|tasked|selected|picks?|hires?|frame(work)? agreement|supply deal|offtake|spa|heads of agreement|farm-?(in|out)|licen[cs]e round|block awards?|scope of work|front-end engineering|appoints? .* (contractor|partner))\b/i;
+  var COMM_MED = /\b(acquires?|acquisition|buys?|takeover|merger|stake|joint venture|jv|partnership|agreement|deal|mou|memorandum|project|development|expansion|capex|investment|financing|start-?up|first (oil|gas|lng|power)|commissioning)\b/i;
+  var COMM_NEG = /\b(prices? (rise|fall|fell|rose|drop|slip|climb|edge)|futures|stocks|shares (rise|fall)|rally|selloff|sell-off|court|lawsuit|sues?|ruling|arbitration|emergency|election|vote)\b/i;
+  function commScore(s) {
+    if (s._comm !== undefined) return s._comm;
+    var t = s.title + ' ' + (s.dek || '');
+    var x = COMM_STRONG.test(t) ? 2 : COMM_MED.test(t) ? 1 : COMM_STRONG.test((s.summary || []).join(' ')) ? 1 : 0;
+    if (x && COMM_NEG.test(t)) x = 0;
+    s._comm = x;
+    return x;
+  }
+  var COMM_TAG = 'Contracts & projects';
+  function markComm(list) { list.forEach(function (s) { if (commScore(s) === 2 && (s.tags || []).indexOf(COMM_TAG) === -1) s.tags = [COMM_TAG].concat(s.tags || []); }); }
+  markComm(D.stories);
+
   /* ---------- derived data ---------- */
   function lensOf(outletId) { return S.lens[outletId] || (OUT[outletId] ? OUT[outletId].lens : 'general'); }
   function ratingOf(outletId) { return OUT[outletId] ? OUT[outletId].rating : 'unverified'; }
@@ -161,7 +187,7 @@
     }
     return h('article', { class: 'card lead' },
       h('div', { class: 'body' }, meta, title, h('p', { class: 'muted', style: 'margin:0' }, s.dek), lensBar(st, false), h('div', { class: 'lenslabel' }, topLensLabel(st)), flags(st)),
-      h('div', { class: 'side' }, h('h4', { style: 'margin:0', class: 'small muted' }, 'Summary by Claude'), h('ul', null, s.summary.slice(0, 3).map(function (b) { return h('li', null, b); }))));
+      h('div', { class: 'side' }, h('h4', { style: 'margin:0', class: 'small muted' }, 'AI summary'), h('ul', null, s.summary.slice(0, 3).map(function (b) { return h('li', null, b); }))));
   }
   var PAGE = 24;
   function grid(stories) {
@@ -226,23 +252,62 @@
   /* ---------- views ---------- */
   var main = document.getElementById('main');
 
+  /* briefing rank: commercial news first, then coverage, with a steep freshness decay */
+  function briefScore(s) { return (1 + 1.5 * commScore(s)) * Math.sqrt(stats(s).outletCount) / Math.pow(1 + ageH(s) / 12, 2); }
+  function byBrief(a, b) { return briefScore(b) - briefScore(a) || byLatest(a, b); }
+  function newestAge() { var m = 1e9; SS().forEach(function (s) { m = Math.min(m, ageH(s)); }); return m; }
+
+  function section(id, title, linkHref, linkText, list) {
+    return h('section', { class: 'region-block', 'aria-labelledby': id },
+      h('div', { class: 'head' }, h('h2', { id: id }, title), linkHref ? h('a', { href: linkHref, class: 'small' }, linkText) : null),
+      grid(list));
+  }
+
   function viewHome() {
-    var all = SS().slice().sort(byTop);
-    var lead = all[0];
+    var pool = SS();
+    var fresh = newestAge() + 24; // a day back from the newest story we hold
+    var recent = pool.filter(function (s) { return ageH(s) <= fresh; });
+    var comm = pool.filter(function (s) { return commScore(s) === 2; });
+    var leadPool = recent.filter(function (s) { return commScore(s) === 2; });
+    var lead = (leadPool.length ? leadPool : recent.length ? recent : pool).slice().sort(byBrief)[0];
+    var used = {}; if (lead) used[lead.id] = true;
+    function take(list, n) { var out = []; for (var i = 0; i < list.length && out.length < n; i++) if (!used[list[i].id]) { out.push(list[i]); used[list[i].id] = true; } return out; }
+
     var wrap = h('div');
     wrap.appendChild(h('div', { class: 'pagehead' },
-      h('div', null, h('h1', null, S.sector === 'renewables' ? 'Renewables briefing' : S.sector === 'oil_gas' ? 'Oil & gas briefing' : 'Energy briefing'), h('p', { class: 'lede' }, 'Every story is grouped from multiple outlets, rated by the angle each outlet takes and how far you can trust it, then summarised by Claude.'), sectorChips()),
+      h('div', null, h('h1', null, S.sector === 'renewables' ? 'Renewables briefing' : S.sector === 'oil_gas' ? 'Oil & gas briefing' : 'Energy briefing'),
+        h('p', { class: 'lede' }, 'Contract awards, tenders, project decisions and deals first, newest on top. Each story is grouped from multiple outlets and summarised by AI.'), sectorChips()),
       legend()));
-    if (!lead) wrap.appendChild(h('p', { class: 'muted' }, 'No stories in this sector yet. New ones arrive with each refresh, every 3 hours.'));
-    if (lead) wrap.appendChild(h('section', { 'aria-label': 'Lead story', style: 'margin-bottom:24px' }, h('div', { class: 'grid' }, storyCard(lead, true))));
+    if (!lead) { wrap.appendChild(h('p', { class: 'muted' }, 'No stories in this sector yet. New ones arrive with each refresh, twice a day.')); return wrap; }
+    wrap.appendChild(h('section', { 'aria-label': 'Lead story', style: 'margin-bottom:24px' }, h('div', { class: 'grid' }, storyCard(lead, true))));
+
+    var commRecent = take(comm.filter(function (s) { return ageH(s) <= newestAge() + 72; }).sort(byLatest), 6);
+    if (commRecent.length) wrap.appendChild(section('h-comm', 'Contracts & projects', '#contracts', 'All ' + comm.length + ' contract and project stories', commRecent));
+    var latest = take(pool.slice().sort(byLatest), 6);
+    if (latest.length) wrap.appendChild(section('h-latest', 'Latest', null, null, latest));
+
     D.regions.forEach(function (r) {
-      var list = SS().filter(function (s) { return s.region === r.id && s !== lead; }).sort(byTop);
+      var all = pool.filter(function (s) { return s.region === r.id; });
+      var list = take(all.slice().sort(byBrief), 3);
       if (!list.length) return;
-      var id = 'rh-' + r.id;
-      wrap.appendChild(h('section', { class: 'region-block', 'aria-labelledby': id },
-        h('div', { class: 'head' }, h('h2', { id: id }, r.name), h('a', { href: '#region-' + r.id, class: 'small' }, list.length === 1 ? 'View story' : 'All ' + list.length + ' stories')),
-        grid(list.slice(0, 3))));
+      wrap.appendChild(section('rh-' + r.id, r.name, '#region-' + r.id, all.length === 1 ? 'View story' : 'All ' + all.length + ' stories', list));
     });
+    return wrap;
+  }
+
+  function viewContracts() {
+    var wrap = h('div'); var saveSort = sortMode;
+    function render() {
+      wrap.textContent = '';
+      var list = SS().filter(function (s) { return commScore(s) === 2; });
+      wrap.appendChild(h('div', { class: 'pagehead' },
+        h('div', null, h('h1', null, 'Contracts & projects'), h('p', { class: 'lede' }, 'Contract awards, tenders and bids, FEED and EPC work, investment decisions, charters and deals, across every region.'), sectorChips())));
+      wrap.appendChild(feedToolbar(list, render));
+      wrap.appendChild(grid(applyFeed(list)));
+    }
+    if (sortMode === 'top') sortMode = 'latest';
+    render();
+    sortMode = saveSort;
     return wrap;
   }
 
@@ -384,11 +449,11 @@
         var n = st.lens[id];
         var text = s.lens ? s.lens[id] : null;
         if (n === 0) panel.appendChild(h('div', { class: 'callout warn' }, 'No ' + lensName(id) + ' outlet has covered this story in our feed. This is a blindspot.'));
-        else if (!text) panel.appendChild(h('div', { class: 'callout' }, n + ' ' + lensName(id) + ' source' + (n === 1 ? '' : 's') + ' now (after your rating changes), but no summary was generated for this lens. Use “Ask Claude” below to summarise them.'));
+        else if (!text) panel.appendChild(h('div', { class: 'callout' }, n + ' ' + lensName(id) + ' source' + (n === 1 ? '' : 's') + ' now (after your rating changes), but no summary was generated for this lens. Use “Ask AI” below to summarise them.'));
         else panel.appendChild(h('p', null, text));
         if (n > 0) panel.appendChild(h('p', { class: 'small muted' }, 'Based on ' + n + ' ' + lensName(id) + ' source' + (n === 1 ? '' : 's') + ': ' + st.arts.filter(function (a) { return lensOf(a.outlet) === id; }).map(function (a) { return (OUT[a.outlet] || {}).name || a.outlet; }).filter(uniq).join(', ') + '.'));
       }
-      panel.appendChild(h('p', { class: 'ai-note' }, '✦ Written by ' + (D.summariser || 'Claude') + ' from the linked reports. Check the sources before you rely on a figure.'));
+      panel.appendChild(h('p', { class: 'ai-note' }, '✦ Written by AI from the linked reports. Check the sources before you rely on a figure.'));
     }
     select('overview', false);
     box.appendChild(list); box.appendChild(panel);
@@ -411,7 +476,7 @@
       st.rating.unverified ? h('p', { class: 'small muted' }, st.rating.unverified + ' of ' + st.total + ' articles come from automated or unverified outlets.') : null));
     out.push(distPanel('type-h', 'Source type', Object.keys(st.types).sort(function (a, b) { return st.types[b] - st.types[a]; }).map(function (t) { return { name: t, n: st.types[t] }; }), st.total));
     var topC = Object.keys(st.countries).sort(function (a, b) { return st.countries[b] - st.countries[a]; });
-    out.push(distPanel('geo-h', 'Where the outlets are based', topC.slice(0, 6).map(function (c) { return { name: c, n: st.countries[c] }; }), st.total));
+    out.push(distPanel('geo-h', 'Where the outlets are based', topC.slice(0, 6).map(function (c) { return { name: countryName(c), n: st.countries[c] }; }), st.total));
     if (s.assets && s.assets.length) out.push(h('section', { class: 'panel', 'aria-labelledby': 'as-h' }, h('h2', { id: 'as-h' }, 'Fields & assets'), h('div', { class: 'chips' }, s.assets.map(function (a) { return h('button', { class: 'chip', type: 'button', onclick: function () { runSearch(a); } }, a); }))));
     return out;
   }
@@ -455,7 +520,7 @@
             h('span', { class: 'badge l-' + L, title: overridden ? 'Your rating (BasinView: ' + lensName(o.lens) + ')' : 'BasinView lens rating' }, lensName(L) + (overridden ? ' (yours)' : '')),
             h('span', { class: 'badge r-' + R }, ratingName(R)),
             h('span', { class: 'badge' }, o.type),
-            o.country && o.country !== '--' ? h('span', { class: 'badge' }, o.country) : null)),
+            o.country && o.country !== '--' ? h('span', { class: 'badge' }, countryName(o.country)) : null)),
         articleMenu(a.outlet, o, rerender)),
       url ? h('a', { class: 'headline', href: url, target: '_blank', rel: 'noopener noreferrer' }, a.title, h('span', { class: 'sr-only' }, ' (opens publisher site in a new tab)')) : h('span', { class: 'headline' }, a.title),
       h('div', { class: 'when' }, timeEl(a.date), url ? ' · ' + new URL(url).hostname.replace(/^www\./, '') : ''));
@@ -531,12 +596,12 @@
   function askPanel(s, st) {
     var out = h('div', { class: 'out', 'aria-live': 'polite' });
     var input = h('input', { type: 'text', id: 'askq', placeholder: 'e.g. What does this mean for Gulf crude exports?', autocomplete: 'off' });
-    var submit = h('button', { class: 'btn primary', type: 'submit' }, 'Ask Claude');
+    var submit = h('button', { class: 'btn primary', type: 'submit' }, 'Ask AI');
     var status = h('p', { class: 'small muted', style: 'margin:6px 0 0' });
     var ctrl = null;
-    var form = h('form', { onsubmit: function (e) { e.preventDefault(); run(input.value); } }, h('label', { for: 'askq', class: 'sr-only' }, 'Ask Claude about this story'), input, submit);
+    var form = h('form', { onsubmit: function (e) { e.preventDefault(); run(input.value); } }, h('label', { for: 'askq', class: 'sr-only' }, 'Ask AI about this story'), input, submit);
     var sugg = ['Summarise the key facts in three bullets', 'What is each lens missing?', 'Which sources disagree, and on what?', 'What should a commercial analyst watch next?'];
-    var panel = h('section', { class: 'ask', 'aria-labelledby': 'ask-h' }, h('h2', { id: 'ask-h' }, 'Ask Claude about this story'),
+    var panel = h('section', { class: 'ask', 'aria-labelledby': 'ask-h' }, h('h2', { id: 'ask-h' }, 'Ask AI about this story'),
       h('p', { class: 'small muted', style: 'margin-top:0' }, 'Answers come only from the sources on this page.'), form,
       h('div', { class: 'suggest' }, sugg.map(function (t) { return h('button', { class: 'chip', type: 'button', onclick: function () { input.value = t; run(t); } }, t); })),
       status, out);
@@ -549,18 +614,18 @@
       getSampler().then(function (sample) {
         if (sample) {
           return sample(prompt, { signal: ctrl.signal, modelTier: 'quick', onText: function (p) { out.textContent = p.text; } })
-            .then(function (r) { out.textContent = r.text; status.textContent = 'Answered by Claude' + (r.truncated ? ' (cut short)' : '') + '.'; });
+            .then(function (r) { out.textContent = r.text; status.textContent = 'Answered by AI' + (r.truncated ? ' (cut short)' : '') + '.'; });
         }
         if (CFG.askEndpoint) {
           return fetch(CFG.askEndpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: prompt }), signal: ctrl.signal })
             .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
             .then(function (j) { out.textContent = j.text || ''; status.textContent = 'Answered by ' + (j.model || 'the configured AI model') + '.'; });
         }
-        status.textContent = 'The AI assistant is not connected in this copy. It works inside Claude, or once the site is hosted with an API key (see README).';
+        status.textContent = 'The AI assistant is not connected in this copy. It will work once the site is hosted with an AI key.';
       }).catch(function (err) {
         if (err && err.name === 'AbortError') return;
         var code = err && err.code;
-        status.textContent = code === 'not_granted' ? 'Claude access was declined for this page.' : code === 'rate_limited' ? 'Too many requests. Wait a moment and try again.' : 'Something went wrong asking Claude. Try again.';
+        status.textContent = code === 'not_granted' ? 'AI access was declined for this page.' : code === 'rate_limited' ? 'Too many requests. Wait a moment and try again.' : 'Something went wrong asking the AI. Try again.';
       }).then(function () { submit.disabled = false; });
     }
     return panel;
@@ -604,7 +669,7 @@
               h('th', { scope: 'row' }, o.name, h('div', { class: 'small muted' }, o.domain)),
               h('td', null, h('span', { class: 'badge l-' + lensOf(o.id) }, lensName(lensOf(o.id)) + (S.lens[o.id] ? ' (yours)' : ''))),
               h('td', null, h('span', { class: 'badge r-' + o.rating }, ratingName(o.rating))),
-              h('td', null, o.type), h('td', null, o.country === '--' ? 'n/a' : o.country), h('td', null, String(used[o.id] || 0)),
+              h('td', null, o.type), h('td', null, o.country === '--' ? 'n/a' : countryName(o.country)), h('td', null, String(used[o.id] || 0)),
               h('td', null, h('div', { class: 'chips' },
                 h('button', { class: 'chip', onclick: function () { editLens(o.id, renderTable); } }, 'Lens'),
                 h('button', { class: 'chip', 'aria-pressed': String(hidden), onclick: function () { if (hidden) unhideOutlet(o.id); else hideOutlet(o.id); renderTable(); } }, hidden ? 'Unhide' : 'Hide'))));
@@ -638,8 +703,8 @@
         li('Single source = only one outlet has reported it.'),
         li('Mostly unverified = half or more of the articles come from automated or unverified outlets. AI-written market sites often restate the same wire story, which inflates source counts.'),
         li('Hiding an outlet removes it from every count, like Ground News’s Hide Publisher.')),
-      h('h2', null, '5. Summaries by Claude'),
-      h('p', null, 'For each story Claude writes an overview, one summary per lens built only from that lens’s articles, and a comparison of what each side emphasises or leaves out. Claude is told to use only the supplied headlines and excerpts and to say when a lens has no coverage. In the hosted version the summariser can be switched to a cheaper model through OpenRouter with one setting (see the README).'),
+      h('h2', null, '5. AI summaries'),
+      h('p', null, 'For each story the AI writes an overview, one summary per lens built only from that lens’s articles, and a comparison of what each side emphasises or leaves out. It is told to use only the supplied headlines and excerpts and to say when a lens has no coverage. In the hosted version the summariser can be switched to a cheaper model through OpenRouter with one setting (see the README).'),
       h('h2', null, '6. Limits'),
       h('ul', null,
         li('Many publishers are paywalled, so the pipeline works from headlines and RSS descriptions, not full text.'),
@@ -698,7 +763,7 @@
   function share(s, btn) {
     var st = stats(s);
     var txt = s.title + '\n\n' + s.summary.map(function (b) { return '- ' + b; }).join('\n') + '\n\nSources: ' +
-      st.arts.map(function (a) { return ((OUT[a.outlet] || {}).name || a.outlet) + ' (' + a.url + ')'; }).join('; ') + '\n\nVia BasinView, summarised by Claude.';
+      st.arts.map(function (a) { return ((OUT[a.outlet] || {}).name || a.outlet) + ' (' + a.url + ')'; }).join('; ') + '\n\nVia BasinView, summarised by AI.';
     function done(ok) { if (btn) { var o = btn.textContent; btn.textContent = ok ? 'Copied' : 'Copy failed'; setTimeout(function () { btn.textContent = o; }, 1600); } announce(ok ? 'Summary copied' : 'Could not copy'); }
     try { navigator.clipboard.writeText(txt).then(function () { done(true); }, function () { done(false); }); } catch (e) { done(false); }
   }
@@ -740,6 +805,7 @@
       case 'home': view = viewHome(); title = 'Briefing \u00b7 BasinView'; break;
       case 'for-you': view = viewForYou(); title = 'For You \u00b7 BasinView'; break;
       case 'saved': view = viewSaved(); title = 'Saved \u00b7 BasinView'; break;
+      case 'contracts': view = viewContracts(); title = 'Contracts & projects \u00b7 BasinView'; break;
       case 'blindspot': view = viewBlindspot(); title = 'Blindspots \u00b7 BasinView'; break;
       case 'search': view = viewSearch(searchQuery); title = 'Search \u00b7 BasinView'; break;
       case 'sources': view = viewSources(); title = 'Source ratings \u00b7 BasinView'; break;
@@ -785,6 +851,7 @@
   if (D.archive && D.archive.file) {
     window.BV_onArchive = function () {
       var older = window.BV_ARCHIVE || [];
+      markComm(older);
       older.forEach(function (s) { if (!STORY[s.id]) { STORY[s.id] = s; D.stories.push(s); } });
       var y = window.scrollY;
       renderNav(); keepScroll = true; route(); keepScroll = false; window.scrollTo(0, y);

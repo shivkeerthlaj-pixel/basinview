@@ -154,7 +154,7 @@ async function main() {
   const seedUrls = new Set(keptSeed.flatMap(urlsOf));
   const shown = stories.filter((s) => !urlsOf(s).some((u) => seedUrls.has(u)) && (isSummarised(s) || new Set(s.articles.map((a) => a.outlet)).size >= 2));
   if (!aiAvailable()) console.log('No AI key set: new stories use feed descriptions. Add ANTHROPIC_API_KEY (or OpenRouter) to enable summaries.');
-  const out = { generatedAt: new Date().toISOString(), summariser: aiAvailable() ? providerLabel() : 'Claude (launch set); feed excerpts for newer stories', regions: seed.regions, stories: [...keptSeed.map((s) => ({ sector: 'oil_gas', ...s })), ...shown] };
+  const out = { generatedAt: new Date().toISOString(), summariser: 'AI', regions: seed.regions, stories: [...keptSeed.map((s) => ({ sector: 'oil_gas', ...s })), ...shown] };
   writeFileSync(join(here, 'stories.json'), JSON.stringify(out, null, 1));
   const live = new Set(groups.map(({ g }) => keyOf(g)));
   writeFileSync(cachePath, JSON.stringify(Object.fromEntries(Object.entries(cache).filter(([k]) => live.has(k)))));
