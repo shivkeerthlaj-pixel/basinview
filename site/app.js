@@ -681,38 +681,6 @@
     return wrap;
   }
 
-  function viewMethod() {
-    function li(t) { return h('li', null, t); }
-    return h('div', { class: 'prose' },
-      h('h1', null, 'How BasinView works'),
-      h('p', { class: 'lede' }, 'BasinView applies the Ground News method to oil, gas and renewables: one story, many outlets, and a clear view of who is covering it from which angle.'),
-      h('h2', null, '1. Collecting articles'),
-      h('p', null, 'The pipeline reads RSS feeds and news pages from trade press, wires, business and general news, government agencies, company releases and policy outlets in every producing region. The source list lives in pipeline/feeds.json, and adding a feed is one line.'),
-      h('h2', null, '2. Grouping into stories'),
-      h('p', null, 'Articles about the same event are clustered by comparing their headlines and descriptions (TF-IDF cosine similarity within a 72-hour window), with a boost when they share field, company or country names. Each cluster becomes a story. Stories are assigned to a region from the places and assets they mention.'),
-      h('h2', null, '3. Rating sources'),
-      h('p', null, 'Political left/right does not fit energy reporting well, so BasinView rates outlets by lens:'),
-      h('ul', null, LENSES.map(function (l) { return li(l.name + ': ' + l.desc + '.'); })),
-      h('p', null, 'And by reliability:'),
-      h('ul', null, RATINGS.map(function (r) { return li(r.name + ': ' + r.desc + '.'); })),
-      h('p', null, 'Ratings are BasinView’s own and are listed openly on the Source ratings page. You can override any lens for yourself, and the percentages on every story then recalculate for you.'),
-      h('h2', null, '4. Coverage maths'),
-      h('ul', null,
-        li('Lens distribution = articles from each lens ÷ all visible articles in the story.'),
-        li('A blindspot = at least two articles, but zero from one lens.'),
-        li('Single source = only one outlet has reported it.'),
-        li('Mostly unverified = half or more of the articles come from automated or unverified outlets. AI-written market sites often restate the same wire story, which inflates source counts.'),
-        li('Hiding an outlet removes it from every count, like Ground News’s Hide Publisher.')),
-      h('h2', null, '5. AI summaries'),
-      h('p', null, 'For each story the AI writes an overview, one summary per lens built only from that lens’s articles, and a comparison of what each side emphasises or leaves out. It is told to use only the supplied headlines and excerpts and to say when a lens has no coverage. In the hosted version the summariser can be switched to a cheaper model through OpenRouter with one setting (see the README).'),
-      h('h2', null, '6. Limits'),
-      h('ul', null,
-        li('Many publishers are paywalled, so the pipeline works from headlines and RSS descriptions, not full text.'),
-        li('Lens and reliability ratings are judgement calls. They are transparent and editable, but they are not neutral facts.'),
-        li('Summaries can be wrong. Every claim links back to its sources, so check them before quoting a figure.'),
-        li('This copy holds a snapshot built on ' + dateFmt.format(new Date(D.generatedAt)) + '. Live refresh starts when the pipeline is scheduled on a host.')));
-  }
-
   function viewSettings() {
     var wrap = h('div');
     function render() {
@@ -809,7 +777,7 @@
       case 'blindspot': view = viewBlindspot(); title = 'Blindspots \u00b7 BasinView'; break;
       case 'search': view = viewSearch(searchQuery); title = 'Search \u00b7 BasinView'; break;
       case 'sources': view = viewSources(); title = 'Source ratings \u00b7 BasinView'; break;
-      case 'method': view = viewMethod(); title = 'How it works \u00b7 BasinView'; break;
+      case 'method': location.replace('#home'); return;
       case 'my-settings': view = viewSettings(); title = 'My settings \u00b7 BasinView'; break;
       default: view = viewNotFound();
     }
