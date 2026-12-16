@@ -249,6 +249,61 @@
       SECTORS.map(function (x) { return h('button', { class: 'chip', 'aria-pressed': String(S.sector === x.id), onclick: function () { setSector(x.id); } }, x.name); }));
   }
 
+  /* ---------- newsletter sign-up ---------- */
+  var NL_OPTS = [
+    { id: 'daily', name: 'Daily', desc: 'Every morning at 7am Dubai time' },
+    { id: 'weekly', name: 'Weekly', desc: 'Mondays, the week in review' },
+    { id: 'monthly', name: 'Monthly', desc: '1st of the month, the biggest deals and stories' }
+  ];
+  var nlSeq = 0;
+  function newsletterForm(compact) {
+    var uid = 'nl' + (++nlSeq);
+    var mine = load('newsletter', null);
+    var status = h('p', { class: 'small', role: 'status', 'aria-live': 'polite', style: 'margin:8px 0 0' });
+    var email = h('input', { type: 'email', id: uid + '-email', required: true, autocomplete: 'email', placeholder: 'you@company.com' });
+    var hp = h('input', { type: 'text', name: 'website', tabindex: '-1', autocomplete: 'off', class: 'hp', 'aria-hidden': 'true' });
+    var btn = h('button', { class: 'btn primary', type: 'submit' }, 'Subscribe');
+    var chosen = (mine && mine.frequency) || 'weekly';
+    var radios = NL_OPTS.map(function (o) {
+      var r = h('input', { type: 'radio', name: uid + '-freq', value: o.id, id: uid + '-' + o.id, onchange: function () { chosen = o.id; } });
+      if (o.id === chosen) r.checked = true;
+      return h('label', { class: 'nl-opt', for: uid + '-' + o.id }, r, h('span', null, h('b', null, o.name), compact ? null : h('span', { class: 'small muted' }, ' ' + o.desc)));
+    });
+    var form = h('form', { class: 'nl-form', novalidate: true, onsubmit: function (e) {
+      e.preventDefault();
+      var v = email.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { status.textContent = 'Enter a valid email address.'; email.focus(); return; }
+      btn.disabled = true; status.textContent = 'Signing you up…';
+      fetch(CFG.subscribeEndpoint || '/api/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: v, frequency: chosen, website: hp.value }) })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { j._status = r.status; return j; }); })
+        .then(function (j) {
+          if (j.ok) {
+            save('newsletter', { frequency: chosen });
+            status.textContent = 'Done. You will get the ' + chosen + ' briefing. Check your inbox for a welcome email.';
+            email.value = '';
+          } else if (j._status === 429) status.textContent = 'Too many sign-ups from here. Try again later.';
+          else if (j.error === 'invalid_email') status.textContent = 'That email address does not look right.';
+          else if (j._status === 404 || j._status === 405 || j.error === 'not_configured') status.textContent = 'Sign-up is not switched on at this address yet.';
+          else status.textContent = 'Something went wrong. Try again in a minute.';
+        })
+        .catch(function () { status.textContent = 'Could not reach the server. Check your connection and try again.'; })
+        .then(function () { btn.disabled = false; });
+    } },
+      h('fieldset', { class: 'nl-freq' }, h('legend', null, 'How often?'), radios),
+      h('div', { class: 'nl-row' }, h('label', { for: uid + '-email', class: 'sr-only' }, 'Email address'), email, hp, btn),
+      status,
+      h('p', { class: 'small muted', style: 'margin:8px 0 0' }, 'Used only to send this briefing. Every email has an unsubscribe link.'));
+    return form;
+  }
+  function viewNewsletter() {
+    var mine = load('newsletter', null);
+    return h('div', null,
+      h('div', { class: 'pagehead' }, h('div', null, h('h1', null, 'Newsletter'),
+        h('p', { class: 'lede' }, 'Get the briefing by email: contract awards, tenders, project decisions and the most-covered oil, gas and renewables stories by region.'))),
+      mine ? h('p', { class: 'callout' }, 'This browser signed up for the ' + mine.frequency + ' briefing. To switch, sign up again with a different option.') : null,
+      h('section', { class: 'panel nl-panel' }, newsletterForm(false)));
+  }
+
   /* ---------- views ---------- */
   var main = document.getElementById('main');
 
@@ -292,6 +347,8 @@
       if (!list.length) return;
       wrap.appendChild(section('rh-' + r.id, r.name, '#region-' + r.id, all.length === 1 ? 'View story' : 'All ' + all.length + ' stories', list));
     });
+    wrap.appendChild(h('section', { class: 'panel nl-panel', 'aria-labelledby': 'nl-h', style: 'margin-top:32px' },
+      h('h2', { id: 'nl-h' }, 'Get this briefing by email'), newsletterForm(true)));
     return wrap;
   }
 
@@ -617,15 +674,15 @@
             .then(function (r) { out.textContent = r.text; status.textContent = 'Answered by AI' + (r.truncated ? ' (cut short)' : '') + '.'; });
         }
         if (CFG.askEndpoint) {
-          return fetch(CFG.askEndpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: prompt }), signal: ctrl.signal })
-            .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-            .then(function (j) { out.textContent = j.text || ''; status.textContent = 'Answered by ' + (j.model || 'the configured AI model') + '.'; });
+          return fetch(CFG.askEndpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ context: storyContext(s, st), question: q }), signal: ctrl.signal })
+            .then(function (r) { if (r.status === 429) { var e = new Error('rate'); e.code = 'rate_limited'; throw e; } if (r.status === 404 || r.status === 405 || r.status === 503) { var u = new Error('off'); u.code = 'unavailable'; throw u; } if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+            .then(function (j) { out.textContent = j.text || ''; status.textContent = 'Answered by AI.'; });
         }
         status.textContent = 'The AI assistant is not connected in this copy. It will work once the site is hosted with an AI key.';
       }).catch(function (err) {
         if (err && err.name === 'AbortError') return;
         var code = err && err.code;
-        status.textContent = code === 'not_granted' ? 'AI access was declined for this page.' : code === 'rate_limited' ? 'Too many requests. Wait a moment and try again.' : 'Something went wrong asking the AI. Try again.';
+        status.textContent = code === 'unavailable' ? 'Ask AI is not switched on at this address yet.' : code === 'not_granted' ? 'AI access was declined for this page.' : code === 'rate_limited' ? 'Too many requests. Wait a moment and try again.' : 'Something went wrong asking the AI. Try again.';
       }).then(function () { submit.disabled = false; });
     }
     return panel;
@@ -773,6 +830,7 @@
       case 'home': view = viewHome(); title = 'Briefing \u00b7 BasinView'; break;
       case 'for-you': view = viewForYou(); title = 'For You \u00b7 BasinView'; break;
       case 'saved': view = viewSaved(); title = 'Saved \u00b7 BasinView'; break;
+      case 'newsletter': view = viewNewsletter(); title = 'Newsletter \u00b7 BasinView'; break;
       case 'contracts': view = viewContracts(); title = 'Contracts & projects \u00b7 BasinView'; break;
       case 'blindspot': view = viewBlindspot(); title = 'Blindspots \u00b7 BasinView'; break;
       case 'search': view = viewSearch(searchQuery); title = 'Search \u00b7 BasinView'; break;

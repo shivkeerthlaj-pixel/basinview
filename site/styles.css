@@ -194,3 +194,11 @@ table.t{width:100%;border-collapse:collapse;font-size:.9rem}
 .tag-renew{color:#1d7a46;border-color:#1d7a46}
 .more-btn{display:block;margin:18px auto 0}
 .toolbar select{max-width:11rem}
+.nl-freq{border:0;padding:0;margin:0 0 10px;display:flex;gap:8px;flex-wrap:wrap}
+.nl-freq legend{font-weight:600;margin-bottom:6px;padding:0}
+.nl-opt{display:flex;gap:6px;align-items:flex-start;border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;flex:1 1 160px}
+.nl-opt:has(input:checked){border-color:var(--fg)}
+.nl-row{display:flex;gap:8px;flex-wrap:wrap}
+.nl-row input[type=email]{flex:1 1 220px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.nl-panel h2{margin-top:0}

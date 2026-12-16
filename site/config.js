@@ -1,5 +1,5 @@
-/* Site settings. When you host BasinView yourself, set askEndpoint to your deployed /api/ask URL
-   so "Ask Claude" works outside Claude. Inside Claude it uses Claude directly and ignores this. */
+/* Site settings. On Cloudflare Pages these endpoints are the functions in /functions/api. */
 window.BV_CONFIG = {
-  askEndpoint: null
+  askEndpoint: '/api/ask',
+  subscribeEndpoint: '/api/subscribe'
 };

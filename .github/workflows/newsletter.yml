@@ -1,0 +1,41 @@
+name: Send newsletter
+on:
+  schedule:
+    - cron: '0 3 * * *'    # daily, 07:00 Dubai (after the 05:17 news refresh)
+    - cron: '15 3 * * 1'   # weekly, Mondays 07:15 Dubai
+    - cron: '30 3 1 * *'   # monthly, 1st of the month 07:30 Dubai
+  workflow_dispatch:
+    inputs:
+      frequency:
+        description: 'Which briefing'
+        type: choice
+        options: [daily, weekly, monthly]
+        default: daily
+      test_email:
+        description: 'Send only a test copy to this address (leave empty to send to the list)'
+        default: ''
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Pick frequency
+        id: f
+        run: |
+          case "${{ github.event.schedule }}" in
+            '15 3 * * 1') echo "freq=weekly" >> $GITHUB_OUTPUT ;;
+            '30 3 1 * *') echo "freq=monthly" >> $GITHUB_OUTPUT ;;
+            '0 3 * * *') echo "freq=daily" >> $GITHUB_OUTPUT ;;
+            *) echo "freq=${{ inputs.frequency }}" >> $GITHUB_OUTPUT ;;
+          esac
+      - name: Send
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_SENDER_EMAIL: ${{ vars.BREVO_SENDER_EMAIL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          TEST_EMAIL: ${{ inputs.test_email }}
+        run: node pipeline/newsletter.mjs ${{ steps.f.outputs.freq }}
