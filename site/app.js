@@ -281,7 +281,7 @@
         .then(function (j) {
           if (j.ok) {
             save('newsletter', { frequency: chosen });
-            status.textContent = 'Done. Your first ' + chosen + ' briefing arrives on the next send. Add the sender to your contacts so it does not land in spam.';
+            status.textContent = 'Done. Your first ' + chosen + ' briefing arrives on the next send. If it is not in your inbox, check your spam or junk folder and mark it "Not spam" so future briefings arrive properly.';
             email.value = '';
           } else if (j._status === 429) status.textContent = 'Too many sign-ups from here. Try again later.';
           else if (j.error === 'invalid_email') status.textContent = 'That email address does not look right.';
@@ -294,7 +294,7 @@
       h('fieldset', { class: 'nl-freq' }, h('legend', null, 'How often?'), radios),
       h('div', { class: 'nl-row' }, h('label', { for: uid + '-email', class: 'sr-only' }, 'Email address'), email, hp, btn),
       status,
-      h('p', { class: 'small muted', style: 'margin:8px 0 0' }, 'Used only to send this briefing. Every email has an unsubscribe link.'));
+      h('p', { class: 'small muted', style: 'margin:8px 0 0' }, 'Used only to send this briefing. Every email has an unsubscribe link. If the first one lands in spam or junk, mark it "Not spam" and add the sender to your contacts.'));
     return form;
   }
   function viewNewsletter() {

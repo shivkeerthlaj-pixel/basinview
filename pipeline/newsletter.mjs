@@ -1,4 +1,4 @@
-// Builds the BasinView email briefing and sends it with Brevo.
+// Builds the BasinView email briefing and sends it through Gmail.
 // Usage:  node pipeline/newsletter.mjs daily|weekly|monthly
 // Env:    GMAIL_USER, GMAIL_APP_PASSWORD (Google app password), SUBSCRIBERS_URL (Apps Script web app), SUBSCRIBERS_KEY, SITE_URL
 //         TEST_EMAIL=you@x.com  -> send only a test copy to that address
@@ -71,7 +71,7 @@ ${regions.map((x) => block(x.r.name, x.list, '#0e6e86')).join('\n')}
 <tr><td style="padding:24px 28px;font-family:Arial,Helvetica,sans-serif">
 <a href="${SITE}" style="display:inline-block;background:#1f2328;color:#ffffff;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:14px">Open BasinView</a>
 <p style="font-size:12px;line-height:1.5;color:#6e7781;margin:20px 0 0">Summaries are written by AI from the linked reports and may contain errors. Check the original sources before relying on a figure.<br>
-You get this because you signed up on BasinView. <a href="{{ unsubscribe }}" style="color:#6e7781">Unsubscribe</a></p>
+Add this address to your contacts so future briefings reach your inbox. You get this because you signed up on BasinView. <a href="{{ unsubscribe }}" style="color:#6e7781">Unsubscribe</a></p>
 </td></tr></table></td></tr></table></body></html>`;
 
 mkdirSync(join(here, 'out'), { recursive: true });
