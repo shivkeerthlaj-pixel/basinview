@@ -1,5 +1,7 @@
-/* Site settings. On Cloudflare Pages these endpoints are the functions in /functions/api. */
+/* Site settings.
+   subscribeEndpoint: the Google Apps Script web app URL that stores newsletter sign-ups (see apps-script/Code.gs).
+   askEndpoint: a server that answers "Ask AI" questions; none is set up on GitHub Pages. */
 window.BV_CONFIG = {
-  askEndpoint: '/api/ask',
-  subscribeEndpoint: '/api/subscribe'
+  askEndpoint: null,
+  subscribeEndpoint: null
 };

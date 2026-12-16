@@ -274,12 +274,14 @@
       var v = email.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { status.textContent = 'Enter a valid email address.'; email.focus(); return; }
       btn.disabled = true; status.textContent = 'Signing you up…';
-      fetch(CFG.subscribeEndpoint || '/api/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: v, frequency: chosen, website: hp.value }) })
+      if (!CFG.subscribeEndpoint) { status.textContent = 'Sign-up is not switched on yet.'; btn.disabled = false; return; }
+      // text/plain keeps this a simple request, which Google Apps Script accepts cross-site
+      fetch(CFG.subscribeEndpoint, { method: 'POST', headers: { 'content-type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ email: v, frequency: chosen, website: hp.value }) })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { j._status = r.status; return j; }); })
         .then(function (j) {
           if (j.ok) {
             save('newsletter', { frequency: chosen });
-            status.textContent = 'Done. You will get the ' + chosen + ' briefing. Check your inbox for a welcome email.';
+            status.textContent = 'Done. Your first ' + chosen + ' briefing arrives on the next send. Add the sender to your contacts so it does not land in spam.';
             email.value = '';
           } else if (j._status === 429) status.textContent = 'Too many sign-ups from here. Try again later.';
           else if (j.error === 'invalid_email') status.textContent = 'That email address does not look right.';
@@ -467,7 +469,7 @@
         left.appendChild(h('h2', { style: 'margin-top:22px' }, 'Key figures'));
         left.appendChild(h('div', { class: 'figs' }, s.keyFigures.map(function (f) { return h('div', { class: 'fig' }, h('b', null, f.value), h('span', null, f.label)); })));
       }
-      left.appendChild(askPanel(s, st));
+      if (CFG.askEndpoint || (window.claude && window.claude.use)) left.appendChild(askPanel(s, st));
       left.appendChild(articlesSection(s, st, render));
       var right = h('aside', { 'aria-label': 'Coverage details' }, coveragePanels(s, st));
       wrap.appendChild(h('div', { class: 'story' }, left, right));

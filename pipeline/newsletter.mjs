@@ -1,12 +1,12 @@
 // Builds the BasinView email briefing and sends it with Brevo.
 // Usage:  node pipeline/newsletter.mjs daily|weekly|monthly
-// Env:    BREVO_API_KEY, BREVO_SENDER_EMAIL, BREVO_SENDER_NAME (default BasinView), SITE_URL
+// Env:    GMAIL_USER, GMAIL_APP_PASSWORD (Google app password), SUBSCRIBERS_URL (Apps Script web app), SUBSCRIBERS_KEY, SITE_URL
 //         TEST_EMAIL=you@x.com  -> send only a test copy to that address
 //         DRY_RUN=1             -> just write pipeline/out/newsletter-<freq>.html
+// Needs:  npm i nodemailer (the workflow installs it)
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { brevo } from './brevo.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const FREQ = process.argv[2] || 'daily';
@@ -82,33 +82,35 @@ console.log(`${FREQ}: ${deals.length} deal stories + ${count - deals.length} reg
 if (process.env.DRY_RUN) process.exit(0);
 if (!count) { console.log('Nothing to send for this period.'); process.exit(0); }
 
-const key = process.env.BREVO_API_KEY, sender = process.env.BREVO_SENDER_EMAIL;
-if (!key || !sender) { console.log('BREVO_API_KEY or BREVO_SENDER_EMAIL not set; skipping send.'); process.exit(0); }
-const api = brevo(key, process.env.BREVO_API_BASE || undefined);
-const lists = await api.ensureLists();
-const listId = lists[FREQ];
-if (!process.env.TEST_EMAIL) {
-  const info = await api.call('GET', `/contacts/lists/${listId}`);
-  const subs = info.uniqueSubscribers ?? info.totalSubscribers ?? 0;
-  console.log(`list ${listId} has ${subs} subscribers`);
-  if (!subs) { console.log('No subscribers; skipping.'); process.exit(0); }
+const { GMAIL_USER, GMAIL_APP_PASSWORD, SUBSCRIBERS_URL, SUBSCRIBERS_KEY, TEST_EMAIL } = process.env;
+if (!GMAIL_USER || !GMAIL_APP_PASSWORD) { console.log('GMAIL_USER or GMAIL_APP_PASSWORD not set; skipping send.'); process.exit(0); }
+let recipients;
+if (TEST_EMAIL) recipients = [{ email: TEST_EMAIL, token: '' }];
+else {
+  if (!SUBSCRIBERS_URL || !SUBSCRIBERS_KEY) { console.log('SUBSCRIBERS_URL or SUBSCRIBERS_KEY not set; skipping send.'); process.exit(0); }
+  const r = await fetch(SUBSCRIBERS_URL + '?action=list&key=' + encodeURIComponent(SUBSCRIBERS_KEY), { redirect: 'follow' });
+  const j = await r.json();
+  if (!j.subscribers) throw new Error('Could not read subscribers: ' + JSON.stringify(j).slice(0, 200));
+  recipients = j.subscribers.filter((s) => s.frequency === FREQ);
 }
+console.log(`${recipients.length} ${FREQ} recipient(s)`);
+if (!recipients.length) process.exit(0);
+
+const nodemailer = (await import('nodemailer')).default;
+const mail = nodemailer.createTransport({ service: 'gmail', auth: { user: GMAIL_USER, pass: GMAIL_APP_PASSWORD } });
 const lead = deals[0] || regions[0].list[0];
-const subject = `BasinView ${CFG.label}: ${lead.title}`.slice(0, 150);
-if (process.env.TEST_EMAIL) {
-  // test copy goes as a one-off email, so nothing is sent to the list
-  await api.call('POST', '/smtp/email', { sender: { name: process.env.BREVO_SENDER_NAME || 'BasinView', email: sender }, to: [{ email: process.env.TEST_EMAIL }],
-    subject: '[Test] ' + subject, htmlContent: html.replace('{{ unsubscribe }}', SITE) });
-  console.log(`test sent to ${process.env.TEST_EMAIL}`);
-  process.exit(0);
+const subject = `${TEST_EMAIL ? '[Test] ' : ''}BasinView ${CFG.label}: ${lead.title}`.slice(0, 150);
+let sent = 0, failed = 0;
+for (const r of recipients) {
+  const unsub = SUBSCRIBERS_URL && r.token ? `${SUBSCRIBERS_URL}?action=unsubscribe&e=${encodeURIComponent(r.email)}&t=${encodeURIComponent(r.token)}` : SITE;
+  try {
+    await mail.sendMail({
+      from: { name: 'BasinView', address: GMAIL_USER }, to: r.email, subject,
+      html: html.replace('{{ unsubscribe }}', unsub),
+      headers: { 'List-Unsubscribe': `<${unsub}>` }
+    });
+    sent++;
+  } catch (e) { failed++; console.warn('send failed for one recipient:', e.message.slice(0, 120)); }
+  await new Promise((res) => setTimeout(res, 1200)); // stay well under Gmail's rate limits
 }
-const camp = await api.call('POST', '/emailCampaigns', {
-  name: `BasinView ${CFG.label} ${new Date().toISOString().slice(0, 10)}`,
-  subject,
-  previewText: `${deals.length} contract and project stories, plus the top stories by region`,
-  sender: { name: process.env.BREVO_SENDER_NAME || 'BasinView', email: sender },
-  htmlContent: html,
-  recipients: { listIds: [listId] }
-});
-await api.call('POST', `/emailCampaigns/${camp.id}/sendNow`);
-console.log(`campaign ${camp.id} sent`);
+console.log(`sent ${sent}${failed ? `, failed ${failed}` : ''}`);

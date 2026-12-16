@@ -14,7 +14,7 @@ pipeline/        Data pipeline (Node 18+, zero dependencies)
   lib.mjs          RSS parser, oil & gas filter, TF-IDF clustering, region + tag classifiers
   ai.mjs           AI provider switch (Claude by default, OpenRouter optional)
   build-site.mjs   Compiles a stories file + outlets into site/data.js
-functions/api/   Cloudflare Pages Functions: subscribe.js (newsletter), ask.js (Ask AI)
+apps-script/     Google Apps Script for newsletter sign-ups
 .github/workflows/refresh.yml   Runs the pipeline every 3 hours and commits new data
 ```
 
@@ -60,7 +60,6 @@ No code change is needed. The prompt, JSON format and caching stay the same.
 The site is plain static files, so any static host works.
 
 1. Push this folder to a GitHub repo.
-2. **Cloudflare Pages** (current): see below.
 4. In GitHub → Settings → Secrets and variables → Actions, add the same API key as a secret. The workflow then refreshes the data every 3 hours, and Vercel redeploys on each commit.
 5. Attach your domain in Vercel → Domains.
 
@@ -84,16 +83,10 @@ Semantic landmarks, a skip link, full keyboard support (including arrow keys in 
 - Some feed URLs in `feeds.json` may change over time. Failed feeds are logged and skipped, not fatal.
 
 
-## Hosting on Cloudflare Pages (current)
-
-- Cloudflare Pages project connected to this repo. Build command: none. Build output directory: `site`.
-- `functions/api/subscribe.js` (newsletter sign-up) and `functions/api/ask.js` (Ask AI) run as Pages Functions.
-- Cloudflare environment variables: `ANTHROPIC_API_KEY` and `BREVO_API_KEY` (secrets), `BREVO_SENDER_EMAIL`, `SITE_URL`.
-- Every push (including the twice-daily data refresh) redeploys the site.
-
 ## Newsletter
 
-- Brevo free plan (300 emails a day). Lists `BasinView Daily/Weekly/Monthly` are created automatically in a `BasinView` folder.
-- `.github/workflows/newsletter.yml` sends daily (07:00 Dubai), weekly (Mondays) and monthly (1st). Run it by hand with a test address to preview.
-- GitHub settings: secret `BREVO_API_KEY`, variables `BREVO_SENDER_EMAIL` and `SITE_URL`.
+- Sign-ups: `apps-script/Code.gs` runs as a Google Apps Script web app bound to a private Google Sheet. Its URL goes in `site/config.js` as `subscribeEndpoint`.
+- Sending: `.github/workflows/newsletter.yml` builds the briefing (`pipeline/newsletter.mjs`) and sends it through Gmail with an app password. Daily 07:00 Dubai, weekly Mondays, monthly on the 1st. Gmail allows about 500 emails a day.
+- GitHub settings: secrets `GMAIL_APP_PASSWORD`, `SUBSCRIBERS_KEY` (the LIST_KEY the Apps Script `setup` logs); variables `GMAIL_USER`, `SUBSCRIBERS_URL`.
+- Every email carries a one-click unsubscribe link that marks the row unsubscribed in the sheet.
 - Preview locally: `DRY_RUN=1 node pipeline/newsletter.mjs weekly` writes `pipeline/out/newsletter-weekly.html`.

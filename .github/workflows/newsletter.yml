@@ -32,10 +32,13 @@ jobs:
             '0 3 * * *') echo "freq=daily" >> $GITHUB_OUTPUT ;;
             *) echo "freq=${{ inputs.frequency }}" >> $GITHUB_OUTPUT ;;
           esac
+      - run: npm i --no-save --no-package-lock nodemailer@6
       - name: Send
         env:
-          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
-          BREVO_SENDER_EMAIL: ${{ vars.BREVO_SENDER_EMAIL }}
+          GMAIL_USER: ${{ vars.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SUBSCRIBERS_URL: ${{ vars.SUBSCRIBERS_URL }}
+          SUBSCRIBERS_KEY: ${{ secrets.SUBSCRIBERS_KEY }}
           SITE_URL: ${{ vars.SITE_URL }}
           TEST_EMAIL: ${{ inputs.test_email }}
         run: node pipeline/newsletter.mjs ${{ steps.f.outputs.freq }}
