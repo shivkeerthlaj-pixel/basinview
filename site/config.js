@@ -3,5 +3,5 @@
    askEndpoint: a server that answers "Ask AI" questions; none is set up on GitHub Pages. */
 window.BV_CONFIG = {
   askEndpoint: null,
-  subscribeEndpoint: null
+  subscribeEndpoint: 'https://script.google.com/macros/s/AKfycbzHEb401cIilqeLbdB7I6a90rlT5lZIPSRxOWuXzrzeD43ls7YsVlLaqLkbOxlmnXEQcg/exec'
 };
